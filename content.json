@@ -1,6 +1,6 @@
 {
   "site": "https://thassos-guide.pages.dev",
-  "updated": "2026-11-25",
+  "updated": "2026-12-02",
   "languages": [
     "en",
     "el",
@@ -1373,6 +1373,266 @@
             "Obujte papuče za vodu: mermerni oblutci su tvrdi za stopala.",
             "Automobil će biti prekriven belom prašinom. Perionice postoje blizu kraja puta i u selima.",
             "Idite rano ujutru, i zbog parkinga i zbog najbistrije vode."
+          ]
+        }
+      }
+    },
+    {
+      "slug": "golden-beach",
+      "photo": "sunrise",
+      "updated": "2026-12-02",
+      "sources": [
+        {
+          "name": "Discover Greece",
+          "url": "https://www.discovergreece.com/travel-ideas/best-of/10-best-beaches-thassos"
+        },
+        {
+          "name": "Beach Atlas",
+          "url": "https://www.beachatlas.com/chrysi-ammoudia"
+        },
+        {
+          "name": "World Travel Guide",
+          "url": "https://www.worldtravelguide.net/guides/europe/greece/thassos-beaches/"
+        },
+        {
+          "name": "JustGreece",
+          "url": "https://www.justgreece.com/destinations/golden-beach-thassos.php"
+        },
+        {
+          "name": "Sandee",
+          "url": "https://sandee.com/greece/east-macedonia-and-thrace/chrysi-ammoudia/golden-beach"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Golden Beach Thassos (Chrysi Ammoudia): guide & tips",
+          "description": "Golden Beach (Chrysi Ammoudia) on Thassos: how to get there from Limenas, sand and shallow water, sunbeds, water sports, parking and nearby Panagia.",
+          "h1": "Golden Beach (Chrysi Ammoudia): the long sandy bay of Thassos",
+          "intro": "Golden Beach, or Chrysi Ammoudia in Greek, is a long, gently curving bay on the east coast of Thassos, about 12 km south of Limenas. More than 2 km of fine golden sand run between the small resorts of Skala Panagias in the north and Skala Potamias in the south, with the pine-covered slopes of Mount Ypsario rising right behind. Shallow water and plenty of space make it the island's favourite beach for families.",
+          "sections": [
+            [
+              "Where it is and how to get there",
+              "From Limenas, take the coastal road south towards Panagia and Potamia and follow the signs down to Chrysi Ammoudia or Skala Potamias. The drive is around 12 km on paved roads. In summer, public buses from Limenas stop at both ends of the bay; check the current timetable at the bus station, as frequencies change with the season. A taxi from the port is also easy to find."
+            ],
+            [
+              "The beach and the water",
+              "The sand is fine and soft, and the seabed slopes very gently, so you can walk out a long way before the water gets deep. That makes it one of the safest choices on Thassos for small children. The water is clear and warms up quickly in summer. Natural shade on the sand itself is limited, so plan for umbrellas or a hat."
+            ],
+            [
+              "Sunbeds, tavernas and water sports",
+              "Most of the bay is organised, with beach bars, cafés and tavernas lining the sand. Sunbeds and umbrellas are rented, and at many places they come free or with a minimum spend when you order food or drinks. There are also free stretches where you can lay a towel. Water sports such as paddle boats, kayaks and windsurfing are offered in season, and there is a diving centre towards the southern end. Prices and opening dates change every year, so check on the spot."
+            ],
+            [
+              "Parking and crowds",
+              "There's no single large car park: you park along the roads behind the beach, mostly for free. In July and August these fill up quickly, so arrive in the morning. The beach is busy in high season, but it's long enough that walking a few minutes away from the main access points usually brings you to a quieter spot. In May, June and September it's much calmer."
+            ],
+            [
+              "Around the bay: Panagia, Potamia and Ypsario",
+              "Just above the beach sits Panagia, a traditional village with stone mansions, running water and plane trees, and the Drakotrypa cave nearby. Potamia, a little further south, is the starting point of the most popular hiking route up Mount Ypsario (1,204 m), the highest peak of the island. Skala Potamias at the southern end has a small fishing harbour with tavernas, ideal for an evening walk."
+            ]
+          ],
+          "tips": [
+            "For a quieter spot, walk a few minutes away from the main access points and beach bars.",
+            "Ask about sunbeds before you sit: at many bars they come with an order, at others there's a fixed price.",
+            "Pair a beach morning with lunch up in Panagia or dinner by the harbour in Skala Potamias."
+          ]
+        },
+        "el": {
+          "title": "Χρυσή Αμμουδιά Θάσου (Golden Beach): οδηγός και συμβουλές",
+          "description": "Η Χρυσή Αμμουδιά της Θάσου: πώς θα πάτε από τον Λιμένα, άμμος και ρηχά νερά, ξαπλώστρες, θαλάσσια σπορ, πάρκινγκ και η Παναγία δίπλα.",
+          "h1": "Χρυσή Αμμουδιά (Golden Beach): ο μεγάλος αμμουδερός κόλπος της Θάσου",
+          "intro": "Η Χρυσή Αμμουδιά, γνωστή στους ξένους ως Golden Beach, είναι ένας μεγάλος κόλπος με ήπια καμπύλη στην ανατολική ακτή της Θάσου, περίπου 12 χλμ. νότια του Λιμένα. Πάνω από 2 χλμ. ψιλής χρυσαφένιας άμμου απλώνονται ανάμεσα στη Σκάλα Παναγίας στα βόρεια και τη Σκάλα Ποταμιάς στα νότια, ενώ ακριβώς πίσω υψώνονται οι πευκόφυτες πλαγιές του Υψαρίου. Τα ρηχά νερά και ο άφθονος χώρος την κάνουν την αγαπημένη παραλία των οικογενειών στο νησί.",
+          "sections": [
+            [
+              "Πού βρίσκεται και πώς θα πάτε",
+              "Από τον Λιμένα πάρτε τον παραλιακό δρόμο προς τα νότια, προς Παναγία και Ποταμιά, και ακολουθήστε τις πινακίδες για Χρυσή Αμμουδιά ή Σκάλα Ποταμιάς. Είναι περίπου 12 χλμ. σε άσφαλτο. Το καλοκαίρι τα λεωφορεία του ΚΤΕΛ από τον Λιμένα σταματούν και στις δύο άκρες του κόλπου· δείτε τα τρέχοντα δρομολόγια στον σταθμό, γιατί αλλάζουν ανάλογα με την εποχή. Ταξί βρίσκετε εύκολα στο λιμάνι."
+            ],
+            [
+              "Η παραλία και η θάλασσα",
+              "Η άμμος είναι ψιλή και μαλακή και ο βυθός κατεβαίνει πολύ ομαλά, οπότε περπατάτε αρκετά μέσα πριν βαθύνει το νερό. Γι' αυτό είναι από τις πιο ασφαλείς επιλογές της Θάσου για μικρά παιδιά. Τα νερά είναι καθαρά και ζεσταίνονται γρήγορα το καλοκαίρι. Φυσική σκιά πάνω στην άμμο υπάρχει λίγη, οπότε υπολογίστε ομπρέλα ή καπέλο."
+            ],
+            [
+              "Ξαπλώστρες, ταβέρνες και θαλάσσια σπορ",
+              "Το μεγαλύτερο μέρος του κόλπου είναι οργανωμένο, με beach bar, καφέ και ταβέρνες πάνω στην άμμο. Οι ξαπλώστρες και οι ομπρέλες νοικιάζονται, και σε πολλά σημεία δίνονται δωρεάν ή με ελάχιστη κατανάλωση όταν παραγγείλετε φαγητό ή ποτό. Υπάρχουν και ελεύθερα κομμάτια για πετσέτα. Τη σεζόν λειτουργούν θαλάσσια σπορ, όπως θαλάσσια ποδήλατα, καγιάκ και windsurf, και προς το νότιο άκρο υπάρχει καταδυτικό κέντρο. Τιμές και ημερομηνίες λειτουργίας αλλάζουν κάθε χρόνο, οπότε ενημερωθείτε επί τόπου."
+            ],
+            [
+              "Πάρκινγκ και κόσμος",
+              "Δεν υπάρχει ένα μεγάλο οργανωμένο πάρκινγκ: παρκάρετε στους δρόμους πίσω από την παραλία, συνήθως δωρεάν. Τον Ιούλιο και τον Αύγουστο γεμίζουν γρήγορα, οπότε πηγαίνετε από το πρωί. Την υψηλή σεζόν έχει πολύ κόσμο, αλλά η παραλία είναι τόσο μεγάλη που με λίγα λεπτά περπάτημα μακριά από τις κεντρικές προσβάσεις συνήθως βρίσκετε πιο ήσυχο σημείο. Τον Μάιο, τον Ιούνιο και τον Σεπτέμβριο είναι πολύ πιο ήρεμα."
+            ],
+            [
+              "Γύρω από τον κόλπο: Παναγία, Ποταμιά και Υψάριο",
+              "Ακριβώς πάνω από την παραλία βρίσκεται η Παναγία, παραδοσιακό χωριό με πέτρινα αρχοντικά, τρεχούμενα νερά και πλατάνια, και κοντά της το σπήλαιο Δρακότρυπα. Λίγο νοτιότερα, η Ποταμιά είναι η αφετηρία της πιο δημοφιλούς διαδρομής για την κορυφή του Υψαρίου (1.204 μ.), του ψηλότερου βουνού του νησιού. Στο νότιο άκρο, η Σκάλα Ποταμιάς έχει μικρό ψαρολίμανο με ταβέρνες, ιδανικό για βραδινή βόλτα."
+            ]
+          ],
+          "tips": [
+            "Για πιο ήσυχη γωνιά, περπατήστε λίγα λεπτά μακριά από τις κεντρικές προσβάσεις και τα beach bar.",
+            "Ρωτήστε για τις ξαπλώστρες πριν καθίσετε: σε πολλά μπαρ δίνονται με την παραγγελία, σε άλλα έχουν σταθερή τιμή.",
+            "Συνδυάστε ένα πρωινό στην παραλία με μεσημεριανό στην Παναγία ή βραδινό στο λιμανάκι της Σκάλας Ποταμιάς."
+          ]
+        },
+        "ro": {
+          "title": "Golden Beach Thassos (Chrysi Ammoudia): ghid și sfaturi",
+          "description": "Golden Beach (Chrysi Ammoudia) din Thassos: cum ajungi din Limenas, nisip și apă mică, șezlonguri, sporturi nautice, parcare și satul Panagia.",
+          "h1": "Golden Beach (Chrysi Ammoudia): golful lung cu nisip din Thassos",
+          "intro": "Golden Beach, în greacă Chrysi Ammoudia („Nisipul de aur”), este un golf lung și larg pe coasta de est a insulei Thassos, la aproximativ 12 km sud de Limenas. Peste 2 km de nisip fin și auriu se întind între stațiunile mici Skala Panagias, în nord, și Skala Potamias, în sud, iar chiar în spate se ridică versanții împăduriți cu pini ai muntelui Ypsario. Apa mică și spațiul generos o fac plaja preferată a familiilor de pe insulă.",
+          "sections": [
+            [
+              "Unde se află și cum ajungi",
+              "Din Limenas ia drumul de coastă spre sud, către Panagia și Potamia, și urmează indicatoarele spre Chrysi Ammoudia sau Skala Potamias. Sunt cam 12 km pe drum asfaltat. Vara, autobuzele publice din Limenas opresc la ambele capete ale golfului; verifică orarul actual la autogară, pentru că frecvența se schimbă în funcție de sezon. Un taxi din port găsești ușor."
+            ],
+            [
+              "Plaja și apa",
+              "Nisipul e fin și moale, iar fundul mării coboară foarte lin, așa că poți merge mult în larg până devine apa adâncă. De aceea e una dintre cele mai sigure alegeri din Thassos pentru copii mici. Apa e limpede și se încălzește repede vara. Umbra naturală pe nisip e puțină, așa că ia-ți umbrelă sau pălărie."
+            ],
+            [
+              "Șezlonguri, taverne și sporturi nautice",
+              "Cea mai mare parte a golfului e amenajată, cu beach baruri, cafenele și taverne chiar pe nisip. Șezlongurile și umbrelele se închiriază, iar în multe locuri sunt gratuite sau incluse într-un consum minim când comanzi mâncare sau băuturi. Există și porțiuni libere unde îți poți întinde prosopul. În sezon găsești hidrobiciclete, caiace și windsurf, iar spre capătul sudic funcționează un centru de scufundări. Prețurile și perioadele de funcționare se schimbă în fiecare an, așa că întreabă la fața locului."
+            ],
+            [
+              "Parcare și aglomerație",
+              "Nu există o parcare mare unică: parchezi pe străzile din spatele plajei, de obicei gratuit. În iulie și august se ocupă repede, așa că vino dimineața. În plin sezon e multă lume, dar plaja e atât de lungă încât, dacă mergi câteva minute departe de accesele principale, găsești de obicei un loc mai liniștit. În mai, iunie și septembrie e mult mai calm."
+            ],
+            [
+              "În jurul golfului: Panagia, Potamia și Ypsario",
+              "Chiar deasupra plajei se află Panagia, un sat tradițional cu conace din piatră, apă curgătoare și platani, iar în apropiere e peștera Drakotrypa. Puțin mai la sud, satul Potamia este punctul de plecare al celui mai popular traseu spre vârful Ypsario (1.204 m), cel mai înalt munte al insulei. La capătul sudic, Skala Potamias are un mic port de pescari cu taverne, perfect pentru o plimbare seara."
+            ]
+          ],
+          "tips": [
+            "Pentru un loc mai liniștit, mergi câteva minute departe de accesele principale și de beach baruri.",
+            "Întreabă de șezlonguri înainte să te așezi: la multe baruri sunt incluse în comandă, la altele au preț fix.",
+            "Combină o dimineață la plajă cu prânzul în Panagia sau cina lângă portul din Skala Potamias."
+          ]
+        },
+        "bg": {
+          "title": "Голдън Бийч, Тасос (Хриси Амудия): пътеводител и съвети",
+          "description": "Голдън Бийч (Хриси Амудия) на Тасос: как да стигнете от Лименас, пясък и плитка вода, шезлонги, водни спортове, паркинг и село Панагия.",
+          "h1": "Голдън Бийч (Хриси Амудия): дългият пясъчен залив на Тасос",
+          "intro": "Голдън Бийч, на гръцки Хриси Амудия („Златен пясък“), е дълъг, плавно извит залив на източния бряг на Тасос, на около 12 км южно от Лименас. Над 2 км фин златист пясък се простират между малките курорти Скала Панагия на север и Скала Потамия на юг, а точно зад тях се издигат покритите с борове склонове на планината Ипсарио. Плитката вода и многото място го правят любимия плаж на семействата на острова.",
+          "sections": [
+            [
+              "Къде се намира и как да стигнете",
+              "От Лименас поемете по крайбрежния път на юг, към Панагия и Потамия, и следвайте табелите за Хриси Амудия или Скала Потамия. Разстоянието е около 12 км по асфалт. През лятото обществените автобуси от Лименас спират и в двата края на залива; проверете актуалното разписание на автогарата, защото честотата се променя според сезона. Такси от пристанището се намира лесно."
+            ],
+            [
+              "Плажът и водата",
+              "Пясъкът е фин и мек, а дъното се спуска много полегато, така че можете да навлезете доста навътре, преди водата да стане дълбока. Затова е един от най-безопасните избори на Тасос за малки деца. Водата е чиста и се затопля бързо през лятото. Естествена сянка върху самия пясък почти няма, затова разчитайте на чадър или шапка."
+            ],
+            [
+              "Шезлонги, таверни и водни спортове",
+              "По-голямата част от залива е уредена, с бийч барове, кафенета и таверни на самия пясък. Шезлонгите и чадърите се наемат, а на много места са безплатни или с минимална консумация, когато поръчате храна или напитки. Има и свободни участъци, където можете да постелете кърпа. През сезона се предлагат водни колела, каяци и уиндсърф, а към южния край има водолазен център. Цените и сроковете на работа се променят всяка година, затова питайте на място."
+            ],
+            [
+              "Паркинг и тълпи",
+              "Няма един голям паркинг: паркирате по улиците зад плажа, обикновено безплатно. През юли и август местата се запълват бързо, затова елате сутринта. В разгара на сезона е многолюдно, но плажът е толкова дълъг, че ако повървите няколко минути встрани от главните входове, обикновено намирате по-спокойно място. През май, юни и септември е много по-тихо."
+            ],
+            [
+              "Около залива: Панагия, Потамия и Ипсарио",
+              "Точно над плажа е Панагия, традиционно село с каменни къщи, течаща вода и чинари, а наблизо е пещерата Дракотрипа. Малко по-на юг село Потамия е началото на най-популярния маршрут към връх Ипсарио (1204 м), най-високата планина на острова. В южния край Скала Потамия има малко рибарско пристанище с таверни, чудесно за вечерна разходка."
+            ]
+          ],
+          "tips": [
+            "За по-спокойно място повървете няколко минути встрани от главните входове и бийч баровете.",
+            "Попитайте за шезлонгите, преди да седнете: в много барове са включени в поръчката, в други имат фиксирана цена.",
+            "Съчетайте сутрин на плажа с обяд в Панагия или вечеря до пристанището в Скала Потамия."
+          ]
+        },
+        "de": {
+          "title": "Golden Beach Thassos (Chrysi Ammoudia): Infos & Tipps",
+          "description": "Golden Beach (Chrysi Ammoudia) auf Thassos: Anfahrt von Limenas, Sand und flaches Wasser, Liegen, Wassersport, Parken und das Dorf Panagia.",
+          "h1": "Golden Beach (Chrysi Ammoudia): die lange Sandbucht von Thassos",
+          "intro": "Golden Beach, auf Griechisch Chrysi Ammoudia („Goldener Sand“), ist eine lange, sanft geschwungene Bucht an der Ostküste von Thassos, etwa 12 km südlich von Limenas. Über 2 km feiner, goldgelber Sand ziehen sich zwischen den kleinen Badeorten Skala Panagias im Norden und Skala Potamias im Süden hin, und direkt dahinter steigen die mit Kiefern bewachsenen Hänge des Ypsario an. Flaches Wasser und viel Platz machen sie zum beliebtesten Familienstrand der Insel.",
+          "sections": [
+            [
+              "Lage und Anfahrt",
+              "Von Limenas fahren Sie auf der Küstenstraße nach Süden Richtung Panagia und Potamia und folgen den Schildern nach Chrysi Ammoudia oder Skala Potamias. Die Strecke ist rund 12 km lang und durchgehend asphaltiert. Im Sommer halten Linienbusse aus Limenas an beiden Enden der Bucht; den aktuellen Fahrplan bekommen Sie am Busbahnhof, denn die Taktung ändert sich je nach Saison. Ein Taxi am Hafen ist leicht zu finden."
+            ],
+            [
+              "Strand und Wasser",
+              "Der Sand ist fein und weich, und der Meeresboden fällt sehr flach ab, sodass Sie weit hineinlaufen können, bevor es tief wird. Damit gehört der Strand zu den sichersten auf Thassos für kleine Kinder. Das Wasser ist klar und erwärmt sich im Sommer schnell. Natürlichen Schatten gibt es auf dem Sand kaum, planen Sie also Sonnenschirm oder Hut ein."
+            ],
+            [
+              "Liegen, Tavernen und Wassersport",
+              "Der größte Teil der Bucht ist organisiert, mit Strandbars, Cafés und Tavernen direkt am Sand. Liegen und Schirme werden vermietet; vielerorts sind sie kostenlos oder an einen Mindestverzehr gebunden, wenn Sie Essen oder Getränke bestellen. Es gibt aber auch freie Abschnitte für das eigene Handtuch. In der Saison werden Tretboote, Kajaks und Windsurfen angeboten, und am südlichen Ende gibt es eine Tauchbasis. Preise und Öffnungszeiten ändern sich jedes Jahr, informieren Sie sich daher vor Ort."
+            ],
+            [
+              "Parken und Andrang",
+              "Einen großen zentralen Parkplatz gibt es nicht: Sie parken an den Straßen hinter dem Strand, meist kostenlos. Im Juli und August sind die Plätze schnell belegt, kommen Sie also am Vormittag. In der Hochsaison ist viel los, doch der Strand ist so lang, dass Sie meist schon nach ein paar Minuten Fußweg abseits der Hauptzugänge ein ruhigeres Plätzchen finden. Im Mai, Juni und September ist es deutlich entspannter."
+            ],
+            [
+              "Rund um die Bucht: Panagia, Potamia und Ypsario",
+              "Direkt oberhalb des Strandes liegt Panagia, ein traditionelles Dorf mit steinernen Herrenhäusern, plätscherndem Wasser und Platanen, ganz in der Nähe die Höhle Drakotrypa. Etwas weiter südlich ist Potamia Ausgangspunkt der beliebtesten Wanderroute auf den Ypsario (1.204 m), den höchsten Berg der Insel. Am Südende hat Skala Potamias einen kleinen Fischerhafen mit Tavernen, ideal für einen Abendspaziergang."
+            ]
+          ],
+          "tips": [
+            "Für ein ruhigeres Plätzchen ein paar Minuten von den Hauptzugängen und Strandbars weggehen.",
+            "Vor dem Hinlegen nach den Liegen fragen: In vielen Bars sind sie mit der Bestellung inklusive, anderswo gibt es einen festen Preis.",
+            "Einen Strandvormittag mit Mittagessen in Panagia oder Abendessen am Hafen von Skala Potamias verbinden."
+          ]
+        },
+        "tr": {
+          "title": "Golden Beach Taşoz (Chrysi Ammoudia): rehber ve ipuçları",
+          "description": "Taşoz'daki Golden Beach (Chrysi Ammoudia): Limenas'tan nasıl gidilir, kum ve sığ su, şezlonglar, su sporları, otopark ve yakındaki Panagia köyü.",
+          "h1": "Golden Beach (Chrysi Ammoudia): Taşoz'un uzun kumsal koyu",
+          "intro": "Rumcada Chrysi Ammoudia (“Altın Kum”) olarak bilinen Golden Beach, Taşoz'un doğu kıyısında, Limenas'ın yaklaşık 12 km güneyinde uzun ve hafif kıvrımlı bir koydur. 2 km'yi aşan ince, altın renkli kum, kuzeydeki Skala Panagias ile güneydeki Skala Potamias tatil köyleri arasında uzanır; hemen arkasında Ypsario Dağı'nın çam kaplı yamaçları yükselir. Sığ suyu ve geniş alanıyla adada ailelerin en sevdiği plajdır.",
+          "sections": [
+            [
+              "Nerede ve nasıl gidilir",
+              "Limenas'tan güneye, Panagia ve Potamia yönüne giden sahil yolunu izleyin ve Chrysi Ammoudia ya da Skala Potamias tabelalarını takip edin. Yol yaklaşık 12 km ve tamamen asfalttır. Yazın Limenas'tan kalkan halk otobüsleri koyun iki ucunda da durur; sefer sıklığı mevsime göre değiştiği için güncel tarifeyi otogardan öğrenin. Limandan taksi bulmak da kolaydır."
+            ],
+            [
+              "Plaj ve deniz",
+              "Kum ince ve yumuşaktır, deniz tabanı çok yavaş derinleşir; su derinleşmeden epey içeri yürüyebilirsiniz. Bu yüzden Taşoz'da küçük çocuklar için en güvenli seçeneklerden biridir. Su berrak ve yazın çabuk ısınır. Kumun üzerinde doğal gölge azdır, şemsiye ya da şapka hesaba katın."
+            ],
+            [
+              "Şezlonglar, tavernalar ve su sporları",
+              "Koyun büyük kısmı düzenlidir; kumun hemen üzerinde beach barlar, kafeler ve tavernalar sıralanır. Şezlong ve şemsiyeler kiralanır; birçok yerde yemek ya da içecek siparişiyle ücretsizdir veya minimum harcamaya bağlıdır. Havlunuzu serebileceğiniz serbest bölümler de vardır. Sezonda deniz bisikleti, kano ve rüzgar sörfü sunulur, güney ucuna doğru da bir dalış merkezi bulunur. Fiyatlar ve çalışma tarihleri her yıl değişir, yerinde sorun."
+            ],
+            [
+              "Otopark ve kalabalık",
+              "Tek bir büyük otopark yoktur: plajın arkasındaki yollara, genellikle ücretsiz park edersiniz. Temmuz ve ağustosta yerler çabuk dolar, sabahtan gidin. Yüksek sezonda kalabalıktır, ama plaj o kadar uzundur ki ana girişlerden birkaç dakika uzaklaşınca genellikle daha sakin bir yer bulursunuz. Mayıs, haziran ve eylülde çok daha sakindir."
+            ],
+            [
+              "Koyun çevresi: Panagia, Potamia ve Ypsario",
+              "Plajın hemen yukarısında taş konakları, akan suları ve çınarlarıyla geleneksel Panagia köyü, yakınında da Drakotrypa mağarası vardır. Biraz daha güneydeki Potamia, adanın en yüksek dağı Ypsario'nun (1.204 m) zirvesine çıkan en popüler yürüyüş rotasının başlangıç noktasıdır. Güney uçtaki Skala Potamias'ın tavernalı küçük bir balıkçı limanı vardır; akşam yürüyüşü için idealdir."
+            ]
+          ],
+          "tips": [
+            "Daha sakin bir yer için ana girişlerden ve beach barlardan birkaç dakika uzaklaşın.",
+            "Oturmadan önce şezlongları sorun: birçok barda siparişle birlikte gelir, bazılarında sabit fiyatı vardır.",
+            "Plajda bir sabahı Panagia'da öğle yemeği ya da Skala Potamias limanında akşam yemeğiyle birleştirin."
+          ]
+        },
+        "sr": {
+          "title": "Golden Beach, Tasos (Hrisi Amudja): vodič i saveti",
+          "description": "Golden Beach (Hrisi Amudja) na Tasosu: kako stići iz Limenasa, pesak i plitka voda, ležaljke, sportovi na vodi, parking i obližnje selo Panagija.",
+          "h1": "Golden Beach (Hrisi Amudja): dugi peščani zaliv Tasosa",
+          "intro": "Golden Beach, na grčkom Hrisi Amudja („Zlatni pesak“), dug je i blago zakrivljen zaliv na istočnoj obali Tasosa, oko 12 km južno od Limenasa. Više od 2 km sitnog zlatnog peska pruža se između malih letovališta Skala Panagija na severu i Skala Potamija na jugu, a odmah iza se uzdižu borovima obrasle padine planine Ipsario. Plitka voda i mnogo prostora čine je omiljenom plažom porodica na ostrvu.",
+          "sections": [
+            [
+              "Gde se nalazi i kako stići",
+              "Iz Limenasa krenite priobalnim putem na jug, prema Panagiji i Potamiji, i pratite putokaze za Hrisi Amudju ili Skalu Potamiju. To je oko 12 km asfaltnim putem. Leti gradski autobusi iz Limenasa staju na oba kraja zaliva; aktuelni red vožnje proverite na autobuskoj stanici, jer se učestalost menja u zavisnosti od sezone. Taksi u luci se lako nalazi."
+            ],
+            [
+              "Plaža i more",
+              "Pesak je sitan i mekan, a dno se spušta veoma blago, pa možete dugo da hodate pre nego što voda postane duboka. Zato je ovo jedan od najbezbednijih izbora na Tasosu za malu decu. Voda je bistra i leti se brzo zagreje. Prirodnog hlada na samom pesku ima malo, pa računajte na suncobran ili šešir."
+            ],
+            [
+              "Ležaljke, taverne i sportovi na vodi",
+              "Veći deo zaliva je uređen, sa beach barovima, kafićima i tavernama na samom pesku. Ležaljke i suncobrani se iznajmljuju, a na mnogim mestima su besplatni ili uz minimalnu potrošnju kada naručite hranu ili piće. Ima i slobodnih delova gde možete da prostrete peškir. U sezoni se nude pedaline, kajaci i jedrenje na dasci, a prema južnom kraju postoji ronilački centar. Cene i vreme rada menjaju se svake godine, pa se raspitajte na licu mesta."
+            ],
+            [
+              "Parking i gužve",
+              "Nema jednog velikog parkinga: parkirate se uz ulice iza plaže, uglavnom besplatno. U julu i avgustu mesta se brzo popune, pa dođite ujutru. U punoj sezoni je gužva, ali je plaža toliko duga da obično, kad odete nekoliko minuta dalje od glavnih prilaza, nađete mirnije mesto. U maju, junu i septembru je mnogo mirnije."
+            ],
+            [
+              "Oko zaliva: Panagija, Potamija i Ipsario",
+              "Odmah iznad plaže nalazi se Panagija, tradicionalno selo sa kamenim kućama, tekućom vodom i platanima, a u blizini je i pećina Drakotripa. Malo južnije, Potamija je polazna tačka najpopularnije staze do vrha Ipsario (1.204 m), najviše planine na ostrvu. Na južnom kraju Skala Potamija ima malu ribarsku luku sa tavernama, idealnu za večernju šetnju."
+            ]
+          ],
+          "tips": [
+            "Za mirnije mesto prošetajte nekoliko minuta dalje od glavnih prilaza i beach barova.",
+            "Pitajte za ležaljke pre nego što sednete: u mnogim barovima su uz porudžbinu, u drugima imaju fiksnu cenu.",
+            "Spojite jutro na plaži sa ručkom u Panagiji ili večerom pored luke u Skali Potamiji."
           ]
         }
       }
