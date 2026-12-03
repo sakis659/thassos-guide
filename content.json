@@ -52,6 +52,63 @@
       "license": "Unsplash License",
       "license_url": "https://unsplash.com/license",
       "alt": "aerial view of beach during daytime"
+    },
+    "marble": {
+      "file": "Marble bay, Thasos.jpg",
+      "author": "DocWoKav",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "golden": {
+      "file": "Flickr - ronsaunders47 - Golden Beach. Thassos..jpg",
+      "author": "Ronald Saunders",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "paradise": {
+      "file": "Paradise Beach, Kinira, Thasos.jpg",
+      "author": "DocWoKav",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "aliki": {
+      "file": "Flickr - ronsaunders47 - ALIKI BAY. THASSOS. GREECE..jpg",
+      "author": "Ronald Saunders",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "limenas": {
+      "file": "Flickr - ronsaunders47 - THE HARBOUR-FRONT WALK.THASSOS TOWN..jpg",
+      "author": "Ronald Saunders",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "panagia": {
+      "file": "Panagia, Thasos View.jpg",
+      "author": "Victor Gleim",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "kazaviti": {
+      "file": "Megalo kazaviti.jpg",
+      "author": "Touki Touiou",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "monastery": {
+      "file": "Monastery Archeangelos.jpg",
+      "author": "DocWoKav",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "inlet": {
+      "src": "https://images.unsplash.com/photo-1661966034508-f8e7f2dacbd1?ixlib=rb-4.1.0",
+      "author": "Elias Tsapaliaris",
+      "page": "https://unsplash.com/photos/a-beach-with-houses-and-trees-HBLOWZ3yang",
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
+      "author_url": "https://unsplash.com/@eliastsapaliaris",
+      "alt": "Turquoise inlet on Thassos from above"
     }
   },
   "i18n": {
@@ -173,7 +230,19 @@
       "sources": "Sources",
       "back": "All of Thassos",
       "tips_box": "Before you go",
-      "updated": "Updated"
+      "updated": "Updated",
+      "map_h": "Find your way around",
+      "menu": "Menu",
+      "gallery": {
+        "close": "Close",
+        "prev": "Previous",
+        "next": "Next"
+      },
+      "weather": {
+        "now": "Weather now",
+        "wind": "wind",
+        "compass": "NESW"
+      }
     },
     "el": {
       "name": "Ελληνικά",
@@ -293,7 +362,19 @@
       "sources": "Πηγές",
       "back": "Όλη η Θάσος",
       "tips_box": "Πριν πάτε",
-      "updated": "Ενημερώθηκε"
+      "updated": "Ενημερώθηκε",
+      "map_h": "Η Θάσος στον χάρτη",
+      "menu": "Μενού",
+      "gallery": {
+        "close": "Κλείσιμο",
+        "prev": "Προηγούμενη",
+        "next": "Επόμενη"
+      },
+      "weather": {
+        "now": "Ο καιρός τώρα",
+        "wind": "άνεμος",
+        "compass": "ΒΑΝΔ"
+      }
     },
     "ro": {
       "name": "Română",
@@ -413,7 +494,19 @@
       "sources": "Surse",
       "back": "Tot Thassos-ul",
       "tips_box": "Înainte să mergi",
-      "updated": "Actualizat"
+      "updated": "Actualizat",
+      "map_h": "Thassos pe hartă",
+      "menu": "Meniu",
+      "gallery": {
+        "close": "Închide",
+        "prev": "Înapoi",
+        "next": "Înainte"
+      },
+      "weather": {
+        "now": "Vremea acum",
+        "wind": "vânt",
+        "compass": "NESV"
+      }
     },
     "bg": {
       "name": "Български",
@@ -533,7 +626,19 @@
       "sources": "Източници",
       "back": "Целият Тасос",
       "tips_box": "Преди да тръгнете",
-      "updated": "Обновено"
+      "updated": "Обновено",
+      "map_h": "Тасос на картата",
+      "menu": "Меню",
+      "gallery": {
+        "close": "Затвори",
+        "prev": "Предишна",
+        "next": "Следваща"
+      },
+      "weather": {
+        "now": "Времето сега",
+        "wind": "вятър",
+        "compass": "СИЮЗ"
+      }
     },
     "de": {
       "name": "Deutsch",
@@ -653,7 +758,19 @@
       "sources": "Quellen",
       "back": "Ganz Thassos",
       "tips_box": "Bevor Sie losfahren",
-      "updated": "Aktualisiert"
+      "updated": "Aktualisiert",
+      "map_h": "Thassos auf der Karte",
+      "menu": "Menü",
+      "gallery": {
+        "close": "Schließen",
+        "prev": "Zurück",
+        "next": "Weiter"
+      },
+      "weather": {
+        "now": "Wetter jetzt",
+        "wind": "Wind",
+        "compass": "NOSW"
+      }
     },
     "tr": {
       "name": "Türkçe",
@@ -773,7 +890,19 @@
       "sources": "Kaynaklar",
       "back": "Tüm Taşoz",
       "tips_box": "Gitmeden önce",
-      "updated": "Güncellendi"
+      "updated": "Güncellendi",
+      "map_h": "Haritada Taşoz",
+      "menu": "Menü",
+      "gallery": {
+        "close": "Kapat",
+        "prev": "Önceki",
+        "next": "Sonraki"
+      },
+      "weather": {
+        "now": "Şu an hava",
+        "wind": "rüzgâr",
+        "compass": "KDGB"
+      }
     },
     "sr": {
       "name": "Srpski",
@@ -893,7 +1022,19 @@
       "sources": "Izvori",
       "back": "Ceo Tasos",
       "tips_box": "Pre polaska",
-      "updated": "Ažurirano"
+      "updated": "Ažurirano",
+      "map_h": "Tasos na mapi",
+      "menu": "Meni",
+      "gallery": {
+        "close": "Zatvori",
+        "prev": "Prethodna",
+        "next": "Sledeća"
+      },
+      "weather": {
+        "now": "Vreme sada",
+        "wind": "vetar",
+        "compass": "SIJZ"
+      }
     }
   },
   "guides": [
@@ -1123,7 +1264,7 @@
     },
     {
       "slug": "marble-beach",
-      "photo": "beach_aerial",
+      "photo": "marble",
       "updated": "2026-11-25",
       "sources": [
         {
@@ -1379,7 +1520,7 @@
     },
     {
       "slug": "golden-beach",
-      "photo": "sunrise",
+      "photo": "golden",
       "updated": "2026-12-02",
       "sources": [
         {
