@@ -1,382 +1,503 @@
 #!/usr/bin/env python3
-"""Φτιάχνει το site από το content.json:  / (αγγλικά), /el/, /ro/, /bg/, /de/, /tr/, sitemap.xml, robots.txt
+"""Φτιάχνει το site από το content.json: / (αγγλικά), /el/, /ro/, /bg/, /de/, /tr/, /sr/, οδηγοί, sitemap.xml, robots.txt
 Τρέξε: python3 build.py"""
-import json, os, html
+import html
+import json
+import os
 from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 C = json.load(open(os.path.join(ROOT, "content.json"), encoding="utf-8"))
 SITE, LANGS, P = C["site"], C["languages"], C["photos"]
 e = lambda s: html.escape(str(s), quote=True)
-# Κωδικός γλώσσας για το Google (hreflang / lang): τα σερβικά είναι σε λατινικό αλφάβητο
-HL = {"sr": "sr-Latn"}
-hl = lambda l: HL.get(l, l)
+hl = lambda l: {"sr": "sr-Latn"}.get(l, l)  # για το Google: τα σερβικά είναι σε λατινικό αλφάβητο
+path = lambda l: "/" if l == "en" else f"/{l}/"
+gurl = lambda l, slug: f"{path(l)}{slug}/"
+
+HERO = "inlet"  # η πρώτη μεγάλη φωτογραφία της αρχικής
+
+# (φωτογραφία, slug οδηγού, πλάτος, μήκος). Ίδια σειρά με τα beaches/villages του content.json.
+# Μόλις υπάρξει οδηγός με αυτό το slug, η κάρτα γίνεται αυτόματα link. Συντεταγμένες: OpenStreetMap
+BEACHES = [("giola", "giola", 40.58634, 24.67861), ("marble", "marble-beach", 40.75053, 24.74813),
+           ("golden", "golden-beach", 40.73061, 24.76097), ("paradise", "paradise-beach", 40.64524, 24.76705),
+           ("aliki", "aliki", 40.60509, 24.74109)]
+VILLAGES = [("limenas", "limenas", 40.77820, 24.70588), ("panagia", "panagia", 40.73126, 24.72921),
+            ("kazaviti", "kazaviti", 40.72436, 24.62462), ("theologos", "theologos", 40.65945, 24.69200),
+            ("monastery", "archangel-michael-monastery", 40.59710, 24.70165)]
+UTM = "?utm_source=thassos_guide&utm_medium=referral"  # το ζητά το Unsplash
+GUIDES = {g["slug"]: g for g in C["guides"]}
+
+# Εικονίδια: Lucide (ISC License)
+ICONS = {
+    "ship": '<path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1 .6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-9-4-9 4c0 2.9.94 5.34 2.81 7.76"/><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"/><path d="M12 10v4"/><path d="M12 2v3"/>',
+    "sun": '<circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>',
+    "waves": '<path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/>',
+    "gem": '<path d="M6 3h12l4 6-10 13L2 9Z"/><path d="M11 3 8 9l4 13 4-13-3-6"/><path d="M2 9h20"/>',
+    "plane": '<path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/>',
+    "check": '<path d="M20 6 9 17l-5-5"/>',
+    "expand": '<path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/>',
+    "x": '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
+    "left": '<path d="m15 18-6-6 6-6"/>',
+    "right": '<path d="m9 18 6-6-6-6"/>',
+    "menu": '<path d="M4 12h16"/><path d="M4 6h16"/><path d="M4 18h16"/>',
+}
+ic = lambda n: f'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">{ICONS[n]}</svg>'
 
 
-UTM = "?utm_source=thassos_guide&utm_medium=referral"
-
-
-def img(key, w=1600):
+def img(key, w):
     p = P[key]
-    if p.get("src"):  # Unsplash (hotlink, όπως ζητούν οι κανόνες του Unsplash)
+    if p.get("src"):
         return f"{p['src']}&w={w}&auto=format&fit=crop&q=80"
     return f"https://commons.wikimedia.org/wiki/Special:FilePath/{quote(p['file'])}?width={w}"
 
 
-def url(lang):
-    return f"{SITE}/" if lang == "en" else f"{SITE}/{lang}/"
-
-
-def gpath(lang, slug):
-    return f"/{slug}/" if lang == "en" else f"/{lang}/{slug}/"
-
-
-def gurl(lang, slug):
-    return SITE + gpath(lang, slug)
-
-
-def path(lang):
-    return "/" if lang == "en" else f"/{lang}/"
-
-
-CSS = """
-:root{--sea:#0b4f6c;--deep:#062a3a;--emerald:#0f8b6f;--sand:#f6f1e7;--marble:#fbfaf7;--ink:#14212b;--muted:#5d6b75;--gold:#d9a441}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;color:var(--ink);background:var(--marble);line-height:1.65}
-h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;letter-spacing:-.01em}
-a{color:var(--sea)}
-.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
-header.top{position:absolute;top:0;left:0;right:0;z-index:20}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
-.brand{color:#fff;font-family:Georgia,serif;font-size:1.3rem;font-weight:700;text-decoration:none;display:flex;align-items:center;gap:10px}
-.brand i{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#5fd3b3,var(--emerald) 60%,var(--deep));display:inline-block;box-shadow:0 0 0 3px #ffffff40}
-nav.links{display:flex;gap:20px}
-nav.links a{color:#ffffffdd;text-decoration:none;font-size:.93rem}
-nav.links a:hover{color:#fff}
-.langsel{position:relative}
-.langsel select{appearance:none;background:#ffffff22;color:#fff;border:1px solid #ffffff55;border-radius:999px;padding:7px 30px 7px 14px;font-size:.88rem;cursor:pointer;backdrop-filter:blur(6px)}
-.langsel select option{color:#14212b}
-.langsel:after{content:"▾";position:absolute;right:12px;top:50%;transform:translateY(-50%);color:#fff;pointer-events:none;font-size:.8rem}
-@media(max-width:860px){nav.links{display:none}}
-.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff;
- background:linear-gradient(180deg,#06293a55 0%,#06293a33 40%,#062a3ae6 100%),var(--hero) center/cover no-repeat,linear-gradient(135deg,#0b4f6c,#0f8b6f)}
-.hero .wrap{padding-bottom:70px;padding-top:120px}
-.kicker{display:inline-block;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;background:#ffffff26;border:1px solid #ffffff4d;padding:6px 14px;border-radius:999px;backdrop-filter:blur(6px)}
-.hero h1{font-size:clamp(2.6rem,7vw,5rem);margin:18px 0 14px;max-width:820px;text-shadow:0 2px 30px #0006}
-.hero p{font-size:clamp(1.05rem,2vw,1.3rem);max-width:640px;color:#ffffffe6}
-.btn{display:inline-block;margin-top:28px;background:var(--gold);color:#1e1503;font-weight:700;padding:14px 26px;border-radius:12px;text-decoration:none}
-.btn:hover{background:#e6b65a}
-.credit{position:absolute;right:14px;top:78px;font-size:.7rem;color:#ffffffaa}
-.credit a{color:#ffffffcc}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-46px;position:relative;z-index:5}
-@media(max-width:760px){.facts{grid-template-columns:repeat(2,1fr)}}
-.fact{background:#fff;border-radius:18px;padding:20px 22px;box-shadow:0 14px 40px -18px #062a3a55;border:1px solid #e8e2d6}
-.fact .ic{font-size:1.4rem}.fact b{display:block;font-size:1.25rem;margin-top:6px;font-family:Georgia,serif}.fact span{color:var(--muted);font-size:.9rem}
-section{padding:80px 0 10px}
-.sh{display:flex;align-items:center;gap:14px;margin-bottom:26px}
-.sh:before{content:"";width:34px;height:3px;background:var(--emerald);border-radius:3px}
-h2{font-size:clamp(1.8rem,4vw,2.6rem)}
-.routes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-@media(max-width:860px){.routes{grid-template-columns:1fr}}
-.route{background:var(--sand);border-radius:18px;padding:24px;border:1px solid #ebe3d2}
-.route h3{font-size:1.2rem;color:var(--sea);margin-bottom:8px}
-.note{margin-top:16px;font-size:.92rem;color:var(--muted);border-left:3px solid var(--gold);padding-left:12px}
-.around{margin-top:34px;display:grid;grid-template-columns:1.2fr 1fr;gap:26px;align-items:center}
-@media(max-width:860px){.around{grid-template-columns:1fr}}
-.around img{width:100%;border-radius:18px;aspect-ratio:16/10;object-fit:cover;background:linear-gradient(135deg,#cfe7dc,#9fd0c0)}
-.around h3{font-size:1.5rem;margin-bottom:10px}
-figure{margin:0}
-img{display:block}figcaption{font-size:.72rem;color:var(--muted);margin-top:6px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
-.card{border-radius:18px;padding:22px;color:#fff;min-height:190px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}
-.card:nth-child(1){background:linear-gradient(160deg,#16a6a0,#0b4f6c)}
-.card:nth-child(2){background:linear-gradient(160deg,#9fd8cf,#2a8f86)}
-.card:nth-child(3){background:linear-gradient(160deg,#e6c27a,#c08a2e)}
-.card:nth-child(4){background:linear-gradient(160deg,#4fa37a,#1d5a46)}
-.card:nth-child(5){background:linear-gradient(160deg,#7fb6d6,#2d5f86)}
-.card:after{content:"";position:absolute;right:-40px;top:-40px;width:140px;height:140px;border-radius:50%;border:2px solid #ffffff33}
-a.card{text-decoration:none;transition:transform .2s,box-shadow .2s}
-a.card:hover,a.card:focus-visible{transform:translateY(-3px);box-shadow:0 14px 30px -14px #062a3a99}
-a.card:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.card .cmore{display:inline-block;margin-top:12px;font-weight:700;font-size:.92rem;color:#fff;border-bottom:2px solid #ffffff99;align-self:flex-start;position:relative;z-index:1}
-.card h3{font-size:1.25rem;margin-bottom:6px}.card p{font-size:.93rem;color:#ffffffe6}
-.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
-@media(max-width:860px){.vgrid{grid-template-columns:1fr}}
-.vlist{list-style:none;display:grid;gap:12px}
-.vlist li{background:#fff;border:1px solid #e8e2d6;border-radius:16px;padding:18px 20px}
-.vlist b{display:block;font-family:Georgia,serif;font-size:1.12rem;color:var(--sea)}
-.vlist span{color:#3c4a54;font-size:.95rem}
-.vgrid img{width:100%;border-radius:18px;aspect-ratio:4/3;object-fit:cover;background:linear-gradient(135deg,#d8e6ee,#9db8c8)}
-.tips{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px}
-@media(max-width:760px){.tips{grid-template-columns:1fr}}
-.tips li{background:var(--sand);border-radius:16px;padding:18px 20px 18px 50px;position:relative;border:1px solid #ebe3d2}
-.tips li:before{content:"✓";position:absolute;left:18px;top:17px;width:22px;height:22px;border-radius:50%;background:var(--emerald);color:#fff;font-size:.8rem;display:grid;place-items:center}
-.space{margin-top:50px;border-radius:22px;overflow:hidden;position:relative;background:#062a3a}
-.space img{width:100%;max-height:420px;object-fit:cover;display:block;opacity:.9}
-footer{margin-top:80px;background:var(--deep);color:#c9d6dd;padding:44px 0;font-size:.88rem}
-footer a{color:#fff}
-footer .cols{display:grid;grid-template-columns:1fr 1fr;gap:30px}
-@media(max-width:760px){footer .cols{grid-template-columns:1fr}}
-footer h4{color:#fff;font-family:Georgia,serif;font-size:1.05rem;margin-bottom:10px}
-footer ul{list-style:none;display:grid;gap:6px}
-.langs{display:flex;flex-wrap:wrap;gap:6px 14px}.langs a{color:#c9d6dd}
-footer li,footer p{overflow-wrap:anywhere}
-footer .cols>div{min-width:0}
-.glist{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
-.gcard{display:block;text-decoration:none;color:var(--ink);background:#fff;border:1px solid #e8e2d6;border-radius:18px;overflow:hidden;transition:.2s}
-.gcard:hover{transform:translateY(-3px);box-shadow:0 14px 40px -18px #062a3a55}
-.gcard .ph{height:170px;background:var(--ph) center/cover no-repeat,linear-gradient(135deg,#16a6a0,#0b4f6c)}
-.gcard .tx{padding:18px 20px}.gcard h3{font-size:1.15rem;color:var(--sea);margin-bottom:6px}.gcard p{font-size:.92rem;color:#3c4a54}
-.gcard .more{display:inline-block;margin-top:10px;font-weight:600;color:var(--emerald)}
-.ghero{position:relative;min-height:62vh;display:flex;align-items:flex-end;color:#fff;
- background:linear-gradient(180deg,#06293a66 0%,#06293a22 40%,#062a3ae6 100%),var(--hero) center/cover no-repeat,linear-gradient(135deg,#0b4f6c,#0f8b6f)}
-.ghero .wrap{padding-bottom:50px;padding-top:110px}.ghero h1{font-size:clamp(2.2rem,6vw,4rem);margin-top:14px;text-shadow:0 2px 30px #0006}
-.article{max-width:760px;margin:0 auto;padding:50px 22px 0}
-.article .lead{font-size:1.18rem;color:#2b3a44;margin-bottom:30px}
-.article h2{font-size:1.6rem;margin:34px 0 10px;color:var(--sea)}
-.article p{font-size:1.04rem;color:#2b3a44}
-.tipbox{margin-top:40px;background:var(--sand);border:1px solid #ebe3d2;border-radius:18px;padding:24px 26px}
-.tipbox h3{font-size:1.2rem;margin-bottom:10px}.tipbox ul{margin-left:20px;display:grid;gap:8px}
-.srcs{margin-top:30px;font-size:.88rem;color:var(--muted)}.srcs a{margin-right:10px}
-.backl{display:inline-block;margin-top:30px;font-weight:600;text-decoration:none}
-"""
+def source(key):
+    p = P[key]
+    return p["page"] + UTM if p.get("src") else f"https://commons.wikimedia.org/wiki/File:{quote(p['file'])}"
 
 
 def credit(key):
+    """Μικρή αναφορά επάνω ή κάτω από κάθε φωτογραφία: φωτογράφος και άδεια."""
     p = P[key]
-    if p.get("src"):
-        return (f'Photo by <a href="{e(p["author_url"])}{UTM}" target="_blank" rel="noopener">{e(p["author"])}</a> on '
-                f'<a href="https://unsplash.com/{UTM}" target="_blank" rel="noopener">Unsplash</a>'
-                f' · <a href="{e(p["page"])}{UTM}" target="_blank" rel="noopener">{e(p.get("alt") or "photo")}</a>')
-    lic = f'<a href="{e(p["license_url"])}" target="_blank" rel="noopener">{e(p["license"])}</a>' if p["license_url"] else e(p["license"])
-    return (f'<a href="https://commons.wikimedia.org/wiki/File:{quote(p["file"])}" target="_blank" rel="noopener">{e(p["file"].rsplit(".",1)[0].replace("_"," "))}</a>'
-            f' · {e(p["author"])} · {lic} · Wikimedia Commons')
+    lic = "Unsplash" if p.get("src") else p["license"]
+    return f'<a class="cr" href="{e(source(key))}" target="_blank" rel="noopener">© {e(p["author"])}, {e(lic)}</a>'
 
 
-def short_credit(key):
+def full_credit(key, label):
     p = P[key]
-    if p.get("src"):
-        return f'Photo: {e(p["author"])} / Unsplash'
-    p = P[key]
-    return f'Photo: {e(p["author"])} / Wikimedia Commons, {e(p["license"])}'
+    where = "Unsplash" if p.get("src") else "Wikimedia Commons"
+    who = f'<a href="{e(p["author_url"])}{UTM}" target="_blank" rel="noopener">{e(p["author"])}</a>' if p.get("author_url") else e(p["author"])
+    return (f'<li><a href="{e(source(key))}" target="_blank" rel="noopener">{e(label)}</a>: {who}, '
+            f'<a href="{e(p["license_url"])}" target="_blank" rel="noopener">{e(p["license"])}</a>, {where}</li>')
 
 
-def head(lang, title, desc, canon, alts, ogimg):
+CSS = """
+:root{--sea:#0b4f6c;--deep:#062a3a;--emerald:#0f8b6f;--sand:#f6f1e7;--marble:#fbfaf7;--ink:#14212b;--muted:#55636d;--gold:#d9a441;--line:#e5dfd2;
+--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;color:var(--ink);background:var(--marble);line-height:1.65}
+h1,h2,h3{font-family:var(--serif);line-height:1.15;letter-spacing:-.01em;text-wrap:balance}
+a{color:var(--sea)}
+img{display:block;width:100%;object-fit:cover;background:#cfe0dd}
+ul{list-style:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+header.top{position:fixed;inset:0 0 auto;z-index:1100;color:#fff}
+header.top .wrap{display:flex;align-items:center;height:70px;gap:24px}
+header.top.solid,header.top.open{background:var(--marble);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.brand{color:inherit;font-family:var(--serif);font-size:1.3rem;font-weight:700;text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto;white-space:nowrap}
+.brand i{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#5fd3b3,var(--emerald) 60%,var(--deep))}
+nav.links{display:flex;gap:22px}
+nav.links a{color:inherit;text-decoration:none;font-size:.94rem;white-space:nowrap}
+nav.links a:hover{text-decoration:underline;text-underline-offset:5px}
+.langsel select{font:inherit;font-size:.9rem;color:inherit;background:transparent;border:1px solid currentColor;border-radius:999px;padding:7px 12px;cursor:pointer}
+.langsel option{color:var(--ink);background:#fff}
+.burger{display:none;width:44px;height:44px;border:0;background:none;color:inherit;place-items:center;cursor:pointer}
+@media(max-width:1040px){
+ .burger{display:grid;margin-right:-10px}
+ header.top .wrap{gap:10px}
+ nav.links{display:none;position:absolute;top:70px;left:0;right:0;background:var(--marble);flex-direction:column;gap:0;padding:4px 24px 18px;box-shadow:0 18px 30px -18px #062a3a66}
+ .open nav.links{display:flex}
+ nav.links a{padding:13px 0;font-size:1.08rem;border-bottom:1px solid var(--line)}
+}
+
+.hero{position:relative;min-height:92vh;min-height:92svh;display:flex;align-items:flex-end;color:#fff;background:var(--deep)}
+.hero>img{position:absolute;inset:0;height:100%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#06293a8c 0,#06293a00 150px),linear-gradient(78deg,#062a3ad9 0%,#062a3a8c 36%,#062a3a00 66%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-top:120px;padding-bottom:112px}
+.hero .where{font-size:1.05rem;color:#d3f0e6}
+.hero h1{font-size:clamp(2.7rem,7.4vw,5.6rem);margin:8px 0 18px;max-width:12ch}
+.hero p.sub{font-size:clamp(1.05rem,2vw,1.28rem);max-width:37em}
+.hero>.cr{position:absolute;z-index:2;right:16px;bottom:72px;color:#fff;background:#062a3a99;padding:2px 8px;border-radius:6px}
+.btn{display:inline-block;margin-top:28px;background:var(--gold);color:#1e1503;font-weight:700;padding:14px 26px;border-radius:12px;text-decoration:none}
+.btn:hover{background:#e6b65a}
+
+.facts{position:relative;z-index:2;margin-top:-56px;background:#fff;border-radius:18px;display:grid;grid-template-columns:repeat(4,1fr);box-shadow:0 18px 44px -24px #062a3a80}
+.facts li{padding:24px;display:flex;gap:14px;min-width:0}
+.facts li+li{border-left:1px solid var(--line)}
+.facts .ic{color:var(--emerald);margin-top:2px}
+.facts b{display:block;font-family:var(--serif);font-size:1.22rem;line-height:1.25}
+.facts span{color:var(--muted);font-size:.92rem}
+@media(max-width:860px){.facts{grid-template-columns:1fr 1fr}.facts li{padding:18px 16px;gap:10px}.facts li:nth-child(3){border-left:0}.facts li:nth-child(n+3){border-top:1px solid var(--line)}}
+
+section.s{padding-top:96px}
+h2{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:30px}
+.cr{font-size:.72rem;color:var(--muted);text-decoration:none}
+.cr:hover{text-decoration:underline}
+
+.beaches{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(365px,auto);gap:14px}
+.beach{position:relative;border-radius:16px;overflow:hidden;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:90px 20px 20px;isolation:isolate}
+.beach:first-child{grid-column:span 2;grid-row:span 2;padding:32px}
+.beach>img{position:absolute;inset:0;height:100%;z-index:-2;transition:transform .6s}
+.beach:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#062a3a00 22%,#062a3ad9 72%,#062a3af2)}
+.beach:first-child:before{background:linear-gradient(180deg,#062a3a00 50%,#062a3ae6 92%)}
+.beach:has(h3 a):hover>img{transform:scale(1.04)}
+.beach h3{font-size:1.3rem;margin-bottom:6px}
+.beach:first-child h3{font-size:2.3rem}
+.beach p{font-size:.94rem;line-height:1.5}
+.beach:first-child p{font-size:1.06rem;max-width:30em}
+.beach h3 a{color:inherit;text-decoration:none}
+.beach h3 a:after{content:"";position:absolute;inset:0}
+.beach .more{margin-top:10px;font-weight:700;font-size:.92rem;text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--gold);text-decoration-thickness:2px}
+.beach .cr{position:absolute;z-index:1;top:10px;right:10px;color:#fff;background:#062a3a99;padding:2px 8px;border-radius:6px}
+.beach:not(:first-child){background:var(--deep);padding:0 20px 20px}
+.beach:not(:first-child):before{content:none}
+.beach:not(:first-child)>img{position:static;flex:1 1 180px;height:180px;min-height:0;width:calc(100% + 40px);margin:0 -20px 16px}
+@media(max-width:1000px){.beaches{grid-template-columns:1fr 1fr;grid-auto-rows:auto}.beach:first-child{grid-row:auto;min-height:420px}}
+@media(max-width:600px){.beaches{grid-template-columns:1fr}.beach:first-child{grid-column:auto;min-height:360px;padding:20px}}
+
+.mapsec{margin-top:96px;background:var(--deep);color:#fff;padding:80px 0}
+.mapgrid{display:grid;grid-template-columns:300px 1fr;gap:36px}
+#map{height:600px;border-radius:16px;background:#aad3df;color:var(--ink);z-index:0}
+.places h3{font-size:1.15rem;margin:0 0 6px;display:flex;align-items:center;gap:10px}
+.places h3:before,.pin{content:"";width:14px;height:14px;border-radius:50%;background:var(--c)}
+.places>div+div{margin-top:28px}
+.places button{font:inherit;color:#e4eef0;background:none;border:0;border-bottom:1px solid #ffffff24;width:100%;text-align:left;padding:10px 0;cursor:pointer}
+.places button:hover,.places button[aria-pressed=true]{color:#fff;border-color:var(--gold)}
+.pin{display:block;width:24px!important;height:24px!important;border:3px solid #fff;box-shadow:0 2px 8px #0007}
+.leaflet-popup-content{margin:0!important;width:230px!important;font:inherit;font-size:.9rem}
+.leaflet-popup-content-wrapper{border-radius:12px!important;overflow:hidden;padding:0!important}
+.leaflet-popup-content img{height:130px}
+.leaflet-popup-content div{padding:12px 14px 14px;line-height:1.45}
+.leaflet-popup-content b{display:block;font-family:var(--serif);font-size:1.1rem;margin-bottom:4px}
+.leaflet-popup-content .more{display:inline-block;margin-top:8px;font-weight:700}
+.leaflet-container a.leaflet-popup-close-button{color:#fff;background:#062a3a99;border-radius:50%;top:6px;right:6px}
+@media(max-width:860px){.mapgrid{grid-template-columns:1fr;gap:26px}#map{height:430px;order:-1}.places{display:grid;grid-template-columns:1fr 1fr;column-gap:22px}.places>div+div{margin-top:0}.places>div{min-width:0}.mapsec{padding:60px 0}}
+
+.villages{display:grid;grid-template-columns:repeat(6,1fr);gap:36px 22px}
+.villages li{grid-column:span 2;min-width:0}
+.villages li:nth-child(-n+2){grid-column:span 3}
+.villages img{border-radius:14px;aspect-ratio:3/2;margin-bottom:6px}
+.villages li:nth-child(-n+2) img{aspect-ratio:16/9}
+.villages h3{font-size:1.35rem;color:var(--sea);margin:8px 0 4px}
+.villages p{color:#3c4a54}
+@media(max-width:760px){.villages{grid-template-columns:1fr;gap:30px}.villages li,.villages li:nth-child(-n+2){grid-column:auto}}
+
+.routes{display:grid;grid-template-columns:repeat(3,1fr);background:var(--sand);border-radius:18px}
+.routes li{padding:30px 28px}
+.routes li+li{border-left:1px solid #e3d9c4}
+.routes .ic{color:var(--emerald);width:30px;height:30px}
+.routes h3{font-size:1.25rem;color:var(--sea);margin:12px 0 8px}
+.note{margin-top:16px;font-size:.94rem;color:var(--muted)}
+.around{margin-top:56px;display:grid;grid-template-columns:1fr 1.2fr;gap:44px;align-items:center}
+.around h3{font-size:1.7rem;margin-bottom:12px}
+.around img{border-radius:16px;aspect-ratio:16/10;margin-bottom:6px}
+@media(max-width:860px){.routes,.around{grid-template-columns:1fr}.routes li+li{border-left:0;border-top:1px solid #e3d9c4}.around{gap:24px}}
+
+.guides{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.guides a{display:block;color:inherit;text-decoration:none}
+.guides img{border-radius:14px;aspect-ratio:16/10}
+.guides h3{font-size:1.25rem;color:var(--sea);margin:14px 0 6px}
+.guides a:hover h3{text-decoration:underline;text-underline-offset:4px}
+.guides p{font-size:.95rem;color:#3c4a54}
+
+.tips{display:grid;grid-template-columns:1fr 1fr;gap:20px 48px}
+.tips li{display:flex;gap:14px}
+.tips .ic{color:var(--emerald);margin-top:2px}
+@media(max-width:760px){.tips{grid-template-columns:1fr}}
+
+footer{margin-top:96px;background:var(--deep);color:#c9d6dd;padding:52px 0;font-size:.9rem}
+footer a{color:#fff}
+footer .cols{display:grid;grid-template-columns:1fr 1.3fr;gap:44px}
+footer .cols>div{min-width:0}
+footer h3{color:#fff;font-size:1.1rem;margin-bottom:12px}
+footer p+p{margin-top:12px}
+footer li{padding:2px 0;overflow-wrap:anywhere}
+.langs{display:flex;flex-wrap:wrap;gap:8px 16px}
+@media(max-width:760px){footer .cols{grid-template-columns:1fr}section.s{padding-top:72px}.wrap{padding:0 20px}}
+h1,h2,h3,.facts b,.facts span{overflow-wrap:anywhere;hyphens:auto}
+.facts li>div{min-width:0}
+.places h3:before{flex:none}
+@media(max-width:600px){
+ .brand{font-size:1.1rem;line-height:1.1;white-space:normal;min-width:0;gap:8px}.brand i{width:26px;height:26px;flex:none}
+ .langsel select{width:104px;padding:7px 8px}.burger{flex:none}
+ .hero h1{font-size:clamp(2.2rem,11vw,2.8rem)}
+ .hero:after{background:linear-gradient(180deg,#06293a8c 0,#06293a00 130px),linear-gradient(180deg,#062a3a00 20%,#062a3a99 44%,#062a3ac7)}
+ .hero>img{object-position:42% 50%}
+ .facts .ic{width:20px;height:20px}.facts b{font-size:1.08rem}
+ .beach:first-child{min-height:430px}.beach:first-child:before{background:linear-gradient(180deg,#062a3a00 38%,#062a3ae6 66%,#062a3af2)}
+}
+
+.hero{overflow:hidden}
+.hero>img{transform-origin:58% 22%;animation:drift 28s ease-out both}
+@keyframes drift{to{transform:scale(1.1)}}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:16px 26px;margin-top:28px}
+.actions .btn{margin:0}
+.wx{font-size:.92rem;line-height:1.4;visibility:hidden}
+.wx.on{visibility:visible}
+.wx b{display:block;font-size:1.12rem}
+.wx a{color:inherit}
+
+.zoom{position:absolute;z-index:1;top:8px;left:8px;width:40px;height:40px;border:0;border-radius:50%;background:#062a3a99;color:#fff;display:grid;place-items:center;cursor:zoom-in}
+.zoom:hover{background:var(--deep)}
+.zoom .ic{width:18px;height:18px}
+.ph{display:block;width:100%;border:0;padding:0;background:none;cursor:zoom-in;border-radius:14px}
+html:has(.gal[open]){overflow:hidden}
+.gal{border:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#041c27;color:#fff}
+.track{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.track figure{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:64px 16px 24px}
+.track img{width:auto;height:auto;max-width:100%;max-height:calc(100dvh - 150px);min-height:0;object-fit:contain;background:none;border-radius:6px}
+.track figcaption{text-align:center}
+.track figcaption b{display:block;font-family:var(--serif);font-size:1.25rem}
+.track .cr{color:#c9d6dd}
+.gal>button{position:absolute;z-index:1;width:48px;height:48px;border:0;border-radius:50%;background:#ffffff24;color:#fff;display:grid;place-items:center;cursor:pointer}
+.gal>button:hover{background:#ffffff40}
+.gal .close{top:12px;right:12px}.gal .prev{left:16px;top:calc(50% - 24px)}.gal .next{right:16px;top:calc(50% - 24px)}
+@media(pointer:coarse){.gal .prev,.gal .next{display:none}}
+
+.guide header.top{background:var(--marble);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.ghead{padding-top:94px}
+.ghead h1{font-size:clamp(2.1rem,5vw,3.7rem);max-width:18ch}
+.ghead .lead{font-size:1.18rem;color:#2b3a44;max-width:44em;margin-top:18px}
+.ghead img{border-radius:18px;height:min(58vh,580px);view-transition-name:photo;margin-bottom:6px}
+.ghead h1{margin-top:26px}
+.article{max-width:720px;margin:0 auto;padding:30px 24px 0}
+.article h2{font-size:1.7rem;color:var(--sea);margin:38px 0 10px}
+.article p{font-size:1.06rem;color:#2b3a44}
+.tipbox{margin-top:44px;background:var(--sand);border-radius:18px;padding:28px}
+.tipbox h2{margin:0 0 14px;font-size:1.4rem}
+.tipbox li{display:flex;gap:12px;padding:6px 0}
+.tipbox .ic{color:var(--emerald);margin-top:2px}
+.article .srcs{margin-top:30px;font-size:.9rem;color:var(--muted)}
+.article .btn{margin-top:30px}
+@media(max-width:600px){.ghead{padding-top:84px}.ghead img{height:290px}}
+::view-transition-group(photo){animation-duration:.5s;animation-timing-function:cubic-bezier(.2,.7,.2,1)}
+::view-transition-old(photo),::view-transition-new(photo){height:100%;object-fit:cover}
+@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+"""
+
+JS = """
+const top_=document.querySelector('header.top'),burger=document.querySelector('.burger');
+const solid=()=>top_.classList.toggle('solid',scrollY>60);solid();addEventListener('scroll',solid,{passive:true});
+const menu=o=>{top_.classList.toggle('open',o);burger.setAttribute('aria-expanded',o)};
+burger.onclick=()=>menu(!top_.classList.contains('open'));
+document.querySelectorAll('nav.links a').forEach(a=>a.onclick=()=>menu(false));
+addEventListener('keydown',ev=>{if(ev.key==='Escape')menu(false)});
+// Η φωτογραφία της κάρτας που πατήθηκε «γίνεται» η φωτογραφία του οδηγού
+document.querySelectorAll('.beach h3 a,.guides a').forEach(a=>a.addEventListener('click',()=>{
+  document.querySelectorAll('main img').forEach(i=>i.style.viewTransitionName='');
+  a.closest('.beach,.guides a').querySelector('img').style.viewTransitionName='photo';
+}));
+const gal=document.querySelector('.gal');
+if(gal){
+  const track=gal.querySelector('.track'),go=d=>track.scrollBy({left:d*track.clientWidth,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+  document.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>{gal.showModal();track.scrollLeft=b.dataset.i*track.clientWidth});
+  gal.querySelector('.close').onclick=()=>gal.close();
+  gal.querySelector('.prev').onclick=()=>go(-1);gal.querySelector('.next').onclick=()=>go(1);
+  gal.onkeydown=ev=>{const d={ArrowLeft:-1,ArrowRight:1}[ev.key];if(d){ev.preventDefault();go(d)}};
+  track.onclick=ev=>{if(ev.target.tagName==='FIGURE')gal.close()};
+}
+const wx=document.querySelector('.wx');
+if(wx)fetch('https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=40.78&lon=24.71').then(r=>r.ok?r.json():Promise.reject()).then(j=>{
+  const now=j.properties.timeseries.filter(x=>new Date(x.time)<=Date.now()).pop()||j.properties.timeseries[0],d=now.data.instant.details;
+  const [n,e,s,w]=wx.dataset.dir,dir=[n,n+e,e,s+e,s,s+w,w,n+w][Math.round(d.wind_from_direction/45)%8];
+  const bft=Math.round(Math.cbrt((d.wind_speed/.836)**2));
+  wx.querySelector('b').textContent=`${Math.round(d.air_temperature)}°C, ${wx.dataset.wind} ${dir} ${bft} Bft`;
+  wx.classList.add('on');
+}).catch(()=>{});
+addEventListener('load',()=>{
+  if(!window.L)return;
+  const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  // Στο κινητό ο χάρτης μετακινείται με δύο δάχτυλα, ώστε να μη μπλοκάρει το scroll της σελίδας
+  const map=L.map('map',{scrollWheelZoom:false,dragging:!matchMedia('(pointer:coarse)').matches});
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:17,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+  const btns=[...document.querySelectorAll('.places button')];
+  const marks=PLACES.map((p,i)=>L.marker([p.lat,p.lon],{title:p.name,alt:p.name,icon:L.divIcon({className:'',iconSize:[24,24],popupAnchor:[0,-10],html:`<span class="pin" style="--c:${p.color}"></span>`})})
+    .addTo(map).bindPopup(p.html,{maxWidth:230,minWidth:230})
+    .on('popupopen',()=>btns[i].setAttribute('aria-pressed',true)).on('popupclose',()=>btns[i].setAttribute('aria-pressed',false)));
+  const all=L.featureGroup(marks).getBounds();
+  map.fitBounds(all,{padding:[36,36]});
+  btns.forEach((b,i)=>b.onclick=()=>{
+    if(innerWidth<=860)document.getElementById('map').scrollIntoView({block:'center',behavior:still?'auto':'smooth'});
+    map.setView(marks[i].getLatLng(),12,{animate:!still});marks[i].openPopup();
+  });
+});
+"""
+
+
+def head(lang, title, desc, slug, photo, ld, leaflet=False):
+    to = lambda l: SITE + (gurl(l, slug) if slug else path(l))
+    alts = "".join(f'<link rel="alternate" hreflang="{hl(l)}" href="{to(l)}">' for l in LANGS) + f'<link rel="alternate" hreflang="x-default" href="{to("en")}">'
+    ld = json.dumps({"@context": "https://schema.org", **ld}, ensure_ascii=False).replace("</", "<\\/")
+    lf = ('<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" '
+          'integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">') if leaflet else ""
     return f"""<!DOCTYPE html>
 <html lang="{hl(lang)}">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
-<meta name="google-site-verification" content="bIGBCT5ZKMfr6wYTzHqtlYJxI6Z6y_axiCzH9b8dbJc" />
-<link rel="canonical" href="{canon}">
+<meta name="google-site-verification" content="bIGBCT5ZKMfr6wYTzHqtlYJxI6Z6y_axiCzH9b8dbJc">
+<link rel="canonical" href="{to(lang)}">
 {alts}
 <meta property="og:type" content="website"><meta property="og:title" content="{e(title)}">
-<meta property="og:description" content="{e(desc)}"><meta property="og:image" content="{ogimg}">
-<meta property="og:url" content="{canon}"><meta property="og:locale" content="{hl(lang)}">
+<meta property="og:description" content="{e(desc)}"><meta property="og:image" content="{e(img(photo, 1280))}">
+<meta property="og:url" content="{to(lang)}"><meta property="og:locale" content="{hl(lang)}">
 <meta property="og:site_name" content="{e(C['i18n'][lang]['brand'])}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(desc)}">
-<meta name="twitter:image" content="{ogimg}">
+<meta name="twitter:image" content="{e(img(photo, 1280))}">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230f8b6f'/%3E%3Cpath d='M10 40c8-6 14-6 22 0s14 6 22 0' stroke='%23fff' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
-<style>{CSS}</style>"""
+{lf}<style>{CSS}</style>
+<script type="application/ld+json">{ld}</script>
+</head>
+"""
 
 
-def topbar(lang, opts_for):
+def bar(lang, slug):
+    """Επάνω μπάρα. slug: ο οδηγός που βλέπουμε, ή κενό στην αρχική."""
     t = C["i18n"][lang]
-    opts = "".join(f'<option value="{opts_for(l)}"{" selected" if l == lang else ""}>{e(C["i18n"][l]["name"])}</option>' for l in LANGS)
-    return f"""<header class="top"><div class="wrap">
+    nav, home = t["nav"], path(lang) if slug else ""
+    to = lambda l: gurl(l, slug) if slug else path(l)
+    opts = "".join(f'<option value="{to(l)}"{" selected" if l == lang else ""}>{e(C["i18n"][l]["name"])}</option>' for l in LANGS)
+    links = "".join(f'<a href="{home}#{i}">{e(x)}</a>' for i, x in (("beaches", nav["beaches"]), ("villages", nav["villages"]),
+                    ("getting", nav["getting"]), ("guides", t["guides_h"]), ("tips", nav["tips"])))
+    return f"""<body{' class="guide"' if slug else ''}>
+<header class="top"><div class="wrap">
   <a class="brand" href="{path(lang)}"><i></i>{e(t['brand'])}</a>
-  <label class="langsel" aria-label="{e(t['lang_label'])}"><select onchange="location.href=this.value">{opts}</select></label>
-</div></header>"""
-
-
-def footer(lang):
-    t = C["i18n"][lang]
-    return f"""<footer><div class="wrap cols">
-  <div>
-    <h4>{e(t['brand'])}</h4>
-    <p>{e(t['disclaimer'])}</p>
-    <p class="langs" style="margin-top:14px">{''.join(f'<a href="{path(l)}">{e(C["i18n"][l]["name"])}</a>' for l in LANGS)}</p>
-  </div>
-  <div>
-    <h4>{e(t['photo_credits'])}</h4>
-    <ul>{''.join(f'<li>{credit(k)}</li>' for k in P)}</ul>
-  </div>
-</div></footer>
-</body></html>
+  <nav class="links" id="nav">{links}</nav>
+  <label class="langsel"><select aria-label="{e(t['lang_label'])}" onchange="location.href=this.value">{opts}</select></label>
+  <button class="burger" type="button" aria-label="{e(t['menu'])}" aria-expanded="false" aria-controls="nav">{ic('menu')}</button>
+</div></header>
 """
 
 
 def guide_page(lang, g):
     t, gt = C["i18n"][lang], g["i18n"][lang]
-    alts = "".join(f'<link rel="alternate" hreflang="{hl(l)}" href="{gurl(l, g["slug"])}">' for l in LANGS) + f'<link rel="alternate" hreflang="x-default" href="{gurl("en", g["slug"])}">'
-    ld = {"@context": "https://schema.org", "@type": "Article", "headline": gt["h1"], "description": gt["description"],
-          "inLanguage": hl(lang), "dateModified": g["updated"], "image": img(g["photo"], 1200), "mainEntityOfPage": gurl(lang, g["slug"])}
+    k = g["photo"]
     secs = "".join(f"<h2>{e(h)}</h2><p>{e(p)}</p>" for h, p in gt["sections"])
-    tips = "".join(f"<li>{e(x)}</li>" for x in gt["tips"])
-    srcs = " ".join(f'<a href="{e(s["url"])}" target="_blank" rel="noopener">{e(s["name"])}</a>' for s in g["sources"])
-    return (head(lang, gt["title"], gt["description"], gurl(lang, g["slug"]), alts, img(g["photo"], 1200))
-            + f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head><body>'
-            + topbar(lang, lambda l: gpath(l, g["slug"]))
-            + f"""<section class="ghero" style="--hero:url('{img(g['photo'])}')"><div class="wrap">
-  <span class="kicker">{e(t['hero_kicker'])}</span><h1>{e(gt['h1'])}</h1></div>
-  <div class="credit">{short_credit(g['photo'])}</div></section>
-<article class="article">
-  <p class="lead">{e(gt['intro'])}</p>
-  {secs}
-  <div class="tipbox"><h3>{e(t['tips_box'])}</h3><ul>{tips}</ul></div>
-  <p class="srcs">{e(t['sources'])}: {srcs} · {e(t['updated'])}: {g['updated']}</p>
-  <a class="backl" href="{path(lang)}">← {e(t['back'])}</a>
-</article>"""
-            + footer(lang))
-
-
-def guides_html(lang):
-    gs = C.get("guides", [])
-    if not gs:
-        return ""
-    t = C["i18n"][lang]
-    cards = "".join(f'<a class="gcard" href="{gpath(lang, g["slug"])}"><div class="ph" style="--ph:url(\'{img(g["photo"], 800)}\')"></div>'
-                    f'<div class="tx"><h3>{e(g["i18n"][lang]["h1"])}</h3><p>{e(g["i18n"][lang]["description"][:150])}…</p>'
-                    f'<span class="more">{e(t["read"])} →</span></div></a>' for g in gs)
-    return f'<section id="guides"><div class="wrap"><div class="sh"><h2>{e(t["guides_h"])}</h2></div><div class="glist">{cards}</div></div></section>'
-
-
-def page(lang):
-    t = C["i18n"][lang]
-    alts = "".join(f'<link rel="alternate" hreflang="{hl(l)}" href="{url(l)}">' for l in LANGS) + f'<link rel="alternate" hreflang="x-default" href="{url("en")}">'
-    opts = "".join(f'<option value="{path(l)}"{" selected" if l == lang else ""}>{e(C["i18n"][l]["name"])}</option>' for l in LANGS)
-    facts = "".join(f'<div class="fact"><div class="ic">{a}</div><b>{e(b)}</b><span>{e(c)}</span></div>' for a, b, c in t["facts"])
-    routes = "".join(f'<div class="route"><h3>{e(h)}</h3><p>{e(p)}</p></div>' for h, p in t["getting"])
-    # Η σειρά των παραλιών στο content.json αντιστοιχεί σε αυτά τα slugs οδηγών (βλ. AGENT.md).
-    # Μόλις υπάρξει οδηγός, η κάρτα γίνεται αυτόματα link προς αυτόν.
-    BEACH_GUIDES = ["giola", "marble-beach", "golden-beach", "paradise-beach", "aliki"]
-    have = {g["slug"] for g in C.get("guides", [])}
-    def bcard(i, h, p):
-        slug = BEACH_GUIDES[i] if i < len(BEACH_GUIDES) else None
-        if slug in have:
-            return (f'<a class="card link" href="{gpath(lang, slug)}"><h3>{e(h)}</h3><p>{e(p)}</p>'
-                    f'<span class="cmore">{e(t["read"])} →</span></a>')
-        return f'<div class="card"><h3>{e(h)}</h3><p>{e(p)}</p></div>'
-    beaches = "".join(bcard(i, h, p) for i, (h, p) in enumerate(t["beaches"]))
-    vill = "".join(f'<li><b>{e(h)}</b><span>{e(p)}</span></li>' for h, p in t["villages"])
-    tips = "".join(f"<li>{e(x)}</li>" for x in t["tips"])
-    ld = {"@context": "https://schema.org", "@type": "TouristDestination", "name": "Thassos", "url": url(lang),
-          "description": t["description"], "image": img("giola", 1200), "inLanguage": hl(lang),
-          "geo": {"@type": "GeoCoordinates", "latitude": 40.68, "longitude": 24.65}}
-    nav = t["nav"]
-    return f"""<!DOCTYPE html>
-<html lang="{hl(lang)}">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{e(t['title'])}</title>
-<meta name="description" content="{e(t['description'])}">
-<meta name="google-site-verification" content="bIGBCT5ZKMfr6wYTzHqtlYJxI6Z6y_axiCzH9b8dbJc" />
-<link rel="canonical" href="{url(lang)}">
-{alts}
-<meta property="og:type" content="website"><meta property="og:title" content="{e(t['title'])}">
-<meta property="og:description" content="{e(t['description'])}"><meta property="og:image" content="{img('sunrise', 1200)}">
-<meta property="og:url" content="{url(lang)}"><meta property="og:locale" content="{hl(lang)}">
-<meta property="og:site_name" content="{e(t['brand'])}">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{e(t['title'])}"><meta name="twitter:description" content="{e(t['description'])}">
-<meta name="twitter:image" content="{img('sunrise', 1200)}">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230f8b6f'/%3E%3Cpath d='M10 40c8-6 14-6 22 0s14 6 22 0' stroke='%23fff' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
-<style>{CSS}</style>
-<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
-</head>
-<body>
-<header class="top"><div class="wrap">
-  <a class="brand" href="{path(lang)}"><i></i>{e(t['brand'])}</a>
-  <nav class="links"><a href="#getting">{e(nav['getting'])}</a><a href="#beaches">{e(nav['beaches'])}</a><a href="#villages">{e(nav['villages'])}</a><a href="#guides">{e(C['i18n'][lang]['guides_h'])}</a><a href="#tips">{e(nav['tips'])}</a></nav>
-  <label class="langsel" aria-label="{e(t['lang_label'])}"><select onchange="location.href=this.value">{opts}</select></label>
-</div></header>
-
-<section class="hero" style="--hero:url('{img('sunrise', 2000)}')">
-  <div class="wrap">
-    <span class="kicker">{e(t['hero_kicker'])}</span>
-    <h1>{e(t['hero_title'])}</h1>
-    <p>{e(t['hero_sub'])}</p>
-    <a class="btn" href="#getting">{e(t['cta'])} →</a>
-  </div>
-  <div class="credit">{short_credit('sunrise')}</div>
-</section>
-
-<div class="wrap"><div class="facts">{facts}</div></div>
-
-<section id="getting"><div class="wrap">
-  <div class="sh"><h2>{e(t['getting_h'])}</h2></div>
-  <div class="routes">{routes}</div>
-  <p class="note">{e(t['getting_note'])}</p>
-  <div class="around">
-    <div><h3>{e(t['around_h'])}</h3><p>{e(t['around'])}</p></div>
-    <figure><img loading="lazy" src="{img('village', 1200)}" alt="Mountain village on Thassos"><figcaption>{short_credit('village')}</figcaption></figure>
-  </div>
-</div></section>
-
-<section id="beaches"><div class="wrap">
-  <div class="sh"><h2>{e(t['beaches_h'])}</h2></div>
-  <div class="cards">{beaches}</div>
-</div></section>
-
-<section id="villages"><div class="wrap">
-  <div class="sh"><h2>{e(t['villages_h'])}</h2></div>
-  <div class="vgrid">
-    <ul class="vlist">{vill}</ul>
-    <figure><img loading="lazy" src="{img('theologos', 1200)}" alt="Theologos village, Thassos"><figcaption>Theologos · {short_credit('theologos')}</figcaption></figure>
-  </div>
-</div></section>
-
-{guides_html(lang)}
-<section id="tips"><div class="wrap">
-  <div class="sh"><h2>{e(t['tips_h'])}</h2></div>
-  <ul class="tips">{tips}</ul>
-  <figure class="space"><img loading="lazy" src="{img('beach_aerial', 1800)}" alt="Aerial view of a beach on Thassos"></figure>
-  <figcaption>{short_credit('beach_aerial')}</figcaption>
-</div></section>
-
-<footer><div class="wrap cols">
-  <div>
-    <h4>{e(t['brand'])}</h4>
-    <p>{e(t['disclaimer'])}</p>
-    <p style="margin-top:10px">{e(t['updated_label'])}: {C['updated']}</p>
-    <p class="langs" style="margin-top:14px">{''.join(f'<a href="{path(l)}">{e(C["i18n"][l]["name"])}</a>' for l in LANGS)}</p>
-  </div>
-  <div>
-    <h4>{e(t['photo_credits'])}</h4>
-    <ul>{''.join(f'<li>{credit(k)}</li>' for k in P)}</ul>
-  </div>
-</div></footer>
+    tips = "".join(f"<li>{ic('check')}<span>{e(x)}</span></li>" for x in gt["tips"])
+    srcs = ", ".join(f'<a href="{e(x["url"])}" target="_blank" rel="noopener">{e(x["name"])}</a>' for x in g["sources"])
+    ld = {"@type": "Article", "headline": gt["h1"], "description": gt["description"], "inLanguage": hl(lang),
+          "dateModified": g["updated"], "image": img(k, 1280), "mainEntityOfPage": SITE + gurl(lang, g["slug"])}
+    return head(lang, gt["title"], gt["description"], g["slug"], k, ld) + bar(lang, g["slug"]) + f"""<main>
+<div class="wrap ghead"><img src="{img(k, 1280)}" alt="{e(gt['h1'])}" fetchpriority="high">{credit(k)}<h1>{e(gt['h1'])}</h1><p class="lead">{e(gt['intro'])}</p></div>
+<article class="article">{secs}
+  <div class="tipbox"><h2>{e(t['tips_box'])}</h2><ul>{tips}</ul></div>
+  <p class="srcs">{e(t['sources'])}: {srcs}<br>{e(t['updated'])}: {g['updated']}</p>
+  <a class="btn" href="{path(lang)}">{e(t['back'])}</a>
+</article></main>
+<footer><div class="wrap cols"><div><h3>{e(t['brand'])}</h3><p>{e(t['disclaimer'])}</p>
+<p class="langs">{''.join(f'<a href="{gurl(l, g["slug"])}">{e(C["i18n"][l]["name"])}</a>' for l in LANGS)}</p></div>
+<div><h3>{e(t['photo_credits'])}</h3><ul>{full_credit(k, gt['h1'])}</ul></div></div></footer>
+<script>{JS}</script>
 </body></html>
 """
 
 
+def page(lang):
+    t = C["i18n"][lang]
+    nav, wx = t["nav"], t["weather"]
+
+    def link(slug, text):
+        return f'<a href="{gurl(lang, slug)}">{text}</a>' if slug in GUIDES else text
+
+    beaches = "".join(
+        f'<article class="beach"><img src="{img(k, 1280 if i == 0 else 960)}" alt="{e(h)}" loading="lazy">{credit(k)}'
+        f'<button class="zoom" type="button" data-i="{i}" aria-label="{e(h)}">{ic("expand")}</button>'
+        f'<h3>{link(slug, e(h))}</h3><p>{e(p)}</p>'
+        + (f'<span class="more" aria-hidden="true">{e(t["read"])}</span>' if slug in GUIDES else "") + "</article>"
+        for i, ((k, slug, _, _), (h, p)) in enumerate(zip(BEACHES, t["beaches"])))
+    villages = "".join(
+        f'<li><button class="ph" type="button" data-i="{i}"><img src="{img(k, 960)}" alt="{e(h)}" loading="lazy"></button>{credit(k)}<h3>{link(slug, e(h))}</h3><p>{e(p)}</p></li>'
+        for i, ((k, slug, _, _), (h, p)) in enumerate(zip(VILLAGES, t["villages"]), len(BEACHES)))
+
+    places = []
+    for color, src, texts in (("#0f8b6f", BEACHES, t["beaches"]), ("#d9a441", VILLAGES, t["villages"])):
+        for (k, slug, lat, lon), (h, p) in zip(src, texts):
+            more = f'<br><a class="more" href="{gurl(lang, slug)}">{e(t["read"])}</a>' if slug in GUIDES else ""
+            places.append({"name": h, "lat": lat, "lon": lon, "color": color,
+                           "html": f'<img src="{img(k, 500)}" alt=""><div><b>{e(h)}</b>{e(p)}{more}<br>{credit(k)}</div>'})
+    plist = lambda texts: "<ul>" + "".join(f'<li><button type="button" aria-pressed="false">{e(h)}</button></li>' for h, _ in texts) + "</ul>"
+
+    facts = "".join(f"<li>{ic(i)}<div><b>{e(b)}</b><span>{e(s)}</span></div></li>"
+                    for i, (_, b, s) in zip(("ship", "sun", "waves", "gem"), t["facts"]))
+    routes = "".join(f"<li>{ic(i)}<h3>{e(h)}</h3><p>{e(p)}</p></li>" for i, (h, p) in zip(("ship", "ship", "plane"), t["getting"]))
+    guides = "".join(
+        f'<a href="{gurl(lang, s)}"><img src="{img(g["photo"], 960)}" alt="" loading="lazy">'
+        f'<h3>{e(g["i18n"][lang]["h1"])}</h3><p>{e(g["i18n"][lang]["description"])}</p></a>' for s, g in GUIDES.items())
+    tips = "".join(f"<li>{ic('check')}<span>{e(x)}</span></li>" for x in t["tips"])
+    names = {k: h for src, tx in ((BEACHES, t["beaches"]), (VILLAGES, t["villages"])) for (k, *_), (h, _) in zip(src, tx)}
+    names = {HERO: t["brand"], "village": t["around_h"], **names}
+    credits = "".join(full_credit(k, n) for k, n in names.items())
+    figs = "".join(f'<figure><img src="{img(k, 1280)}" alt="{e(h)}" loading="lazy"><figcaption><b>{e(h)}</b>{credit(k)}</figcaption></figure>'
+                   for src, tx in ((BEACHES, t["beaches"]), (VILLAGES, t["villages"])) for (k, *_), (h, _) in zip(src, tx))
+    c, pv, nx = (e(t["gallery"][x]) for x in ("close", "prev", "next"))
+    gallery = (f'<dialog class="gal"><button class="close" type="button" aria-label="{c}">{ic("x")}</button>'
+               f'<button class="prev" type="button" aria-label="{pv}">{ic("left")}</button><button class="next" type="button" aria-label="{nx}">{ic("right")}</button>'
+               f'<div class="track">{figs}</div></dialog>')
+    data = json.dumps(places, ensure_ascii=False).replace("</", "<\\/")
+
+    ld = {"@type": "TouristDestination", "name": "Thassos", "url": SITE + path(lang), "description": t["description"],
+          "image": img(HERO, 1280), "inLanguage": hl(lang), "geo": {"@type": "GeoCoordinates", "latitude": 40.68, "longitude": 24.65}}
+    return head(lang, t["title"], t["description"], "", HERO, ld, leaflet=True) + bar(lang, "") + f"""<main>
+<div class="hero"><img src="{img(HERO, 2400)}" alt="" fetchpriority="high">{credit(HERO)}<div class="wrap">
+  <p class="where">{e(t['hero_kicker'])}</p>
+  <h1>{e(t['hero_title'])}</h1>
+  <p class="sub">{e(t['hero_sub'])}</p>
+  <div class="actions"><a class="btn" href="#getting">{e(t['cta'])}</a>
+  <p class="wx" data-wind="{e(wx['wind'])}" data-dir="{e(wx['compass'])}"><b>&nbsp;</b>{e(wx['now'])}, <a href="https://www.met.no/en" target="_blank" rel="noopener">MET Norway</a></p></div>
+</div></div>
+<div class="wrap"><ul class="facts">{facts}</ul></div>
+
+<section class="s" id="beaches"><div class="wrap"><h2>{e(t['beaches_h'])}</h2><div class="beaches">{beaches}</div></div></section>
+
+<section class="mapsec" id="mapsec"><div class="wrap"><h2>{e(t['map_h'])}</h2><div class="mapgrid">
+  <div class="places"><div><h3 style="--c:#0f8b6f">{e(nav['beaches'])}</h3>{plist(t['beaches'])}</div><div><h3 style="--c:#d9a441">{e(t['villages_h'])}</h3>{plist(t['villages'])}</div></div>
+  <div id="map"></div>
+</div></div></section>
+
+<section class="s" id="villages"><div class="wrap"><h2>{e(t['villages_h'])}</h2><ul class="villages">{villages}</ul></div></section>
+
+<section class="s" id="getting"><div class="wrap"><h2>{e(t['getting_h'])}</h2><ul class="routes">{routes}</ul><p class="note">{e(t['getting_note'])}</p>
+  <div class="around"><div><h3>{e(t['around_h'])}</h3><p>{e(t['around'])}</p></div><div><img src="{img('village', 1200)}" alt="" loading="lazy">{credit('village')}</div></div>
+</div></section>
+
+<section class="s" id="guides"><div class="wrap"><h2>{e(t['guides_h'])}</h2><div class="guides">{guides}</div></div></section>
+
+<section class="s" id="tips"><div class="wrap"><h2>{e(t['tips_h'])}</h2><ul class="tips">{tips}</ul></div></section>
+</main>
+{gallery}
+<footer><div class="wrap cols">
+  <div><h3>{e(t['brand'])}</h3><p>{e(t['disclaimer'])}</p><p>{e(t['updated_label'])}: {C['updated']}</p>
+  <p class="langs">{''.join(f'<a href="{path(l)}">{e(C["i18n"][l]["name"])}</a>' for l in LANGS)}</p></div>
+  <div><h3>{e(t['photo_credits'])}</h3><ul>{credits}</ul></div>
+</div></footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+<script>const PLACES={data};{JS}</script>
+</body></html>
+"""
+
+
+def write(rel, text):
+    f = os.path.join(ROOT, *rel.strip("/").split("/"))
+    os.makedirs(os.path.dirname(f), exist_ok=True)
+    with open(f, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
+
+
 def main():
-    for lang in LANGS:
-        d = ROOT if lang == "en" else os.path.join(ROOT, lang)
-        os.makedirs(d, exist_ok=True)
-        open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(page(lang))
-    for g in C.get("guides", []):
-        for lang in LANGS:
-            d = os.path.join(ROOT, g["slug"]) if lang == "en" else os.path.join(ROOT, lang, g["slug"])
-            os.makedirs(d, exist_ok=True)
-            open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(guide_page(lang, g))
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
-    for lang in LANGS:
-        alts = "".join(f'<xhtml:link rel="alternate" hreflang="{hl(l)}" href="{url(l)}"/>' for l in LANGS)
-        sm.append(f"<url><loc>{url(lang)}</loc><lastmod>{C['updated']}</lastmod>{alts}</url>")
-    for g in C.get("guides", []):
-        for lang in LANGS:
-            alts = "".join(f'<xhtml:link rel="alternate" hreflang="{hl(l)}" href="{gurl(l, g["slug"])}"/>' for l in LANGS)
-            sm.append(f"<url><loc>{gurl(lang, g['slug'])}</loc><lastmod>{g['updated']}</lastmod>{alts}</url>")
-    sm.append("</urlset>\n")
-    open(os.path.join(ROOT, "sitemap.xml"), "w").write("\n".join(sm))
-    open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
+
+    def entry(to, date):
+        alts = "".join(f'<xhtml:link rel="alternate" hreflang="{hl(l)}" href="{SITE}{to(l)}"/>' for l in LANGS)
+        sm.extend(f"<url><loc>{SITE}{to(l)}</loc><lastmod>{date}</lastmod>{alts}</url>" for l in LANGS)
+
+    for l in LANGS:
+        write(path(l) + "index.html", page(l))
+    entry(path, C["updated"])
+    for slug, g in GUIDES.items():
+        for l in LANGS:
+            write(gurl(l, slug) + "index.html", guide_page(l, g))
+        entry(lambda l: gurl(l, slug), g["updated"])
+    write("sitemap.xml", "\n".join(sm + ["</urlset>\n"]))
+    write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
     print("OK:", ", ".join(LANGS))
 
 
