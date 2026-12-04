@@ -36,6 +36,14 @@
 14. Potos and Limenaria · `potos-limenaria`
 15. Thassos honey and local products · `honey-local-products`
 16. Hiking on Thassos (Ypsario, old paths) · `hiking`
+17. Kavala: old town, Imaret and the castle (day trip) · `kavala`
+18. Nestos Delta and Nestos Gorge: kayaking and birdwatching · `nestos`
+19. Xanthi old town (day trip) · `xanthi`
+20. Philippi: UNESCO archaeological site (day trip) · `philippi`
+
+Τα 17–20 είναι ημερήσιες εκδρομές από τη Θάσο. Γράψε τα από τη ματιά του επισκέπτη της Θάσου: πώς πάει
+(πλοίο + απόσταση με αυτοκίνητο από Κεραμωτή/Καβάλα), πόσο χρόνο θέλει, τι αξίζει να δει. Δεν μπαίνουν στις
+λίστες `BEACHES`/`VILLAGES`. Φωτογραφία από Unsplash ή Wikimedia, όπως πάντα.
 
 **Σημαντικό:** κράτα **ακριβώς** τα slugs της λίστας (π.χ. `golden-beach`). Με αυτά η αντίστοιχη κάρτα στην
 ενότητα «Παραλίες» της αρχικής γίνεται **αυτόματα** link προς τον νέο οδηγό, σε όλες τις γλώσσες.
