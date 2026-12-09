@@ -23,11 +23,11 @@
 1. Marble Beach (Saliara) · `marble-beach`
 2. Golden Beach (Chrysi Ammoudia) · `golden-beach`
 3. Aliki: beach and ancient marble quarry · `aliki`
-4. Ferries to Thassos: Keramoti and Kavala, a complete guide · `ferries`
-5. Panagia village · `panagia`
-6. Monastery of Archangel Michael · `archangel-michael-monastery`
-7. Limenas: ancient sites and the archaeological museum · `limenas`
-8. Paradise Beach · `paradise-beach`
+4. Paradise Beach · `paradise-beach`
+5. Ferries to Thassos: Keramoti and Kavala, a complete guide · `ferries`
+6. Panagia village · `panagia`
+7. Monastery of Archangel Michael · `archangel-michael-monastery`
+8. Limenas: ancient sites and the archaeological museum · `limenas`
 9. Theologos village · `theologos`
 10. Kazaviti (Prinos) villages · `kazaviti`
 11. Getting around Thassos: car, scooter, buses · `getting-around`
