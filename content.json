@@ -1,6 +1,6 @@
 {
   "site": "https://thassos-guide.pages.dev",
-  "updated": "2026-12-02",
+  "updated": "2026-12-09",
   "languages": [
     "en",
     "el",
@@ -1774,6 +1774,266 @@
             "Za mirnije mesto prošetajte nekoliko minuta dalje od glavnih prilaza i beach barova.",
             "Pitajte za ležaljke pre nego što sednete: u mnogim barovima su uz porudžbinu, u drugima imaju fiksnu cenu.",
             "Spojite jutro na plaži sa ručkom u Panagiji ili večerom pored luke u Skali Potamiji."
+          ]
+        }
+      }
+    },
+    {
+      "slug": "aliki",
+      "photo": "aliki",
+      "updated": "2026-12-09",
+      "sources": [
+        {
+          "name": "East Macedonia & Thrace Tourism (EMT Greece)",
+          "url": "https://www.emtgreece.com/en/proorismos/alyki-ancient-marble-quarry"
+        },
+        {
+          "name": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/points-of-interest/archaeological-site-of-alyki/1520645"
+        },
+        {
+          "name": "Atlas Obscura",
+          "url": "https://atlasobscura.com/places/aliki-ancient-marble-quarry"
+        },
+        {
+          "name": "Nikana.gr",
+          "url": "https://nikana.gr/en/tourist-guide/thassos/places/1760/alyki"
+        },
+        {
+          "name": "Which Greek Island",
+          "url": "https://www.whichgreekisland.co.uk/islands/thassos/sights/archaeological-site-aliki/"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Aliki Thassos: beach and ancient marble quarry guide",
+          "description": "Aliki on Thassos: two turquoise bays, an ancient marble quarry by the sea, temple and basilica ruins, the coastal path, parking and tips for your visit.",
+          "h1": "Aliki: swimming beside an ancient marble quarry",
+          "intro": "Aliki (also spelled Alyki) is a small green peninsula on the south-east coast of Thassos, about 32 km from Limenas and roughly 24 km from Potos. Two bays sit on either side of it, and at its tip lies a marble quarry that was worked for more than a thousand years. Few places in Greece let you swim in turquoise water a few steps from ancient columns and cut blocks of marble, which is why Aliki is one of the island's most memorable stops.",
+          "sections": [
+            [
+              "Where it is and how to get there",
+              "Aliki lies on the main road that circles the island, between Potamia and Astris. From Limenas, drive south along the east coast for about 45 minutes; from Potos or Limenaria it's a little shorter in the other direction. The beach is signposted from the road and you walk down a short slope. Parking is along the roadside lay-bys and behind the beach; it's free, but in July and August spaces run out quickly, so come early."
+            ],
+            [
+              "The two bays",
+              "The main bay, right below the road, has fine sand underwater, a gently sloping seabed and remarkably clear, turquoise water, with rocks on both sides. A few fish tavernas and cafés stand at the back, and sunbeds usually come with an order. The second bay, on the other side of the peninsula next to the ancient ruins, is part sand, part rock and much quieter. In ancient times both bays served as natural harbours."
+            ],
+            [
+              "The ancient marble quarry",
+              "The white marble of Thassos was famous across the ancient world, and Aliki was one of its main quarries. Work began around the 7th century BC and went on into the Byzantine era, more than a thousand years in total. Today you can still see the stepped faces where blocks were cut, half-finished columns and huge slabs, some of them now under the sea. The marble at the water's edge is very slippery, so step carefully."
+            ],
+            [
+              "Temples, basilicas and the coastal path",
+              "On the low ground above the eastern bay are the remains of two ancient temples, linked with the protection of sailors, and a small cult cave. Later, two early Christian basilicas of the 5th and 6th centuries AD were built nearby. The whole area is a protected archaeological site. A footpath starts at the far end of the taverna beach and loops around the headland, past the ruins and the quarry, with views over the open sea. A small chapel stands on the southern side of the cape."
+            ],
+            [
+              "When to go",
+              "Early morning and late afternoon are the best times: the light is softer, the water is calm and there are fewer people. In high season the main bay gets busy around midday. Spring and early autumn are ideal for walking around the ruins, as there's very little shade on the headland. The clear, rocky coastline is also popular with snorkellers and divers."
+            ]
+          ],
+          "tips": [
+            "Wear proper shoes or sandals for the path around the headland, and bring water: there's almost no shade.",
+            "Take a mask: the clear water around the rocks and the submerged marble is great for snorkelling.",
+            "Combine Aliki with a stop at Giola or a lunch in Potos on the same drive along the south coast."
+          ]
+        },
+        "el": {
+          "title": "Αλυκή Θάσου: παραλία και αρχαίο λατομείο μαρμάρου",
+          "description": "Η Αλυκή της Θάσου: δύο τιρκουάζ κόλποι, αρχαίο λατομείο μαρμάρου δίπλα στη θάλασσα, ναοί και βασιλικές, το μονοπάτι, πάρκινγκ και χρήσιμες συμβουλές.",
+          "h1": "Αλυκή: κολύμπι δίπλα σε ένα αρχαίο λατομείο μαρμάρου",
+          "intro": "Η Αλυκή είναι μια μικρή πράσινη χερσόνησος στη νοτιοανατολική ακτή της Θάσου, περίπου 32 χλμ. από τον Λιμένα και γύρω στα 24 χλμ. από τον Πόθο. Δύο κόλποι την αγκαλιάζουν από τις δύο πλευρές και στην άκρη της βρίσκεται ένα λατομείο μαρμάρου που δούλευε για πάνω από χίλια χρόνια. Λίγα μέρη στην Ελλάδα σού επιτρέπουν να κολυμπάς σε τιρκουάζ νερά λίγα βήματα από αρχαίους κίονες και κομμένους όγκους μαρμάρου, γι' αυτό η Αλυκή είναι από τις στάσεις που θυμάσαι στο νησί.",
+          "sections": [
+            [
+              "Πού βρίσκεται και πώς θα πάτε",
+              "Η Αλυκή βρίσκεται πάνω στον περιφερειακό δρόμο του νησιού, ανάμεσα στην Ποταμιά και την Αστρίδα. Από τον Λιμένα οδηγείτε νότια κατά μήκος της ανατολικής ακτής για περίπου 45 λεπτά· από τον Πόθο ή τα Λιμενάρια, από την άλλη μεριά, η απόσταση είναι λίγο μικρότερη. Η παραλία έχει πινακίδα από τον δρόμο και κατεβαίνετε μια μικρή πλαγιά με τα πόδια. Παρκάρετε στις εσοχές δίπλα στον δρόμο και πίσω από την παραλία· είναι δωρεάν, αλλά τον Ιούλιο και τον Αύγουστο οι θέσεις τελειώνουν γρήγορα, οπότε πηγαίνετε νωρίς."
+            ],
+            [
+              "Οι δύο κόλποι",
+              "Ο κύριος κόλπος, ακριβώς κάτω από τον δρόμο, έχει ψιλή άμμο στον βυθό, νερά που βαθαίνουν σιγά σιγά και εντυπωσιακά διάφανο, τιρκουάζ χρώμα, με βράχια στις δύο άκρες. Πίσω υπάρχουν λίγες ψαροταβέρνες και καφέ, και οι ξαπλώστρες συνήθως δίνονται με την παραγγελία. Ο δεύτερος κόλπος, στην άλλη πλευρά της χερσονήσου δίπλα στα αρχαία, είναι μισός με άμμο, μισός με βράχια, και έχει πολύ λιγότερο κόσμο. Στην αρχαιότητα και οι δύο κόλποι χρησίμευαν ως φυσικά λιμάνια."
+            ],
+            [
+              "Το αρχαίο λατομείο μαρμάρου",
+              "Το λευκό μάρμαρο της Θάσου ήταν φημισμένο σε όλο τον αρχαίο κόσμο και η Αλυκή ήταν ένα από τα κύρια λατομεία του. Η εξόρυξη ξεκίνησε γύρω στον 7ο αιώνα π.Χ. και συνεχίστηκε ως τα βυζαντινά χρόνια, πάνω από χίλια χρόνια συνολικά. Σήμερα βλέπετε ακόμα τα κλιμακωτά μέτωπα όπου κόβονταν οι όγκοι, μισοτελειωμένους κίονες και τεράστιες πλάκες, κάποιες πια μέσα στη θάλασσα. Το μάρμαρο στην άκρη του νερού γλιστράει πολύ, οπότε προσέχετε πού πατάτε."
+            ],
+            [
+              "Ναοί, βασιλικές και το μονοπάτι",
+              "Στο χαμηλό πλάτωμα πάνω από τον ανατολικό κόλπο σώζονται τα ερείπια δύο αρχαίων ναών, που συνδέονται με την προστασία των ναυτικών, και μια μικρή λατρευτική σπηλιά. Αργότερα χτίστηκαν εκεί κοντά δύο παλαιοχριστιανικές βασιλικές του 5ου και 6ου αιώνα μ.Χ. Όλη η περιοχή είναι προστατευόμενος αρχαιολογικός χώρος. Ένα μονοπάτι ξεκινά από την άκρη της παραλίας με τις ταβέρνες και κάνει τον γύρο του ακρωτηρίου, περνώντας από τα αρχαία και το λατομείο, με θέα στο ανοιχτό πέλαγος. Στη νότια πλευρά του ακρωτηρίου υπάρχει ένα μικρό εκκλησάκι."
+            ],
+            [
+              "Πότε να πάτε",
+              "Νωρίς το πρωί και αργά το απόγευμα είναι οι καλύτερες ώρες: το φως είναι πιο απαλό, η θάλασσα ήρεμη και ο κόσμος λιγότερος. Στην αιχμή της σεζόν ο κύριος κόλπος γεμίζει γύρω στο μεσημέρι. Η άνοιξη και οι αρχές του φθινοπώρου είναι ιδανικές για βόλτα στα αρχαία, γιατί στο ακρωτήρι σχεδόν δεν υπάρχει σκιά. Η καθαρή, βραχώδης ακτή αρέσει πολύ και σε όσους κάνουν snorkeling και κατάδυση."
+            ]
+          ],
+          "tips": [
+            "Φορέστε κανονικά παπούτσια ή σανδάλια για το μονοπάτι γύρω από το ακρωτήρι και πάρτε νερό: σκιά σχεδόν δεν υπάρχει.",
+            "Πάρτε μάσκα: τα καθαρά νερά γύρω από τα βράχια και τα βυθισμένα μάρμαρα είναι ιδανικά για snorkeling.",
+            "Συνδυάστε την Αλυκή με μια στάση στη Γκιόλα ή φαγητό στον Πόθο, στην ίδια διαδρομή στη νότια ακτή."
+          ]
+        },
+        "ro": {
+          "title": "Aliki Thassos: plaja și cariera antică de marmură",
+          "description": "Aliki, Thassos: două golfuri turcoaz, o carieră antică de marmură lângă mare, ruine de temple și bazilici, poteca de pe promontoriu, parcare și sfaturi utile.",
+          "h1": "Aliki: înot lângă o carieră antică de marmură",
+          "intro": "Aliki (scris uneori Alyki) este o mică peninsulă verde pe coasta de sud-est a insulei Thassos, la aproximativ 32 km de Limenas și cam 24 km de Potos. De o parte și de alta se află câte un golf, iar la vârful ei se găsește o carieră de marmură exploatată mai bine de o mie de ani. Puține locuri din Grecia îți permit să înoți în apă turcoaz la câțiva pași de coloane antice și blocuri tăiate în marmură, de aceea Aliki este una dintre opririle de neuitat ale insulei.",
+          "sections": [
+            [
+              "Unde se află și cum ajungi",
+              "Aliki se află pe drumul principal care înconjoară insula, între Potamia și Astris. Din Limenas conduci spre sud, de-a lungul coastei de est, cam 45 de minute; din Potos sau Limenaria, din direcția opusă, drumul e ceva mai scurt. Plaja este semnalizată de la drum și cobori pe jos o pantă scurtă. Parcarea se face în refugiile de pe marginea drumului și în spatele plajei; e gratuită, dar în iulie și august locurile se ocupă repede, așa că vino devreme."
+            ],
+            [
+              "Cele două golfuri",
+              "Golful principal, chiar sub drum, are nisip fin pe fund, intrare lină în apă și o apă turcoaz incredibil de limpede, cu stânci la ambele capete. În spate sunt câteva taverne cu pește și cafenele, iar șezlongurile vin de obicei la comandă. Al doilea golf, de cealaltă parte a peninsulei, lângă ruinele antice, este parțial cu nisip, parțial stâncos și mult mai liniștit. În Antichitate, ambele golfuri au servit drept porturi naturale."
+            ],
+            [
+              "Cariera antică de marmură",
+              "Marmura albă din Thassos era renumită în toată lumea antică, iar Aliki era una dintre principalele ei cariere. Exploatarea a început în jurul secolului al VII-lea î.Hr. și a continuat până în epoca bizantină, peste o mie de ani în total. Și astăzi se văd fețele în trepte de unde erau tăiate blocurile, coloane neterminate și lespezi uriașe, unele acum sub apă. Marmura de la marginea apei este foarte alunecoasă, așa că pășește cu grijă."
+            ],
+            [
+              "Temple, bazilici și poteca de pe promontoriu",
+              "Pe terenul jos de deasupra golfului estic se păstrează ruinele a două temple antice, legate de protecția marinarilor, și o mică peșteră de cult. Mai târziu, în apropiere au fost construite două bazilici paleocreștine din secolele V și VI d.Hr. Întreaga zonă este sit arheologic protejat. O potecă pornește de la capătul plajei cu taverne și ocolește promontoriul, pe lângă ruine și carieră, cu priveliști spre larg. Pe latura sudică a capului se află o mică capelă."
+            ],
+            [
+              "Când să mergi",
+              "Dimineața devreme și după-amiaza târziu sunt cele mai bune momente: lumina e mai blândă, marea calmă și lumea mai puțină. În plin sezon, golful principal se aglomerează pe la prânz. Primăvara și începutul toamnei sunt ideale pentru plimbarea printre ruine, pentru că pe promontoriu aproape că nu există umbră. Coasta stâncoasă și limpede este iubită și de cei care fac snorkeling sau scufundări."
+            ]
+          ],
+          "tips": [
+            "Poartă încălțăminte potrivită pentru poteca de pe promontoriu și ia apă: umbră aproape că nu există.",
+            "Ia o mască: apa limpede din jurul stâncilor și al marmurei scufundate e perfectă pentru snorkeling.",
+            "Combină Aliki cu o oprire la Giola sau un prânz în Potos, pe același drum de-a lungul coastei de sud."
+          ]
+        },
+        "bg": {
+          "title": "Алики, Тасос: плаж и древна мраморна кариера",
+          "description": "Алики на Тасос: два тюркоазени залива, древна мраморна кариера до морето, руини на храмове и базилики, пътеката по носа, паркинг и полезни съвети.",
+          "h1": "Алики: плуване до древна мраморна кариера",
+          "intro": "Алики е малък зелен полуостров на югоизточния бряг на Тасос, на около 32 км от Лименас и на около 24 км от Потос. От двете му страни има по един залив, а на върха му се намира мраморна кариера, работила повече от хиляда години. Малко места в Гърция ви позволяват да плувате в тюркоазена вода на няколко крачки от древни колони и изсечени мраморни блокове, затова Алики е едно от най-запомнящите се места на острова.",
+          "sections": [
+            [
+              "Къде е и как да стигнете",
+              "Алики е на главния път около острова, между Потамия и Астрис. От Лименас карате на юг по източния бряг около 45 минути; от Потос или Лименария, от другата посока, пътят е малко по-кратък. Плажът е обозначен от пътя и се слиза пеша по кратък склон. Паркира се в разширенията край пътя и зад плажа; безплатно е, но през юли и август местата бързо свършват, затова елате рано."
+            ],
+            [
+              "Двата залива",
+              "Главният залив, точно под пътя, има ситен пясък на дъното, плавно навлизане и изключително бистра тюркоазена вода, със скали от двете страни. Отзад има няколко рибни таверни и кафенета, а шезлонгите обикновено вървят с поръчка. Вторият залив, от другата страна на полуострова до древните руини, е отчасти пясъчен, отчасти скалист и много по-спокоен. В древността и двата залива са служили за естествени пристанища."
+            ],
+            [
+              "Древната мраморна кариера",
+              "Белият мрамор от Тасос е бил прочут в целия античен свят, а Алики е била една от главните му кариери. Добивът започва около VII век пр.Хр. и продължава до византийската епоха, общо повече от хиляда години. И днес се виждат стъпаловидните стени, от които са рязани блоковете, недовършени колони и огромни плочи, някои вече под водата. Мраморът до водата е много хлъзгав, затова стъпвайте внимателно."
+            ],
+            [
+              "Храмове, базилики и пътеката по носа",
+              "На ниското плато над източния залив са запазени руините на два древни храма, свързвани със закрилата на мореплавателите, и малка култова пещера. По-късно наблизо са построени две раннохристиянски базилики от V и VI век сл.Хр. Целият район е защитен археологически обект. Пътека тръгва от края на плажа с таверните и обикаля носа покрай руините и кариерата, с гледка към откритото море. На южната страна на носа има малък параклис."
+            ],
+            [
+              "Кога да отидете",
+              "Рано сутрин и късно следобед са най-подходящи: светлината е по-мека, морето спокойно, а хората по-малко. В разгара на сезона главният залив се пълни около обяд. Пролетта и ранната есен са идеални за разходка из руините, защото на носа почти няма сянка. Бистрият скалист бряг е любим и на хората, които се гмуркат с шнорхел или с акваланг."
+            ]
+          ],
+          "tips": [
+            "Обуйте удобни обувки или сандали за пътеката по носа и вземете вода: сянка почти няма.",
+            "Вземете маска: бистрата вода около скалите и потопения мрамор е чудесна за шнорхел.",
+            "Съчетайте Алики със спирка в Гьола или обяд в Потос по същия маршрут по южния бряг."
+          ]
+        },
+        "de": {
+          "title": "Aliki Thassos: Strand und antiker Marmorsteinbruch",
+          "description": "Aliki auf Thassos: zwei türkisfarbene Buchten, ein antiker Marmorsteinbruch am Meer, Tempel- und Basilikaruinen, der Küstenpfad, Parken und Tipps.",
+          "h1": "Aliki: Baden neben einem antiken Marmorsteinbruch",
+          "intro": "Aliki (auch Alyki geschrieben) ist eine kleine grüne Halbinsel an der Südostküste von Thassos, etwa 32 km von Limenas und rund 24 km von Potos entfernt. Auf beiden Seiten liegt je eine Bucht, und an ihrer Spitze befindet sich ein Marmorsteinbruch, der über tausend Jahre lang genutzt wurde. Nur wenige Orte in Griechenland lassen Sie in türkisfarbenem Wasser schwimmen, nur ein paar Schritte von antiken Säulen und behauenen Marmorblöcken entfernt. Deshalb gehört Aliki zu den eindrucksvollsten Zielen der Insel.",
+          "sections": [
+            [
+              "Lage und Anfahrt",
+              "Aliki liegt an der Hauptstraße rund um die Insel, zwischen Potamia und Astris. Von Limenas fahren Sie etwa 45 Minuten an der Ostküste entlang nach Süden; von Potos oder Limenaria aus ist es in der Gegenrichtung etwas kürzer. Der Strand ist von der Straße aus ausgeschildert, ein kurzer Hang führt zu Fuß hinunter. Geparkt wird in den Buchten am Straßenrand und hinter dem Strand, kostenlos, doch im Juli und August sind die Plätze schnell belegt. Kommen Sie also früh."
+            ],
+            [
+              "Die zwei Buchten",
+              "Die Hauptbucht direkt unterhalb der Straße hat feinen Sand im Wasser, einen sanft abfallenden Meeresboden und erstaunlich klares, türkisfarbenes Wasser, mit Felsen an beiden Enden. Dahinter gibt es einige Fischtavernen und Cafés, Liegen bekommen Sie meist mit einer Bestellung. Die zweite Bucht auf der anderen Seite der Halbinsel, neben den antiken Ruinen, ist teils sandig, teils felsig und deutlich ruhiger. In der Antike dienten beide Buchten als natürliche Häfen."
+            ],
+            [
+              "Der antike Marmorsteinbruch",
+              "Der weiße Marmor von Thassos war in der ganzen antiken Welt berühmt, und Aliki war einer seiner wichtigsten Steinbrüche. Der Abbau begann um das 7. Jahrhundert v. Chr. und dauerte bis in byzantinische Zeit, insgesamt mehr als tausend Jahre. Noch heute sieht man die stufenförmigen Abbauwände, halbfertige Säulen und riesige Platten, einige davon inzwischen unter Wasser. Der Marmor am Wasser ist sehr rutschig, treten Sie also vorsichtig auf."
+            ],
+            [
+              "Tempel, Basiliken und der Küstenpfad",
+              "Auf dem flachen Gelände über der östlichen Bucht liegen die Reste zweier antiker Tempel, die mit dem Schutz der Seeleute verbunden werden, und eine kleine Kulthöhle. Später entstanden in der Nähe zwei frühchristliche Basiliken aus dem 5. und 6. Jahrhundert n. Chr. Das ganze Gebiet ist eine geschützte archäologische Stätte. Am Ende des Tavernenstrands beginnt ein Fußweg, der um die Landzunge führt, vorbei an Ruinen und Steinbruch, mit Blick aufs offene Meer. Auf der Südseite des Kaps steht eine kleine Kapelle."
+            ],
+            [
+              "Beste Zeit für einen Besuch",
+              "Früher Morgen und später Nachmittag sind ideal: Das Licht ist weicher, das Meer ruhig und es sind weniger Leute da. In der Hochsaison füllt sich die Hauptbucht gegen Mittag. Frühling und Frühherbst eignen sich am besten für einen Rundgang durch die Ruinen, denn auf der Landzunge gibt es kaum Schatten. Die klare, felsige Küste ist auch bei Schnorchlern und Tauchern beliebt."
+            ]
+          ],
+          "tips": [
+            "Tragen Sie für den Pfad um die Landzunge feste Schuhe oder Sandalen und nehmen Sie Wasser mit: Schatten gibt es kaum.",
+            "Packen Sie eine Taucherbrille ein: Das klare Wasser an den Felsen und am versunkenen Marmor ist ideal zum Schnorcheln.",
+            "Verbinden Sie Aliki mit einem Stopp in Giola oder einem Mittagessen in Potos auf derselben Fahrt entlang der Südküste."
+          ]
+        },
+        "tr": {
+          "title": "Aliki, Taşoz: plaj ve antik mermer ocağı rehberi",
+          "description": "Taşoz'da Aliki: iki turkuaz koy, denizin kıyısında antik mermer ocağı, tapınak ve bazilika kalıntıları, burun patikası, otopark ve faydalı ipuçları.",
+          "h1": "Aliki: antik bir mermer ocağının yanında yüzmek",
+          "intro": "Aliki (Alyki olarak da yazılır), Taşoz'un güneydoğu kıyısında, Limenas'a yaklaşık 32 km, Potos'a ise 24 km kadar uzaklıkta küçük ve yeşil bir yarımadadır. İki yanında birer koy vardır, ucunda da bin yılı aşkın süre işletilmiş bir mermer ocağı bulunur. Yunanistan'da antik sütunlardan ve kesilmiş mermer bloklardan birkaç adım ötede turkuaz suda yüzebileceğiniz pek az yer vardır; Aliki'yi adanın en akılda kalan duraklarından biri yapan da budur.",
+          "sections": [
+            [
+              "Nerede ve nasıl gidilir",
+              "Aliki, adayı çevreleyen ana yolun üzerinde, Potamia ile Astris arasındadır. Limenas'tan doğu kıyısı boyunca güneye yaklaşık 45 dakika sürersiniz; Potos ya da Limenaria'dan, ters yönden yol biraz daha kısadır. Plaj yoldan tabelayla gösterilir ve kısa bir yokuştan yürüyerek inersiniz. Araçlar yol kenarındaki ceplere ve plajın arkasına park edilir; ücretsizdir ama temmuz ve ağustosta yerler çabuk dolar, erken gidin."
+            ],
+            [
+              "İki koy",
+              "Yolun hemen altındaki ana koyun dibi ince kumdur, deniz yavaş yavaş derinleşir ve su son derece berrak, turkuaz renktedir; iki ucunda kayalıklar vardır. Arkada birkaç balık tavernası ve kafe bulunur, şezlonglar genellikle siparişle verilir. Yarımadanın öbür yanında, antik kalıntıların yanındaki ikinci koy yarı kum, yarı kayalıktır ve çok daha sakindir. Antik çağda iki koy da doğal liman olarak kullanılırdı."
+            ],
+            [
+              "Antik mermer ocağı",
+              "Taşoz'un beyaz mermeri tüm antik dünyada ünlüydü ve Aliki onun başlıca ocaklarından biriydi. Çıkarım MÖ 7. yüzyıl civarında başladı ve Bizans dönemine kadar, toplamda bin yılı aşkın süre devam etti. Bugün hâlâ blokların kesildiği basamaklı yüzeyleri, yarım kalmış sütunları ve dev levhaları görebilirsiniz; bazıları artık denizin altındadır. Su kenarındaki mermer çok kaygandır, dikkatli basın."
+            ],
+            [
+              "Tapınaklar, bazilikalar ve burun patikası",
+              "Doğu koyunun üzerindeki alçak düzlükte, denizcilerin korunmasıyla ilişkilendirilen iki antik tapınağın kalıntıları ve küçük bir kült mağarası bulunur. Daha sonra yakına MS 5. ve 6. yüzyıllardan iki erken Hristiyan bazilikası inşa edildi. Bütün alan koruma altındaki bir arkeolojik sit alanıdır. Tavernaların sıralandığı plajın ucundan başlayan bir patika, kalıntıların ve ocağın yanından geçerek burnu dolaşır ve açık denize bakar. Burnun güney tarafında küçük bir şapel vardır."
+            ],
+            [
+              "Ne zaman gidilir",
+              "En iyi saatler sabah erken ve akşamüstüdür: ışık daha yumuşak, deniz sakin ve kalabalık azdır. Yüksek sezonda ana koy öğleye doğru dolar. Burunda neredeyse hiç gölge olmadığı için kalıntıları gezmek için ilkbahar ve sonbahar başı idealdir. Berrak, kayalık kıyı şnorkel ve dalış yapanların da gözdesidir."
+            ]
+          ],
+          "tips": [
+            "Burun patikası için düzgün ayakkabı ya da sandalet giyin ve yanınıza su alın: gölge neredeyse yok.",
+            "Maske götürün: kayalıkların ve batık mermerlerin çevresindeki berrak su şnorkel için harikadır.",
+            "Aliki'yi aynı güney kıyısı rotasında Giola'da bir mola ya da Potos'ta öğle yemeğiyle birleştirin."
+          ]
+        },
+        "sr": {
+          "title": "Aliki, Tasos: plaža i antički kamenolom mermera",
+          "description": "Aliki na Tasosu: dva tirkizna zaliva, antički kamenolom mermera uz more, ruine hramova i bazilika, staza oko rta, parking i korisni saveti.",
+          "h1": "Aliki: kupanje pored antičkog kamenoloma mermera",
+          "intro": "Aliki (piše se i Alyki) je malo zeleno poluostrvo na jugoistočnoj obali Tasosa, oko 32 km od Limenasa i oko 24 km od Potosa. Sa obe strane ima po jedan zaliv, a na njegovom vrhu nalazi se kamenolom mermera koji je radio više od hiljadu godina. Malo je mesta u Grčkoj gde možete da plivate u tirkiznoj vodi na nekoliko koraka od antičkih stubova i isečenih mermernih blokova, i zato je Aliki jedno od najupečatljivijih mesta na ostrvu.",
+          "sections": [
+            [
+              "Gde se nalazi i kako stići",
+              "Aliki se nalazi na glavnom putu koji obilazi ostrvo, između Potamije i Astrisa. Iz Limenasa vozite na jug duž istočne obale oko 45 minuta; iz Potosa ili Limenarije, iz suprotnog smera, put je nešto kraći. Plaža je obeležena putokazom sa puta, a do nje se silazi peške kratkom padinom. Parkira se u proširenjima pored puta i iza plaže; besplatno je, ali u julu i avgustu mesta brzo nestanu, pa dođite rano."
+            ],
+            [
+              "Dva zaliva",
+              "Glavni zaliv, odmah ispod puta, ima sitan pesak na dnu, blag ulaz u more i neverovatno bistru, tirkiznu vodu, sa stenama na oba kraja. Pozadi je nekoliko ribljih taverni i kafića, a ležaljke se obično dobijaju uz porudžbinu. Drugi zaliv, sa druge strane poluostrva pored antičkih ruina, delom je peščan, delom stenovit i mnogo mirniji. U antičko doba oba zaliva su služila kao prirodne luke."
+            ],
+            [
+              "Antički kamenolom mermera",
+              "Beli mermer sa Tasosa bio je čuven u celom antičkom svetu, a Aliki je bio jedan od njegovih glavnih kamenoloma. Vađenje je počelo oko 7. veka pre nove ere i trajalo do vizantijskog doba, ukupno više od hiljadu godina. I danas se vide stepenasti zidovi iz kojih su sečeni blokovi, nedovršeni stubovi i ogromne ploče, neke sada pod morem. Mermer uz samu vodu je veoma klizav, pa pažljivo gazite."
+            ],
+            [
+              "Hramovi, bazilike i staza oko rta",
+              "Na niskom platou iznad istočnog zaliva sačuvani su ostaci dva antička hrama, povezana sa zaštitom moreplovaca, i mala kultna pećina. Kasnije su u blizini podignute dve ranohrišćanske bazilike iz 5. i 6. veka nove ere. Cela oblast je zaštićeno arheološko nalazište. Staza počinje na kraju plaže sa tavernama i obilazi rt, pored ruina i kamenoloma, sa pogledom na otvoreno more. Na južnoj strani rta nalazi se mala kapela."
+            ],
+            [
+              "Kada ići",
+              "Rano ujutru i kasno popodne su najbolji termini: svetlo je mekše, more mirno, a ljudi manje. U punoj sezoni glavni zaliv se napuni oko podneva. Proleće i rana jesen su idealni za šetnju među ruinama, jer na rtu gotovo da nema hlada. Bistra, stenovita obala omiljena je i među onima koji rone na dah ili sa bocama."
+            ]
+          ],
+          "tips": [
+            "Za stazu oko rta obujte pravu obuću ili sandale i ponesite vodu: hlada gotovo da nema.",
+            "Ponesite masku: bistra voda oko stena i potopljenog mermera je odlična za ronjenje na dah.",
+            "Spojite Aliki sa pauzom na Gioli ili ručkom u Potosu na istoj vožnji duž južne obale."
           ]
         }
       }
