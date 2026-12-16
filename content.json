@@ -1,6 +1,6 @@
 {
   "site": "https://thassos-guide.pages.dev",
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "languages": [
     "en",
     "el",
@@ -2034,6 +2034,266 @@
             "Za stazu oko rta obujte pravu obuću ili sandale i ponesite vodu: hlada gotovo da nema.",
             "Ponesite masku: bistra voda oko stena i potopljenog mermera je odlična za ronjenje na dah.",
             "Spojite Aliki sa pauzom na Gioli ili ručkom u Potosu na istoj vožnji duž južne obale."
+          ]
+        }
+      }
+    },
+    {
+      "slug": "paradise-beach",
+      "photo": "paradise",
+      "updated": "2026-12-16",
+      "sources": [
+        {
+          "name": "Go Thassos",
+          "url": "https://www.go-thassos.gr/about-thassos/places/paradise"
+        },
+        {
+          "name": "Nikana.gr",
+          "url": "https://nikana.gr/en/tourist-guide/thassos/beaches/1921/paradise-beach"
+        },
+        {
+          "name": "Which Greek Island",
+          "url": "https://www.whichgreekisland.co.uk/islands/thassos/beaches/paradise/"
+        },
+        {
+          "name": "All Over Greece",
+          "url": "https://www.allovergreece.com/Beaches/Descr/44/1138/en"
+        },
+        {
+          "name": "Travel.gr",
+          "url": "https://www.travel.gr/experiences/nature/o-paradeisos-sti-thaso-den-mporei-na-per/"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Paradise Beach Thassos: sand, waves, parking and tips",
+          "description": "Paradise Beach on Thassos: golden sand, shallow water and pines near Kinira. How to get there, the dirt road, parking, sunbeds, waves and the best time to go.",
+          "h1": "Paradise Beach: golden sand and shallow water below the pines",
+          "intro": "Paradise Beach is a sandy bay on the east coast of Thassos, about 2 km south of the village of Kinira and roughly 23–26 km from Limenas. Pine-covered slopes come down to the sea, grey rocks close the bay on both sides, and the small islet of Kinira lies offshore. It's one of the best-known beaches on the island, so it feels very different on a June morning than at noon in August.",
+          "sections": [
+            [
+              "Where it is and how to get there",
+              "The beach lies just below the road that circles the island, and it's signposted. From Limenas, drive south past Potamia and Kinira; allow up to an hour with the bends. From the main road, an unpaved, fairly steep road with a couple of tight turns leads down to the sea. Parking near the sand is limited and fills early in high season. Many people leave the car by the main road and walk down. The round-island bus stops at the top of the access road, but check the current timetable first."
+            ],
+            [
+              "The sand and the sea",
+              "The beach is around 300 metres long, with fine, light golden sand both on the shore and underwater. The sea stays shallow for a good distance, which makes it easy for children on calm days. The bay is open to the wind, though. In August especially, the summer meltemi can raise real waves that pull swimmers out, so keep close to the shore and keep an eye on children when the sea is rough."
+            ],
+            [
+              "Sunbeds, food and facilities",
+              "In summer the beach is organised: sunbeds and umbrellas, beach bars and food, toilets and showers. Sunbed prices change every year and may include a drink or a meal, so look at the board before you sit down. There is also free space for your own towel and umbrella. Don't count on organised water sports, and outside the main season don't count on the bars being open."
+            ],
+            [
+              "The naturist corner",
+              "Paradise was first known as a naturist beach. Today most of the sand is an ordinary family beach, but some naturists still use the rocks at the northern end, on the left as you face the sea. If you'd rather avoid that, settle towards the middle or the southern end."
+            ],
+            [
+              "When to go",
+              "June and September are the best months: the water is warm and there's far more room. In July and August the sunbeds stand close together and the beach fills up, so come early in the morning or late in the afternoon. There's little natural shade on the sand itself, apart from a few spots by the rocks and trees at the edges."
+            ]
+          ],
+          "tips": [
+            "Bring your own umbrella if you don't want a sunbed: there's little shade on the sand.",
+            "Check the wind before you set off. On a rough day, choose a more sheltered bay instead.",
+            "Combine it with Aliki, further south on the same coastal road, or with Golden Beach to the north."
+          ]
+        },
+        "el": {
+          "title": "Παραλία Παράδεισος Θάσου: άμμος, κύματα και πάρκινγκ",
+          "description": "Παραλία Παράδεισος στη Θάσο: χρυσή άμμος, ρηχά νερά και πεύκα κοντά στα Κοίνυρα. Πρόσβαση, χωματόδρομος, πάρκινγκ, ξαπλώστρες και πότε να πάτε.",
+          "h1": "Παράδεισος: χρυσή άμμος και ρηχά νερά κάτω από τα πεύκα",
+          "intro": "Ο Παράδεισος (Paradise Beach) είναι ένας αμμουδερός κόλπος στην ανατολική ακτή της Θάσου, περίπου 2 χλμ. νότια από τα Κοίνυρα και γύρω στα 23–26 χλμ. από τον Λιμένα. Οι πευκόφυτες πλαγιές φτάνουν ως τη θάλασσα, γκρίζα βράχια κλείνουν τον κόλπο από τις δύο πλευρές και απέναντι βρίσκεται το νησάκι Κοίνυρα. Είναι από τις πιο γνωστές παραλίες του νησιού, γι' αυτό άλλη εικόνα έχει ένα πρωινό του Ιουνίου και άλλη ένα μεσημέρι του Αυγούστου.",
+          "sections": [
+            [
+              "Πού βρίσκεται και πώς θα πάτε",
+              "Η παραλία είναι ακριβώς κάτω από τον περιφερειακό δρόμο και έχει πινακίδα. Από τον Λιμένα οδηγείτε νότια, περνάτε την Ποταμιά και τα Κοίνυρα και υπολογίζετε έως μία ώρα, γιατί ο δρόμος έχει στροφές. Από τον κεντρικό δρόμο κατεβαίνει ως τη θάλασσα ένας αρκετά απότομος χωματόδρομος με δύο τρεις κλειστές στροφές. Οι θέσεις στάθμευσης κοντά στην άμμο είναι λίγες και στην αιχμή της σεζόν γεμίζουν νωρίς. Πολλοί αφήνουν το αυτοκίνητο στον κεντρικό δρόμο και κατεβαίνουν με τα πόδια. Το λεωφορείο που κάνει τον γύρο του νησιού σταματά στην αρχή της κατηφόρας, αλλά δείτε πρώτα τα τρέχοντα δρομολόγια."
+            ],
+            [
+              "Η άμμος και η θάλασσα",
+              "Η παραλία έχει μήκος περίπου 300 μέτρα, με ψιλή, ανοιχτόχρωμη χρυσή άμμο και έξω και μέσα στο νερό. Η θάλασσα μένει ρηχή για αρκετά μέτρα, κάτι που βολεύει τα παιδιά όταν έχει ηρεμία. Ο κόλπος όμως είναι ανοιχτός στον άνεμο. Ειδικά τον Αύγουστο, το μελτέμι σηκώνει κανονικά κύματα που μπορεί να σας τραβήξουν προς τα μέσα. Όταν έχει θάλασσα, μείνετε κοντά στην ακτή και προσέχετε τα παιδιά."
+            ],
+            [
+              "Ξαπλώστρες, φαγητό και παροχές",
+              "Το καλοκαίρι η παραλία είναι οργανωμένη: ξαπλώστρες και ομπρέλες, beach bar και φαγητό, τουαλέτες και ντους. Οι τιμές στις ξαπλώστρες αλλάζουν κάθε χρόνο και μπορεί να περιλαμβάνουν ποτό ή φαγητό, οπότε δείτε τον τιμοκατάλογο πριν καθίσετε. Υπάρχει και ελεύθερος χώρος για τη δική σας πετσέτα και ομπρέλα. Μην υπολογίζετε σε οργανωμένα θαλάσσια σπορ, ούτε σε ανοιχτά μαγαζιά εκτός σεζόν."
+            ],
+            [
+              "Η γωνιά των γυμνιστών",
+              "Ο Παράδεισος έγινε αρχικά γνωστός ως παραλία γυμνιστών. Σήμερα το μεγαλύτερο μέρος της είναι μια συνηθισμένη οικογενειακή παραλία, αλλά κάποιοι γυμνιστές προτιμούν ακόμα τα βράχια στη βόρεια άκρη, αριστερά όπως κοιτάτε τη θάλασσα. Αν θέλετε να το αποφύγετε, καθίστε προς το κέντρο ή τη νότια άκρη."
+            ],
+            [
+              "Πότε να πάτε",
+              "Ο Ιούνιος και ο Σεπτέμβριος είναι οι καλύτεροι μήνες: το νερό είναι ζεστό και υπάρχει πολύ περισσότερος χώρος. Τον Ιούλιο και τον Αύγουστο οι ξαπλώστρες είναι κολλητά η μία στην άλλη και η παραλία γεμίζει, οπότε πηγαίνετε νωρίς το πρωί ή αργά το απόγευμα. Πάνω στην άμμο η φυσική σκιά είναι λίγη, εκτός από μερικά σημεία δίπλα στα βράχια και τα δέντρα στις άκρες."
+            ]
+          ],
+          "tips": [
+            "Πάρτε δική σας ομπρέλα αν δεν θέλετε ξαπλώστρα: στην άμμο η σκιά είναι λίγη.",
+            "Δείτε τον άνεμο πριν ξεκινήσετε. Αν έχει κύμα, προτιμήστε έναν πιο προστατευμένο κόλπο.",
+            "Συνδυάστε τον με την Αλυκή, πιο νότια στον ίδιο παραλιακό δρόμο, ή με τη Χρυσή Αμμουδιά προς τα βόρεια."
+          ]
+        },
+        "ro": {
+          "title": "Paradise Beach Thassos: nisip, valuri, parcare și sfaturi",
+          "description": "Paradise Beach, Thassos: nisip auriu, apă mică și pini lângă Kinira. Cum ajungi, drumul de pământ, parcare, șezlonguri, valuri și cea mai bună perioadă.",
+          "h1": "Paradise Beach: nisip auriu și apă mică la poalele pinilor",
+          "intro": "Paradise Beach este un golf cu nisip de pe coasta de est a insulei Thassos, la vreo 2 km sud de satul Kinira și la aproximativ 23–26 km de Limenas. Versanții acoperiți de pini coboară până la mare, stânci cenușii închid golful de ambele părți, iar în larg se vede insulița Kinira. Este una dintre cele mai cunoscute plaje de pe insulă, așa că într-o dimineață de iunie arată cu totul altfel decât într-o zi de august la prânz.",
+          "sections": [
+            [
+              "Unde se află și cum ajungi",
+              "Plaja se află chiar sub drumul care înconjoară insula și este semnalizată. Din Limenas mergi spre sud, treci de Potamia și Kinira și calculezi până la o oră, pentru că drumul are multe curbe. Din șoseaua principală coboară spre mare un drum neasfaltat, destul de abrupt, cu câteva curbe strânse. Locurile de parcare de lângă plajă sunt puține și se ocupă devreme în plin sezon. Mulți lasă mașina la șosea și coboară pe jos. Autobuzul care face turul insulei oprește în capătul de sus al drumului, dar verifică mai întâi orarul la zi."
+            ],
+            [
+              "Nisipul și marea",
+              "Plaja are în jur de 300 de metri, cu nisip fin, auriu deschis, atât pe mal, cât și în apă. Apa rămâne mică pe o distanță bună, ceea ce e comod pentru copii în zilele liniștite. Golful este însă deschis vântului. Mai ales în august, meltemi, vântul de vară, poate ridica valuri serioase, care te trag spre larg. Când marea e agitată, rămâi aproape de mal și nu scăpa copiii din ochi."
+            ],
+            [
+              "Șezlonguri, mâncare și dotări",
+              "Vara plaja este amenajată: șezlonguri și umbrele, beach baruri și mâncare, toalete și dușuri. Prețul șezlongurilor se schimbă de la an la an și poate include o băutură sau o masă, așa că uită-te pe lista de prețuri înainte să te așezi. Există și loc liber pentru prosopul și umbrela ta. Nu te baza pe sporturi nautice organizate și nici pe baruri deschise în afara sezonului."
+            ],
+            [
+              "Colțul naturiștilor",
+              "Paradise a fost cunoscută la început ca plajă de naturiști. Astăzi cea mai mare parte este o plajă obișnuită, de familie, dar unii naturiști preferă în continuare stâncile din capătul nordic, în stânga când privești spre mare. Dacă vrei să eviți zona, așază-te spre mijloc sau spre capătul sudic."
+            ],
+            [
+              "Când să mergi",
+              "Iunie și septembrie sunt cele mai bune luni: apa e caldă și e mult mai mult loc. În iulie și august șezlongurile sunt foarte apropiate și plaja se umple, așa că vino dimineața devreme sau după-amiaza târziu. Pe nisip e puțină umbră naturală, cu excepția câtorva locuri de lângă stâncile și copacii de la margini."
+            ]
+          ],
+          "tips": [
+            "Ia-ți umbrela dacă nu vrei șezlong: pe nisip e puțină umbră.",
+            "Verifică vântul înainte de plecare. Dacă sunt valuri, alege un golf mai adăpostit.",
+            "Combină vizita cu Aliki, mai la sud pe același drum de coastă, sau cu Golden Beach, spre nord."
+          ]
+        },
+        "bg": {
+          "title": "Парадайс Бийч, Тасос: пясък, вълни, паркинг и съвети",
+          "description": "Парадайс Бийч на Тасос: златист пясък, плитка вода и борове близо до Кинира. Как да стигнете, черният път, паркинг, шезлонги, вълни и кога да отидете.",
+          "h1": "Парадайс Бийч: златист пясък и плитка вода под боровете",
+          "intro": "Парадайс Бийч е пясъчен залив на източния бряг на Тасос, на около 2 км южно от село Кинира и на около 23–26 км от Лименас. Обраслите с борове склонове стигат до морето, сиви скали затварят залива от двете страни, а срещу него е малкото островче Кинира. Това е един от най-известните плажове на острова, затова в юнска сутрин изглежда съвсем различно, отколкото в августовски обед.",
+          "sections": [
+            [
+              "Къде е и как да стигнете",
+              "Плажът е точно под пътя, който обикаля острова, и е обозначен с табела. От Лименас карате на юг покрай Потамия и Кинира; предвидете до един час, защото пътят е с много завои. От главния път към морето се спуска доста стръмен черен път с няколко остри завоя. Местата за паркиране до пясъка са малко и в разгара на сезона се запълват рано. Много хора оставят колата горе на главния път и слизат пеша. Автобусът, който обикаля острова, спира в горния край на пътя към плажа, но първо проверете актуалното разписание."
+            ],
+            [
+              "Пясъкът и морето",
+              "Плажът е дълъг около 300 метра, със ситен светлозлатист пясък и на брега, и във водата. Морето остава плитко доста навътре, което е удобно за деца в тихи дни. Заливът обаче е открит за вятъра. Особено през август летният вятър мелтеми вдига сериозни вълни, които могат да ви повлекат навътре. При вълнение стойте близо до брега и не изпускайте децата от очи."
+            ],
+            [
+              "Шезлонги, храна и удобства",
+              "През лятото плажът е добре уреден: шезлонги и чадъри, бийч барове и храна, тоалетни и душове. Цените на шезлонгите се променят всяка година и понякога включват напитка или храна, затова погледнете ценоразписа, преди да седнете. Има и свободно място за собствена кърпа и чадър. Не разчитайте на организирани водни спортове, нито на отворени заведения извън сезона."
+            ],
+            [
+              "Кътчето на нудистите",
+              "Първоначално Парадайс е бил известен като нудистки плаж. Днес по-голямата част е обикновен семеен плаж, но някои нудисти все още предпочитат скалите в северния край, вляво, когато гледате към морето. Ако искате да го избегнете, настанете се към средата или към южния край."
+            ],
+            [
+              "Кога да отидете",
+              "Юни и септември са най-добрите месеци: водата е топла, а мястото е много повече. През юли и август шезлонгите са един до друг и плажът се пълни, затова елате рано сутрин или късно следобед. На самия пясък естествената сянка е малко, освен на няколко места до скалите и дърветата в краищата."
+            ]
+          ],
+          "tips": [
+            "Вземете си чадър, ако не искате шезлонг: на пясъка сянката е малко.",
+            "Проверете вятъра, преди да тръгнете. При вълнение изберете по-закътан залив.",
+            "Съчетайте го с Алики, по на юг по същия крайбрежен път, или с Голдън Бийч на север."
+          ]
+        },
+        "de": {
+          "title": "Paradise Beach Thassos: Sand, Wellen, Parken und Tipps",
+          "description": "Paradise Beach auf Thassos: goldener Sand, flaches Wasser und Pinien bei Kinira. Anfahrt, Schotterstraße, Parken, Liegen, Wellen und die beste Reisezeit.",
+          "h1": "Paradise Beach: goldener Sand und flaches Wasser unter Pinien",
+          "intro": "Paradise Beach ist eine Sandbucht an der Ostküste von Thassos, etwa 2 km südlich des Dorfes Kinira und rund 23–26 km von Limenas entfernt. Kiefernbewachsene Hänge reichen bis ans Meer, graue Felsen begrenzen die Bucht auf beiden Seiten, und davor liegt die kleine Insel Kinira. Der Strand gehört zu den bekanntesten der Insel und wirkt deshalb an einem Junimorgen ganz anders als an einem Augustmittag.",
+          "sections": [
+            [
+              "Lage und Anfahrt",
+              "Der Strand liegt direkt unterhalb der Inselrundstraße und ist ausgeschildert. Von Limenas fahren Sie nach Süden, vorbei an Potamia und Kinira; planen Sie wegen der vielen Kurven bis zu einer Stunde ein. Von der Hauptstraße führt eine recht steile, unbefestigte Straße mit einigen engen Kehren zum Meer hinunter. Parkplätze in Strandnähe sind knapp und in der Hochsaison früh belegt. Viele lassen das Auto oben an der Hauptstraße stehen und gehen zu Fuß hinunter. Der Bus rund um die Insel hält oben an der Zufahrt; prüfen Sie aber vorher den aktuellen Fahrplan."
+            ],
+            [
+              "Sand und Meer",
+              "Der Strand ist rund 300 Meter lang und hat feinen, hellgoldenen Sand, an Land wie im Wasser. Das Meer bleibt ein gutes Stück weit flach, was an ruhigen Tagen für Kinder angenehm ist. Die Bucht ist allerdings dem Wind ausgesetzt. Vor allem im August kann der Sommerwind Meltemi kräftige Wellen aufbauen, die Schwimmer hinausziehen. Bleiben Sie bei Seegang in Ufernähe und behalten Sie Kinder im Auge."
+            ],
+            [
+              "Liegen, Essen und Ausstattung",
+              "Im Sommer ist der Strand bewirtschaftet: Liegen und Sonnenschirme, Strandbars und Essen, Toiletten und Duschen. Die Preise für Liegen ändern sich jedes Jahr und schließen manchmal ein Getränk oder Essen ein. Schauen Sie also auf die Preistafel, bevor Sie sich setzen. Für das eigene Handtuch und den eigenen Schirm gibt es ebenfalls Platz. Rechnen Sie nicht mit organisiertem Wassersport und außerhalb der Saison auch nicht mit geöffneten Bars."
+            ],
+            [
+              "Die FKK-Ecke",
+              "Bekannt wurde Paradise ursprünglich als FKK-Strand. Heute ist der größte Teil ein gewöhnlicher Familienstrand, doch einige FKK-Gäste nutzen weiterhin die Felsen am nördlichen Ende, links mit Blick aufs Meer. Wenn Sie das lieber meiden, legen Sie sich in die Mitte oder ans südliche Ende."
+            ],
+            [
+              "Beste Zeit für einen Besuch",
+              "Juni und September sind die besten Monate: Das Wasser ist warm und es gibt deutlich mehr Platz. Im Juli und August stehen die Liegen dicht an dicht und der Strand wird voll. Kommen Sie dann früh am Morgen oder am späten Nachmittag. Auf dem Sand selbst gibt es wenig natürlichen Schatten, abgesehen von einigen Stellen bei den Felsen und Bäumen am Rand."
+            ]
+          ],
+          "tips": [
+            "Bringen Sie einen eigenen Sonnenschirm mit, wenn Sie keine Liege möchten: Auf dem Sand gibt es wenig Schatten.",
+            "Prüfen Sie vor der Fahrt den Wind. Bei Wellengang ist eine geschütztere Bucht die bessere Wahl.",
+            "Verbinden Sie den Besuch mit Aliki weiter südlich an derselben Küstenstraße oder mit Golden Beach im Norden."
+          ]
+        },
+        "tr": {
+          "title": "Paradise Beach, Taşoz: kum, dalga, otopark ve ipuçları",
+          "description": "Taşoz'da Paradise Beach: Kinira yakınında altın kum, sığ su ve çamlar. Ulaşım, toprak yol, otopark, şezlonglar, dalgalar ve gitmek için en iyi zaman.",
+          "h1": "Paradise Beach: çamların altında altın kum ve sığ su",
+          "intro": "Paradise Beach, Taşoz'un doğu kıyısında, Kinira köyünün yaklaşık 2 km güneyinde ve Limenas'a 23–26 km kadar uzaklıkta kumluk bir koydur. Çamlarla kaplı yamaçlar denize kadar iner, gri kayalar koyu iki yandan kapatır, karşıda ise küçük Kinira adacığı görünür. Adanın en tanınmış plajlarından biridir; bu yüzden bir haziran sabahı ile bir ağustos öğlesi arasında büyük fark vardır.",
+          "sections": [
+            [
+              "Nerede ve nasıl gidilir",
+              "Plaj, adayı çevreleyen yolun hemen altındadır ve tabelası vardır. Limenas'tan güneye doğru, Potamia ve Kinira'yı geçerek gidersiniz; yol virajlı olduğu için bir saate kadar zaman ayırın. Ana yoldan denize, birkaç keskin virajı olan oldukça dik bir toprak yol iner. Kumsala yakın park yerleri azdır ve yüksek sezonda erkenden dolar. Birçok kişi arabasını ana yolda bırakıp yürüyerek iner. Adayı dolaşan otobüs, plaja inen yolun başında durur; ama önce güncel saatlere bakın."
+            ],
+            [
+              "Kum ve deniz",
+              "Plaj yaklaşık 300 metre uzunluğundadır; hem kıyıda hem suyun içinde ince, açık altın renkli kum vardır. Deniz epeyce ileriye kadar sığ kalır, bu da sakin günlerde çocuklar için rahattır. Ancak koy rüzgâra açıktır. Özellikle ağustosta yaz rüzgârı meltemi, yüzenleri açığa çekebilecek ciddi dalgalar kaldırabilir. Deniz dalgalıyken kıyıya yakın kalın ve çocukları gözünüzün önünden ayırmayın."
+            ],
+            [
+              "Şezlong, yemek ve olanaklar",
+              "Yazın plajda şezlong ve şemsiye, plaj barları ve yemek, tuvalet ve duş bulunur. Şezlong fiyatları her yıl değişir ve bazen içecek ya da yemeği de kapsar; oturmadan önce fiyat listesine bakın. Kendi havlunuz ve şemsiyeniz için boş alan da vardır. Düzenli su sporları beklemeyin; sezon dışında barların açık olacağına da güvenmeyin."
+            ],
+            [
+              "Çıplaklar köşesi",
+              "Paradise ilk başta bir çıplaklar plajı olarak tanındı. Bugün büyük bölümü sıradan bir aile plajıdır, ama bazı natüristler hâlâ kuzey uçtaki, denize bakınca solda kalan kayalıkları tercih eder. Uzak durmak isterseniz orta kısma ya da güney uca yerleşin."
+            ],
+            [
+              "Ne zaman gidilir",
+              "En iyi aylar haziran ve eylüldür: su ılıktır ve çok daha fazla yer vardır. Temmuz ve ağustosta şezlonglar dip dibedir ve plaj dolar; sabah erken ya da akşamüstü gidin. Kenarlardaki kaya ve ağaçların yanındaki birkaç nokta dışında kumsalda doğal gölge azdır."
+            ]
+          ],
+          "tips": [
+            "Şezlong istemiyorsanız kendi şemsiyenizi getirin: kumsalda gölge azdır.",
+            "Yola çıkmadan rüzgâra bakın. Deniz dalgalıysa daha korunaklı bir koy seçin.",
+            "Aynı sahil yolunda daha güneydeki Aliki'yle ya da kuzeydeki Golden Beach'le birleştirin."
+          ]
+        },
+        "sr": {
+          "title": "Paradise Beach, Tasos: pesak, talasi, parking i saveti",
+          "description": "Paradise Beach na Tasosu: zlatni pesak, plitka voda i borovi kod Kinire. Kako stići, zemljani put, parking, ležaljke, talasi i kada je najbolje ići.",
+          "h1": "Paradise Beach: zlatni pesak i plitka voda ispod borova",
+          "intro": "Paradise Beach je peščani zaliv na istočnoj obali Tasosa, oko 2 km južno od sela Kinira i otprilike 23–26 km od Limenasa. Padine pod borovima spuštaju se do mora, sive stene zatvaraju zaliv sa obe strane, a naspram plaže se vidi ostrvce Kinira. To je jedna od najpoznatijih plaža na ostrvu, pa junskog jutra izgleda sasvim drugačije nego u avgustu u podne.",
+          "sections": [
+            [
+              "Gde se nalazi i kako stići",
+              "Plaža je odmah ispod puta koji obilazi ostrvo i obeležena je putokazom. Iz Limenasa vozite na jug, pored Potamije i Kinire; računajte do sat vremena, jer put ima mnogo krivina. Sa glavnog puta do mora se spušta prilično strm zemljani put sa nekoliko oštrih krivina. Parking mesta blizu peska ima malo i u punoj sezoni se rano popune. Mnogi ostave auto gore, pored glavnog puta, i siđu peške. Autobus koji obilazi ostrvo staje na vrhu prilaznog puta, ali prvo proverite aktuelni red vožnje."
+            ],
+            [
+              "Pesak i more",
+              "Plaža je duga oko 300 metara, sa sitnim, svetlozlatnim peskom i na obali i u vodi. More ostaje plitko prilično daleko od obale, što je zgodno za decu kada je mirno. Zaliv je ipak otvoren prema vetru. Naročito u avgustu letnji vetar meltemi podiže ozbiljne talase koji mogu da vas povuku ka pučini. Kada je more nemirno, ostanite blizu obale i ne ispuštajte decu iz vida."
+            ],
+            [
+              "Ležaljke, hrana i sadržaji",
+              "Leti je plaža uređena: ležaljke i suncobrani, beach barovi i hrana, toaleti i tuševi. Cene ležaljki se menjaju svake godine i ponekad uključuju piće ili obrok, pa pogledajte cenovnik pre nego što sednete. Ima i slobodnog prostora za sopstveni peškir i suncobran. Ne računajte na organizovane sportove na vodi, a van sezone ni na otvorene barove."
+            ],
+            [
+              "Kutak za nudiste",
+              "Paradise je u početku bila poznata kao nudistička plaža. Danas je najveći deo obična porodična plaža, ali neki nudisti i dalje biraju stene na severnom kraju, levo kada gledate ka moru. Ako želite to da izbegnete, smestite se ka sredini ili ka južnom kraju."
+            ],
+            [
+              "Kada ići",
+              "Jun i septembar su najbolji meseci: voda je topla, a mesta ima mnogo više. U julu i avgustu ležaljke su jedna uz drugu i plaža se napuni, pa dođite rano ujutru ili kasno popodne. Na samom pesku ima malo prirodnog hlada, osim na nekoliko mesta uz stene i drveće na krajevima."
+            ]
+          ],
+          "tips": [
+            "Ponesite svoj suncobran ako ne želite ležaljku: na pesku ima malo hlada.",
+            "Proverite vetar pre polaska. Ako ima talasa, izaberite zaklonjeniji zaliv.",
+            "Spojite je sa plažom Aliki, južnije na istom obalskom putu, ili sa plažom Golden Beach na severu."
           ]
         }
       }
