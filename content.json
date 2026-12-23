@@ -1,6 +1,6 @@
 {
   "site": "https://thassos-guide.pages.dev",
-  "updated": "2026-12-16",
+  "updated": "2026-12-23",
   "languages": [
     "en",
     "el",
@@ -2294,6 +2294,262 @@
             "Ponesite svoj suncobran ako ne želite ležaljku: na pesku ima malo hlada.",
             "Proverite vetar pre polaska. Ako ima talasa, izaberite zaklonjeniji zaliv.",
             "Spojite je sa plažom Aliki, južnije na istom obalskom putu, ili sa plažom Golden Beach na severu."
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ferries",
+      "photo": "limenas",
+      "updated": "2026-12-23",
+      "sources": [
+        {
+          "name": "Thassos Lines (ferry timetable 2026)",
+          "url": "https://www.thassoslines.gr/2026/06/thassos-summer-ferry-schedules-2026.html"
+        },
+        {
+          "name": "Nikana.gr: Thassos ferry",
+          "url": "https://nikana.gr/en/tourist-guide/thassos/auto-moto/1637/thassos-ferry"
+        },
+        {
+          "name": "Ferryhopper: Kavala – Thassos",
+          "url": "https://www.ferryhopper.com/en/ferry-routes/direct/kavala-thassos"
+        },
+        {
+          "name": "All Over Greece: how to get to Thassos",
+          "url": "https://www.allovergreece.com/Getting-There/44/en"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Ferry to Thassos: Keramoti and Kavala routes, tickets, tips",
+          "description": "How to take the ferry to Thassos: Keramoti–Limenas and Kavala–Skala Prinos, crossing times, summer and winter frequency, tickets at the port, car fares and tips.",
+          "h1": "Ferries to Thassos: Keramoti and Kavala, a complete guide",
+          "intro": "Thassos has no airport, so every visitor arrives by sea. Two car-ferry routes link the island with the mainland of Eastern Macedonia: the short crossing from Keramoti to Limenas, the island's capital, and the longer one from the city of Kavala to Skala Prinos on the west coast. Neither needs to be booked ahead: you buy your ticket at the port and drive on. Here is how the two routes compare and what to expect on the day.",
+          "sections": [
+            [
+              "Which route to choose",
+              "For most visitors the answer is Keramoti. The crossing is short, the boats leave very often and you land in Limenas, close to the beaches of the east and north coasts. Kavala–Skala Prinos makes sense if you're already in Kavala, if you are driving from the west (Thessaloniki) and want to skip the extra 35 km or so to Keramoti, or if you are staying on the west side of the island, around Prinos, Limenaria or Potos. It is longer and has far fewer departures, so plan around the timetable."
+            ],
+            [
+              "Keramoti – Limenas",
+              "This is the island's main link. The crossing takes about 35 minutes, give or take five depending on the boat. In summer 2026 there were 38 sailings a day in each direction, roughly every half hour, from before dawn until about 11 pm. Several companies share the route and run a single joint timetable, so you simply take the next boat. In winter there are fewer departures, but the route runs all year. Keramoti is a small seaside village; the port is at its edge and well signposted."
+            ],
+            [
+              "Kavala – Skala Prinos",
+              "Boats leave from the central port of Kavala, about a kilometre from the town centre, and reach Skala Prinos in about 1 hour 15 minutes. In summer 2026 there were five departures a day in each direction, the first in the morning and the last in the early evening, and fewer outside the season. Skala Prinos is about 15 km from Limenas by road. Check the current timetable before you plan around this route, as times change from season to season."
+            ],
+            [
+              "Tickets, prices and boarding",
+              "Tickets cannot be booked online. You buy them at the booths at the entrance to each port, just before boarding, and cards are generally accepted. The driver buys the ticket for the car, and each passenger needs their own ticket. In 2026 a passenger ticket cost about 6 euros from Keramoti and about 7 from Kavala, small children travel free, and a normal car cost around 20 to 27 euros depending on its length; see the sources below for the current fares. If your car runs on LPG or is electric, check the operators' safety rules before you travel."
+            ],
+            [
+              "Getting to the port",
+              "The nearest airport, Kavala International (KVA), is only about 12 km from Keramoti, a 15-minute drive or taxi ride. From the city of Kavala it's about 35 km to Keramoti. If you fly into Thessaloniki, allow around two hours' drive to Kavala or Keramoti. Many visitors pick up a rental car at the airport and take it across, which is the easiest way to explore the island."
+            ]
+          ],
+          "tips": [
+            "On August weekends and on 15 August, queues of cars form at the ports: arrive early, especially on the way back.",
+            "Buy a single ticket each way; you can return by either route, for example arrive at Prinos and leave from Limenas.",
+            "Timetables change by season. Check the current one at the port or on the sources below before you set off."
+          ]
+        },
+        "el": {
+          "title": "Πλοίο για Θάσο: Κεραμωτή και Καβάλα, εισιτήρια και συμβουλές",
+          "description": "Πώς θα πάτε με το πλοίο στη Θάσο: Κεραμωτή–Λιμένας και Καβάλα–Σκάλα Πρίνου, διάρκεια, δρομολόγια καλοκαίρι και χειμώνα, εισιτήρια στο λιμάνι, ναύλα αυτοκινήτου.",
+          "h1": "Πλοία για τη Θάσο: Κεραμωτή και Καβάλα, όλος ο οδηγός",
+          "intro": "Η Θάσος δεν έχει αεροδρόμιο, οπότε όλοι οι επισκέπτες φτάνουν από τη θάλασσα. Δύο γραμμές με οχηματαγωγά τη συνδέουν με την ηπειρωτική Ανατολική Μακεδονία: η σύντομη διαδρομή από την Κεραμωτή στον Λιμένα, την πρωτεύουσα του νησιού, και η μεγαλύτερη από την Καβάλα στη Σκάλα Πρίνου, στη δυτική ακτή. Σε καμία από τις δύο δεν χρειάζεται κράτηση: παίρνετε εισιτήριο στο λιμάνι και μπαίνετε στο πλοίο. Δείτε πώς συγκρίνονται και τι να περιμένετε.",
+          "sections": [
+            [
+              "Ποια διαδρομή να διαλέξετε",
+              "Για τους περισσότερους η απάντηση είναι η Κεραμωτή. Το ταξίδι είναι σύντομο, τα πλοία φεύγουν πολύ συχνά και πιάνετε λιμάνι στον Λιμένα, κοντά στις παραλίες της ανατολικής και της βόρειας ακτής. Η γραμμή Καβάλα–Σκάλα Πρίνου βολεύει αν είστε ήδη στην Καβάλα, αν έρχεστε από τα δυτικά (Θεσσαλονίκη) και θέλετε να γλιτώσετε τα περίπου 35 χλμ. ως την Κεραμωτή, ή αν μένετε στη δυτική πλευρά, γύρω από Πρίνο, Λιμενάρια ή Ποτό. Είναι πιο μεγάλη και έχει πολύ λιγότερα δρομολόγια, οπότε κανονίστε το πρόγραμμά σας με βάση τις ώρες."
+            ],
+            [
+              "Κεραμωτή – Λιμένας",
+              "Αυτή είναι η βασική σύνδεση του νησιού. Το ταξίδι κρατά περίπου 35 λεπτά, πέντε λεπτά πάνω ή κάτω ανάλογα με το πλοίο. Το καλοκαίρι του 2026 υπήρχαν 38 δρομολόγια την ημέρα προς κάθε κατεύθυνση, περίπου κάθε μισή ώρα, από τα ξημερώματα ως τις 11 το βράδυ περίπου. Τη γραμμή την εξυπηρετούν μαζί αρκετές εταιρείες με κοινό πρόγραμμα, οπότε απλώς παίρνετε το επόμενο πλοίο. Τον χειμώνα τα δρομολόγια είναι λιγότερα, αλλά η γραμμή λειτουργεί όλο τον χρόνο. Η Κεραμωτή είναι μικρό παραθαλάσσιο χωριό· το λιμάνι είναι στην άκρη του και έχει καλή σήμανση."
+            ],
+            [
+              "Καβάλα – Σκάλα Πρίνου",
+              "Τα πλοία φεύγουν από το κεντρικό λιμάνι της Καβάλας, περίπου ένα χιλιόμετρο από το κέντρο της πόλης, και φτάνουν στη Σκάλα Πρίνου σε περίπου 1 ώρα και 15 λεπτά. Το καλοκαίρι του 2026 είχε πέντε αναχωρήσεις την ημέρα προς κάθε κατεύθυνση, την πρώτη το πρωί και την τελευταία νωρίς το απόγευμα, και λιγότερες εκτός σεζόν. Η Σκάλα Πρίνου απέχει περίπου 15 χλμ. οδικώς από τον Λιμένα. Δείτε το τρέχον πρόγραμμα πριν βασιστείτε σε αυτή τη γραμμή, γιατί οι ώρες αλλάζουν από εποχή σε εποχή."
+            ],
+            [
+              "Εισιτήρια, τιμές και επιβίβαση",
+              "Τα εισιτήρια δεν κλείνονται online. Τα αγοράζετε στα εκδοτήρια στην είσοδο κάθε λιμανιού, λίγο πριν την επιβίβαση, και συνήθως δέχονται κάρτες. Ο οδηγός βγάζει το εισιτήριο του αυτοκινήτου και κάθε επιβάτης χρειάζεται δικό του. Το 2026 το εισιτήριο επιβάτη κόστιζε περίπου 6 ευρώ από την Κεραμωτή και περίπου 7 από την Καβάλα, τα μικρά παιδιά ταξιδεύουν δωρεάν και ένα κανονικό αυτοκίνητο κόστιζε περίπου 20 με 27 ευρώ ανάλογα με το μήκος του· τις τρέχουσες τιμές θα τις βρείτε στις πηγές πιο κάτω. Αν το αυτοκίνητό σας κινείται με υγραέριο ή είναι ηλεκτρικό, δείτε πρώτα τους κανόνες ασφαλείας των εταιρειών."
+            ],
+            [
+              "Πώς θα φτάσετε στο λιμάνι",
+              "Το πλησιέστερο αεροδρόμιο, το Διεθνές Αεροδρόμιο Καβάλας (KVA), απέχει μόλις 12 χλμ. περίπου από την Κεραμωτή, ένα τέταρτο με αυτοκίνητο ή ταξί. Από την πόλη της Καβάλας ως την Κεραμωτή είναι περίπου 35 χλμ. Αν πετάξετε στη Θεσσαλονίκη, υπολογίστε γύρω στις δύο ώρες οδήγηση ως την Καβάλα ή την Κεραμωτή. Πολλοί νοικιάζουν αυτοκίνητο στο αεροδρόμιο και το περνούν απέναντι: είναι ο πιο εύκολος τρόπος να γυρίσετε το νησί."
+            ]
+          ],
+          "tips": [
+            "Τα Σαββατοκύριακα του Αυγούστου και στις 15 Αυγούστου σχηματίζονται ουρές αυτοκινήτων στα λιμάνια: πηγαίνετε νωρίς, ειδικά στην επιστροφή.",
+            "Βγάζετε απλό εισιτήριο για κάθε διαδρομή, οπότε μπορείτε να γυρίσετε από όποια γραμμή θέλετε, π.χ. να φτάσετε στον Πρίνο και να φύγετε από τον Λιμένα.",
+            "Τα δρομολόγια αλλάζουν ανάλογα με την εποχή. Δείτε τα τρέχοντα στο λιμάνι ή στις πηγές πιο κάτω πριν ξεκινήσετε."
+          ]
+        },
+        "ro": {
+          "title": "Feribot Thassos: Keramoti și Kavala, bilete și sfaturi",
+          "description": "Cum ajungi cu feribotul în Thassos: Keramoti–Limenas și Kavala–Skala Prinos, durata traversării, curse vara și iarna, bilete în port, prețuri pentru mașină.",
+          "h1": "Feribotul spre Thassos: Keramoti și Kavala, ghid complet",
+          "intro": "Thassos nu are aeroport, așa că toți vizitatorii ajung pe mare. Două linii de feribot pentru mașini leagă insula de Macedonia de Est: traversarea scurtă de la Keramoti la Limenas, capitala insulei, și cea mai lungă din orașul Kavala la Skala Prinos, pe coasta de vest. Pe niciuna nu e nevoie de rezervare: cumperi biletul în port și urci la bord. Iată cum se compară cele două rute și la ce să te aștepți.",
+          "sections": [
+            [
+              "Ce rută să alegi",
+              "Pentru cei mai mulți, răspunsul este Keramoti. Traversarea e scurtă, feriboturile pleacă foarte des și ajungi în Limenas, aproape de plajele de pe coasta de est și de nord. Linia Kavala–Skala Prinos are sens dacă ești deja în Kavala, dacă vii dinspre vest (Salonic) și vrei să eviți cei aproximativ 35 km în plus până la Keramoti, sau dacă stai pe partea de vest a insulei, în zona Prinos, Limenaria sau Potos. Durează mai mult și are mult mai puține curse, așa că plănuiește-ți ziua după orar."
+            ],
+            [
+              "Keramoti – Limenas",
+              "Aceasta este legătura principală a insulei. Traversarea durează în jur de 35 de minute, cu cinci minute în plus sau în minus în funcție de vas. În vara lui 2026 erau 38 de curse pe zi în fiecare sens, cam la jumătate de oră, de dinainte de răsărit până pe la ora 23. Mai multe companii operează împreună ruta, cu un orar comun, așa că pur și simplu iei următorul feribot. Iarna sunt mai puține curse, dar linia funcționează tot anul. Keramoti e un sat mic la mare; portul e la marginea lui și e bine semnalizat."
+            ],
+            [
+              "Kavala – Skala Prinos",
+              "Feriboturile pleacă din portul central din Kavala, la circa un kilometru de centrul orașului, și ajung la Skala Prinos în aproximativ 1 oră și 15 minute. În vara lui 2026 erau cinci plecări pe zi în fiecare sens, prima dimineața și ultima spre seară, iar în afara sezonului sunt mai puține. Skala Prinos e la circa 15 km pe șosea de Limenas. Verifică orarul la zi înainte să te bazezi pe această rută, pentru că orele se schimbă de la un sezon la altul."
+            ],
+            [
+              "Bilete, prețuri și îmbarcare",
+              "Biletele nu se pot rezerva online. Le cumperi de la casele de bilete de la intrarea în fiecare port, chiar înainte de îmbarcare, și de regulă se acceptă card. Șoferul cumpără biletul pentru mașină, iar fiecare pasager are nevoie de biletul lui. În 2026, un bilet de pasager costa în jur de 6 euro de la Keramoti și în jur de 7 de la Kavala, copiii mici călătoresc gratuit, iar o mașină obișnuită costa cam 20–27 de euro, în funcție de lungime; prețurile actuale le găsești în sursele de mai jos. Dacă mașina ta merge pe GPL sau e electrică, citește mai întâi regulile de siguranță ale companiilor."
+            ],
+            [
+              "Cum ajungi în port",
+              "Cel mai apropiat aeroport, Aeroportul Internațional Kavala (KVA), este la numai 12 km de Keramoti, un sfert de oră cu mașina sau cu taxiul. Din orașul Kavala până la Keramoti sunt circa 35 km. Dacă aterizezi la Salonic, calculează cam două ore de condus până la Kavala sau Keramoti. Mulți închiriază o mașină de la aeroport și o trec cu feribotul: e cel mai simplu mod de a explora insula."
+            ]
+          ],
+          "tips": [
+            "În weekendurile din august și pe 15 august se formează cozi de mașini în porturi: vino din timp, mai ales la întoarcere.",
+            "Biletul e doar dus, așa că te poți întoarce pe oricare rută, de exemplu ajungi la Prinos și pleci din Limenas.",
+            "Orarul se schimbă în funcție de sezon. Verifică-l pe cel actual în port sau în sursele de mai jos înainte să pornești."
+          ]
+        },
+        "bg": {
+          "title": "Ферибот до Тасос: Керамоти и Кавала, билети и съвети",
+          "description": "Как да стигнете с ферибот до Тасос: Керамоти–Лименас и Кавала–Скала Принос, продължителност, курсове лятото и зимата, билети на пристанището, цени за кола.",
+          "h1": "Фериботи до Тасос: Керамоти и Кавала, пълен пътеводител",
+          "intro": "Тасос няма летище, затова всички посетители пристигат по море. Две фериботни линии за коли свързват острова с континенталната част на Източна Македония: краткият преход от Керамоти до Лименас, столицата на острова, и по-дългият от град Кавала до Скала Принос на западния бряг. И за двете не е нужна резервация: купувате билет на пристанището и се качвате. Ето как се сравняват двата маршрута и какво да очаквате.",
+          "sections": [
+            [
+              "Кой маршрут да изберете",
+              "За повечето хора отговорът е Керамоти. Преходът е кратък, фериботите тръгват много често и пристигате в Лименас, близо до плажовете на източния и северния бряг. Линията Кавала–Скала Принос е удобна, ако вече сте в Кавала, ако идвате от запад (Солун) и искате да спестите около 35 км до Керамоти, или ако сте отседнали на западната страна на острова, около Принос, Лименария или Потос. Тя е по-дълга и има много по-малко курсове, затова планирайте деня си според разписанието."
+            ],
+            [
+              "Керамоти – Лименас",
+              "Това е основната връзка на острова. Преходът трае около 35 минути, пет минути повече или по-малко според кораба. През лятото на 2026 г. имаше 38 курса на ден във всяка посока, приблизително на всеки половин час, от преди изгрев до около 23 часа. Няколко компании обслужват линията с общо разписание, така че просто хващате следващия ферибот. През зимата курсовете са по-малко, но линията работи целогодишно. Керамоти е малко крайбрежно село; пристанището е в края му и е добре обозначено."
+            ],
+            [
+              "Кавала – Скала Принос",
+              "Фериботите тръгват от централното пристанище на Кавала, на около километър от центъра на града, и пристигат в Скала Принос за около 1 час и 15 минути. През лятото на 2026 г. имаше пет тръгвания на ден във всяка посока, първото сутрин и последното рано вечерта, а извън сезона са по-малко. Скала Принос е на около 15 км по шосе от Лименас. Проверете актуалното разписание, преди да разчитате на тази линия, защото часовете се менят от сезон на сезон."
+            ],
+            [
+              "Билети, цени и качване",
+              "Билетите не могат да се резервират онлайн. Купувате ги от гишетата на входа на всяко пристанище, точно преди качване, и обикновено приемат карти. Шофьорът купува билета за колата, а всеки пътник има нужда от собствен билет. През 2026 г. билетът за пътник струваше около 6 евро от Керамоти и около 7 от Кавала, малките деца пътуват безплатно, а обикновена кола струваше около 20–27 евро според дължината ѝ; актуалните цени ще намерите в източниците по-долу. Ако колата ви е на газ (LPG) или е електрическа, първо проверете правилата за безопасност на компаниите."
+            ],
+            [
+              "Как да стигнете до пристанището",
+              "Най-близкото летище, Международно летище Кавала (KVA), е само на около 12 км от Керамоти, четвърт час с кола или такси. От град Кавала до Керамоти има около 35 км. Ако кацнете в Солун, предвидете около два часа път до Кавала или Керамоти. Много хора наемат кола на летището и я прекарват с ферибота: така най-лесно ще обиколите острова."
+            ]
+          ],
+          "tips": [
+            "През уикендите на август и на 15 август на пристанищата се образуват опашки от коли: елате рано, особено на връщане.",
+            "Билетът е еднопосочен, затова може да се върнете по която и да е линия, например да пристигнете в Принос и да тръгнете от Лименас.",
+            "Разписанието се променя според сезона. Проверете актуалното на пристанището или в източниците по-долу, преди да тръгнете."
+          ]
+        },
+        "de": {
+          "title": "Fähre nach Thassos: Keramoti und Kavala, Tickets und Tipps",
+          "description": "So kommen Sie mit der Fähre nach Thassos: Keramoti–Limenas und Kavala–Skala Prinos, Fahrzeit, Abfahrten im Sommer und Winter, Tickets am Hafen, Preise fürs Auto.",
+          "h1": "Fähren nach Thassos: Keramoti und Kavala im Überblick",
+          "intro": "Thassos hat keinen Flughafen, alle Besucher kommen also übers Meer. Zwei Autofährlinien verbinden die Insel mit dem Festland Ostmakedoniens: die kurze Überfahrt von Keramoti nach Limenas, dem Hauptort der Insel, und die längere von der Stadt Kavala nach Skala Prinos an der Westküste. Reservieren muss man auf keiner der beiden: Sie kaufen das Ticket am Hafen und fahren aufs Schiff. Hier sehen Sie, wie sich die Strecken unterscheiden und was Sie erwartet.",
+          "sections": [
+            [
+              "Welche Strecke ist die richtige?",
+              "Für die meisten ist es Keramoti. Die Überfahrt ist kurz, die Fähren fahren sehr oft, und Sie kommen in Limenas an, nahe den Stränden der Ost- und Nordküste. Kavala–Skala Prinos lohnt sich, wenn Sie schon in Kavala sind, wenn Sie aus dem Westen (Thessaloniki) kommen und sich die rund 35 km zusätzlich nach Keramoti sparen wollen, oder wenn Ihre Unterkunft auf der Westseite liegt, etwa bei Prinos, Limenaria oder Potos. Die Fahrt dauert länger und es gibt viel weniger Abfahrten, planen Sie also nach dem Fahrplan."
+            ],
+            [
+              "Keramoti – Limenas",
+              "Das ist die Hauptverbindung der Insel. Die Überfahrt dauert etwa 35 Minuten, je nach Schiff fünf Minuten mehr oder weniger. Im Sommer 2026 gab es 38 Fahrten pro Tag in jede Richtung, ungefähr jede halbe Stunde, von vor Sonnenaufgang bis gegen 23 Uhr. Mehrere Reedereien bedienen die Strecke mit einem gemeinsamen Fahrplan, Sie nehmen also einfach die nächste Fähre. Im Winter gibt es weniger Abfahrten, die Linie fährt aber das ganze Jahr. Keramoti ist ein kleiner Küstenort; der Hafen liegt am Ortsrand und ist gut ausgeschildert."
+            ],
+            [
+              "Kavala – Skala Prinos",
+              "Die Fähren legen im zentralen Hafen von Kavala ab, etwa einen Kilometer vom Stadtzentrum, und erreichen Skala Prinos nach rund 1 Stunde 15 Minuten. Im Sommer 2026 gab es fünf Abfahrten pro Tag in jede Richtung, die erste morgens und die letzte am frühen Abend, außerhalb der Saison weniger. Skala Prinos liegt auf der Straße etwa 15 km von Limenas entfernt. Prüfen Sie den aktuellen Fahrplan, bevor Sie mit dieser Linie planen, denn die Zeiten ändern sich von Saison zu Saison."
+            ],
+            [
+              "Tickets, Preise und Einschiffen",
+              "Online buchen kann man nicht. Die Tickets gibt es an den Schaltern am Eingang jedes Hafens, kurz vor dem Einsteigen, meist auch mit Karte. Der Fahrer kauft das Ticket fürs Auto, jeder Mitreisende braucht ein eigenes. 2026 kostete ein Personenticket ab Keramoti rund 6 Euro und ab Kavala rund 7 Euro, kleine Kinder fahren kostenlos, und ein normales Auto kostete je nach Länge etwa 20 bis 27 Euro; die aktuellen Preise finden Sie in den Quellen unten. Fährt Ihr Auto mit Autogas (LPG) oder elektrisch, lesen Sie vorher die Sicherheitsregeln der Reedereien."
+            ],
+            [
+              "Anreise zum Hafen",
+              "Der nächste Flughafen, Kavala International (KVA), liegt nur etwa 12 km von Keramoti entfernt, eine Viertelstunde mit Auto oder Taxi. Von der Stadt Kavala nach Keramoti sind es rund 35 km. Wer in Thessaloniki landet, sollte etwa zwei Stunden Fahrt bis Kavala oder Keramoti einplanen. Viele holen ihren Mietwagen am Flughafen ab und nehmen ihn mit auf die Insel: So lässt sich Thassos am einfachsten erkunden."
+            ]
+          ],
+          "tips": [
+            "An den Wochenenden im August und am 15. August bilden sich Autoschlangen an den Häfen: Kommen Sie früh, vor allem bei der Rückfahrt.",
+            "Tickets gelten jeweils für eine Richtung, Sie können also über die andere Linie zurückfahren, z. B. in Prinos ankommen und ab Limenas abreisen.",
+            "Die Fahrpläne ändern sich mit der Saison. Prüfen Sie den aktuellen am Hafen oder in den Quellen unten, bevor Sie losfahren."
+          ]
+        },
+        "tr": {
+          "title": "Taşoz feribotu: Keramoti ve Kavala hatları, bilet ve ipuçları",
+          "description": "Taşoz'a feribotla nasıl gidilir: Keramoti–Limenas ve Kavala–Skala Prinos, geçiş süresi, yaz ve kış seferleri, limanda bilet, araç ücretleri ve ipuçları.",
+          "h1": "Taşoz feribotları: Keramoti ve Kavala, eksiksiz rehber",
+          "intro": "Taşoz'un havalimanı yoktur, bu yüzden bütün ziyaretçiler adaya denizden gelir. İki araba feribotu hattı adayı Doğu Makedonya anakarasına bağlar: Keramoti'den adanın merkezi Limenas'a kısa geçiş ve Kavala şehrinden batı kıyısındaki Skala Prinos'a daha uzun olan hat. İkisinde de önceden rezervasyon gerekmez: biletinizi limanda alıp gemiye binersiniz. İki hattın farkları ve o gün sizi neyin beklediği aşağıda.",
+          "sections": [
+            [
+              "Hangi hattı seçmeli",
+              "Çoğu ziyaretçi için cevap Keramoti'dir. Geçiş kısadır, feribotlar çok sık kalkar ve doğu ile kuzey kıyısındaki plajlara yakın olan Limenas'a varırsınız. Kavala–Skala Prinos hattı; zaten Kavala'daysanız, batıdan (Selanik) geliyor ve Keramoti'ye kadar yaklaşık 35 km fazladan yol yapmak istemiyorsanız ya da adanın batı tarafında, Prinos, Limenaria veya Potos civarında kalıyorsanız mantıklıdır. Daha uzun sürer ve sefer sayısı çok daha azdır, bu yüzden planınızı tarifeye göre yapın."
+            ],
+            [
+              "Keramoti – Limenas",
+              "Adanın ana bağlantısı budur. Geçiş, gemiye göre beş dakika artı eksi, yaklaşık 35 dakika sürer. 2026 yazında her yöne günde 38 sefer vardı; şafaktan önce başlayıp gece 23.00 civarına kadar, aşağı yukarı yarım saatte bir. Hattı birkaç şirket ortak bir tarifeyle işletir, yani bir sonraki feribota binmeniz yeterli. Kışın sefer sayısı azalır ama hat bütün yıl çalışır. Keramoti küçük bir sahil köyüdür; liman köyün kenarındadır ve tabelalar açıktır."
+            ],
+            [
+              "Kavala – Skala Prinos",
+              "Feribotlar Kavala'nın şehir merkezine yaklaşık bir kilometre uzaklıktaki merkez limanından kalkar ve Skala Prinos'a yaklaşık 1 saat 15 dakikada varır. 2026 yazında her yöne günde beş sefer vardı; ilki sabah, sonuncusu akşamüstü. Sezon dışında sefer daha azdır. Skala Prinos karayoluyla Limenas'a yaklaşık 15 km'dir. Saatler mevsimden mevsime değiştiği için bu hatta güvenmeden önce güncel tarifeye bakın."
+            ],
+            [
+              "Bilet, ücretler ve gemiye biniş",
+              "Biletler internetten alınamaz. Her limanın girişindeki gişelerden, binişten hemen önce alırsınız; genellikle kart da geçer. Aracın biletini sürücü alır, her yolcunun da kendi bileti olmalıdır. 2026'da yolcu bileti Keramoti'den yaklaşık 6, Kavala'dan yaklaşık 7 euroydu; küçük çocuklar ücretsizdir, normal bir otomobil ise uzunluğuna göre yaklaşık 20–27 euroydu. Güncel ücretleri aşağıdaki kaynaklarda bulabilirsiniz. Aracınız LPG'li ya da elektrikliyse yola çıkmadan şirketlerin güvenlik kurallarına bakın."
+            ],
+            [
+              "Limana nasıl gidilir",
+              "En yakın havalimanı olan Kavala Uluslararası Havalimanı (KVA), Keramoti'ye yalnızca 12 km kadar uzaklıktadır; araba ya da taksiyle çeyrek saat. Kavala şehrinden Keramoti'ye yaklaşık 35 km'dir. Selanik'e iniyorsanız Kavala ya da Keramoti'ye yaklaşık iki saatlik yol hesaplayın. Türkiye'den karayoluyla gelenler için de Keramoti en kısa seçenektir. Birçok ziyaretçi havalimanından kiralık araba alıp feribotla adaya geçirir: adayı gezmenin en kolay yolu budur."
+            ]
+          ],
+          "tips": [
+            "Ağustos hafta sonlarında ve 15 Ağustos'ta limanlarda araç kuyrukları oluşur: özellikle dönüşte erken gidin.",
+            "Bilet tek yönlüdür; dönüşte istediğiniz hattı kullanabilirsiniz, örneğin Prinos'a varıp Limenas'tan ayrılabilirsiniz.",
+            "Tarifeler mevsime göre değişir. Yola çıkmadan önce güncel tarifeyi limanda ya da aşağıdaki kaynaklarda kontrol edin."
+          ]
+        },
+        "sr": {
+          "title": "Trajekt za Tasos: Keramoti i Kavala, karte i saveti",
+          "description": "Kako do Tasosa trajektom: Keramoti–Limenas i Kavala–Skala Prinos, trajanje vožnje, polasci leti i zimi, karte u luci, cene za automobil i saveti.",
+          "h1": "Trajekti za Tasos: Keramoti i Kavala, kompletan vodič",
+          "intro": "Tasos nema aerodrom, pa svi posetioci stižu morem. Dve trajektne linije za automobile povezuju ostrvo sa kopnom Istočne Makedonije: kratka vožnja od Keramotija do Limenasa, glavnog mesta ostrva, i duža od grada Kavale do Skale Prinos na zapadnoj obali. Ni za jednu nije potrebna rezervacija: kartu kupujete u luci i ukrcavate se. Evo kako se dve linije razlikuju i šta vas čeka.",
+          "sections": [
+            [
+              "Koju liniju izabrati",
+              "Za većinu putnika odgovor je Keramoti. Vožnja je kratka, trajekti polaze veoma često i stižete u Limenas, blizu plaža na istočnoj i severnoj obali. Linija Kavala–Skala Prinos ima smisla ako ste već u Kavali, ako dolazite sa zapada (Solun) i želite da uštedite oko 35 km do Keramotija, ili ako ste smešteni na zapadnoj strani ostrva, oko Prinosa, Limenarije ili Potosa. Traje duže i ima mnogo manje polazaka, zato dan planirajte prema redu vožnje."
+            ],
+            [
+              "Keramoti – Limenas",
+              "Ovo je glavna veza ostrva. Vožnja traje oko 35 minuta, pet minuta više ili manje u zavisnosti od broda. Leta 2026. bilo je 38 polazaka dnevno u svakom pravcu, otprilike na svakih pola sata, od pre svitanja do oko 23 časa. Liniju zajedno održava nekoliko kompanija sa zajedničkim redom vožnje, pa jednostavno uđete u sledeći trajekt. Zimi je polazaka manje, ali linija radi cele godine. Keramoti je malo primorsko mesto; luka je na njegovom kraju i dobro je obeležena."
+            ],
+            [
+              "Kavala – Skala Prinos",
+              "Trajekti polaze iz glavne luke u Kavali, oko jedan kilometar od centra grada, i stižu u Skalu Prinos za oko 1 sat i 15 minuta. Leta 2026. bilo je pet polazaka dnevno u svakom pravcu, prvi ujutru i poslednji rano uveče, a van sezone ih je manje. Skala Prinos je putem udaljena oko 15 km od Limenasa. Proverite aktuelni red vožnje pre nego što se oslonite na ovu liniju, jer se vremena menjaju od sezone do sezone."
+            ],
+            [
+              "Karte, cene i ukrcavanje",
+              "Karte ne mogu da se rezervišu onlajn. Kupujete ih na šalterima na ulazu u svaku luku, neposredno pre ukrcavanja, a kartice se uglavnom primaju. Vozač kupuje kartu za automobil, a svaki putnik mora da ima svoju. Godine 2026. karta za putnika koštala je oko 6 evra iz Keramotija i oko 7 iz Kavale, mala deca putuju besplatno, a običan automobil oko 20 do 27 evra, u zavisnosti od dužine; aktuelne cene naći ćete u izvorima ispod. Ako vam automobil ide na plin (TNG) ili je električni, prvo proverite bezbednosna pravila kompanija."
+            ],
+            [
+              "Kako do luke",
+              "Najbliži aerodrom, Međunarodni aerodrom Kavala (KVA), udaljen je samo oko 12 km od Keramotija, četvrt sata automobilom ili taksijem. Od grada Kavale do Keramotija ima oko 35 km. Ako sletite u Solun, računajte na oko dva sata vožnje do Kavale ili Keramotija. Mnogi iznajme automobil na aerodromu i prevezu ga trajektom: tako se ostrvo najlakše obilazi."
+            ]
+          ],
+          "tips": [
+            "Vikendom u avgustu i 15. avgusta u lukama se prave redovi automobila: dođite ranije, naročito u povratku.",
+            "Karta važi u jednom pravcu, pa možete da se vratite bilo kojom linijom, na primer da stignete u Prinos i krenete iz Limenasa.",
+            "Red vožnje se menja u zavisnosti od sezone. Pre polaska proverite aktuelni u luci ili u izvorima ispod."
           ]
         }
       }
