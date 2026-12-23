@@ -182,6 +182,8 @@ h2{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:30px}
 .routes .ic{color:var(--emerald);width:30px;height:30px}
 .routes h3{font-size:1.25rem;color:var(--sea);margin:12px 0 8px}
 .note{margin-top:16px;font-size:.94rem;color:var(--muted)}
+.routes-more{margin-top:14px;font-weight:700}
+.routes-more a{color:var(--sea);text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--gold);text-decoration-thickness:2px}
 .around{margin-top:56px;display:grid;grid-template-columns:1fr 1.2fr;gap:44px;align-items:center}
 .around h3{font-size:1.7rem;margin-bottom:12px}
 .around img{border-radius:16px;aspect-ratio:16/10;margin-bottom:6px}
@@ -420,6 +422,8 @@ def page(lang):
     facts = "".join(f"<li>{ic(i)}<div><b>{e(b)}</b><span>{e(s)}</span></div></li>"
                     for i, (_, b, s) in zip(("ship", "sun", "waves", "gem"), t["facts"]))
     routes = "".join(f"<li>{ic(i)}<h3>{e(h)}</h3><p>{e(p)}</p></li>" for i, (h, p) in zip(("ship", "ship", "plane"), t["getting"]))
+    ferries_more = (f'<p class="routes-more"><a href="{gurl(lang, "ferries")}">{e(t["ferries_more"])} →</a></p>'
+                    if "ferries" in GUIDES else "")
     guides = "".join(
         f'<a href="{gurl(lang, s)}"><img src="{img(g["photo"], 960)}" alt="" loading="lazy">'
         f'<h3>{e(g["i18n"][lang]["h1"])}</h3><p>{e(g["i18n"][lang]["description"])}</p></a>' for s, g in GUIDES.items())
@@ -456,7 +460,7 @@ def page(lang):
 
 <section class="s" id="villages"><div class="wrap"><h2>{e(t['villages_h'])}</h2><ul class="villages">{villages}</ul></div></section>
 
-<section class="s" id="getting"><div class="wrap"><h2>{e(t['getting_h'])}</h2><ul class="routes">{routes}</ul><p class="note">{e(t['getting_note'])}</p>
+<section class="s" id="getting"><div class="wrap"><h2>{e(t['getting_h'])}</h2><ul class="routes">{routes}</ul><p class="note">{e(t['getting_note'])}</p>{ferries_more}
   <div class="around"><div><h3>{e(t['around_h'])}</h3><p>{e(t['around'])}</p></div><div><img src="{img('village', 1200)}" alt="" loading="lazy">{credit('village')}</div></div>
 </div></section>
 
