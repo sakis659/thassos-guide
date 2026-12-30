@@ -1,6 +1,6 @@
 {
   "site": "https://thassos-guide.pages.dev",
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "languages": [
     "en",
     "el",
@@ -2557,6 +2557,270 @@
             "Vikendom u avgustu i 15. avgusta u lukama se prave redovi automobila: dođite ranije, naročito u povratku.",
             "Karta važi u jednom pravcu, pa možete da se vratite bilo kojom linijom, na primer da stignete u Prinos i krenete iz Limenasa.",
             "Red vožnje se menja u zavisnosti od sezone. Pre polaska proverite aktuelni u luci ili u izvorima ispod."
+          ]
+        }
+      }
+    },
+    {
+      "slug": "panagia",
+      "photo": "panagia",
+      "updated": "2026-12-30",
+      "sources": [
+        {
+          "name": "Go Thassos",
+          "url": "https://www.go-thassos.gr/about-thassos/places/panagia"
+        },
+        {
+          "name": "Greeka",
+          "url": "https://www.greeka.com/eastern-aegean/thassos/villages/panagia/"
+        },
+        {
+          "name": "All Over Greece",
+          "url": "https://www.allovergreece.com/Village/Descr/44/628/en"
+        },
+        {
+          "name": "Nikana.gr",
+          "url": "https://nikana.gr/en/tourist-guide/thassos/places/1954/panagia"
+        },
+        {
+          "name": "Nikana.gr: Drakotrypa",
+          "url": "https://nikana.gr/en/tourist-guide/thassos/what-to-see/1678/drakotrypa-dragon-cave-near-panagia"
+        },
+        {
+          "name": "SKAI: Βόλτα στην Παναγία της Θάσου",
+          "url": "https://www.skai.gr/news/travel/volta-stin-panagia-tis-thasou"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "title": "Panagia Thassos: village guide, springs, church and tips",
+          "description": "Panagia, Thassos: the old capital above Golden Beach. Slate roofs, running spring water, the church, the Drakotrypa cave, food, parking and 15 August.",
+          "h1": "Panagia: the stone village of springs above Golden Beach",
+          "intro": "Panagia sits on the green slopes of Mount Ypsario, at about 300 metres, roughly 8–10 km by road south of Limenas and a few kilometres above Golden Beach. Grey slate roofs, wooden balconies and narrow stone lanes climb the hillside, and cold spring water runs in open channels beside the paths. It is one of the easiest mountain villages to visit from the coast, and a pleasant break from the beach on a hot afternoon.",
+          "sections": [
+            [
+              "Where it is and how to get there",
+              "Take the coastal road south from Limenas towards Golden Beach and Potamia and follow the signs up to Panagia; the drive takes around 15–20 minutes. Local buses between Limenas and the east coast pass the village, but check the current timetable first, as frequency changes a lot by season. The lanes inside the village are narrow and steep and not made for cars, so leave the car in the parking areas at the edge of the village and walk in."
+            ],
+            [
+              "A village built away from the sea",
+              "For centuries the people of Thassos moved inland to escape raids by pirates, and Panagia grew up on the mountainside, hidden from the sea. After the Greek War of Independence of 1821 it served for a time as the island's capital. The houses are built of stone with roofs of local grey slate, and many have covered wooden balconies that lean out over the lanes. Walk slowly and look up: the old houses are the main sight."
+            ],
+            [
+              "Spring water, the square and the church",
+              "Water is everywhere in Panagia. It comes down from springs on the mountain and runs through the village in stone channels and fountains. The heart of the village is the square, shaded by a huge plane tree, with cafés and fountains around it. Above it stands the large Church of the Dormition of the Virgin (Kimisis tis Theotokou), built in the 1830s, partly with marble taken from ancient buildings on the island. On 15 August the village holds its big feast, and after the service a traditional dish called kourbani is shared out."
+            ],
+            [
+              "Food and local products",
+              "The village taverns are known for grilled and spit-roasted meat, especially lamb, and for a slow lunch under the plane trees. Try tsipouro with meze in the square. Shops sell homemade spoon sweets, walnuts and figs, olive oil and other local products, so it's a good stop for edible souvenirs. In the low season some places close or open only at weekends."
+            ],
+            [
+              "Around Panagia: cave, beach and mountain",
+              "About a 15-minute walk from the centre is Drakotrypa, the Dragon Cave, named after rock formations that locals said looked like a dragon. It is an unlit natural cave with no facilities, so wear proper shoes, bring a torch and ask in the village about the path before you go. Golden Beach lies a few kilometres below the village, and footpaths lead from Panagia up towards the summit of Ypsario, the highest point of the island."
+            ]
+          ],
+          "tips": [
+            "Come in the late afternoon: the stone lanes are cooler, and you can stay for dinner in the square.",
+            "On 15 August roads around the village close and parking can be far away, so arrive early or take a taxi.",
+            "Combine Panagia with a swim at Golden Beach or a visit to neighbouring Potamia on the same day."
+          ]
+        },
+        "el": {
+          "title": "Παναγία Θάσου: οδηγός για το χωριό, πηγές, εκκλησία, συμβουλές",
+          "description": "Παναγία Θάσου: η παλιά πρωτεύουσα πάνω από τη Χρυσή Αμμουδιά. Σχιστόπλακες, τρεχούμενα νερά, η εκκλησία, η Δρακότρυπα, φαγητό, πάρκινγκ και Δεκαπενταύγουστος.",
+          "h1": "Παναγία: το πέτρινο χωριό με τα νερά πάνω από τη Χρυσή Αμμουδιά",
+          "intro": "Η Παναγία είναι χτισμένη στις πράσινες πλαγιές του Υψαριού, σε υψόμετρο περίπου 300 μέτρων, 8–10 χιλιόμετρα οδικώς νότια του Λιμένα και λίγα χιλιόμετρα πάνω από τη Χρυσή Αμμουδιά. Γκρίζες σχιστόπλακες στις στέγες, ξύλινα μπαλκόνια και στενά πέτρινα σοκάκια ανεβαίνουν την πλαγιά, ενώ το κρύο νερό των πηγών κυλά σε ανοιχτά αυλάκια δίπλα στα δρομάκια. Είναι από τα πιο εύκολα ορεινά χωριά για επίσκεψη από την παραλία και ωραίο διάλειμμα από τη θάλασσα ένα ζεστό απόγευμα.",
+          "sections": [
+            [
+              "Πού είναι και πώς θα πάτε",
+              "Από τον Λιμένα πάρτε τον παραλιακό δρόμο προς Χρυσή Αμμουδιά και Ποταμιά και ακολουθήστε τις πινακίδες για την Παναγία· η διαδρομή κρατά περίπου 15–20 λεπτά. Τα αστικά λεωφορεία του Λιμένα για την ανατολική ακτή περνούν από το χωριό, αλλά δείτε πρώτα τα τρέχοντα δρομολόγια, γιατί αλλάζουν πολύ ανάλογα με την εποχή. Τα σοκάκια μέσα στο χωριό είναι στενά και ανηφορικά και δεν είναι για αυτοκίνητα: αφήστε το στα πάρκινγκ στην άκρη του χωριού και μπείτε με τα πόδια."
+            ],
+            [
+              "Ένα χωριό μακριά από τη θάλασσα",
+              "Για αιώνες οι κάτοικοι της Θάσου ανέβαιναν στα βουνά για να γλιτώσουν από τις επιδρομές των πειρατών, και η Παναγία μεγάλωσε στην πλαγιά, κρυμμένη από τη θάλασσα. Μετά την Επανάσταση του 1821 ήταν για ένα διάστημα η πρωτεύουσα του νησιού. Τα σπίτια είναι πέτρινα, με στέγες από ντόπια γκρίζα σχιστόπλακα, και πολλά έχουν κλειστά ξύλινα μπαλκόνια (σαχνισιά) που προεξέχουν πάνω από τα σοκάκια. Περπατήστε αργά και κοιτάξτε ψηλά: τα παλιά σπίτια είναι το κύριο αξιοθέατο."
+            ],
+            [
+              "Τα νερά, η πλατεία και η εκκλησία",
+              "Στην Παναγία το νερό είναι παντού. Κατεβαίνει από τις πηγές του βουνού και διασχίζει το χωριό σε πέτρινα αυλάκια και βρύσες. Καρδιά του χωριού είναι η πλατεία με τον μεγάλο πλάτανο, τα καφενεία και τις βρύσες γύρω της. Πιο πάνω στέκει ο μεγάλος ναός της Κοίμησης της Θεοτόκου, χτισμένος τη δεκαετία του 1830, εν μέρει με μάρμαρα από αρχαία κτίρια του νησιού. Στις 15 Αυγούστου το χωριό γιορτάζει το μεγάλο του πανηγύρι και μετά τη λειτουργία μοιράζεται το παραδοσιακό κουρμπάνι."
+            ],
+            [
+              "Φαγητό και τοπικά προϊόντα",
+              "Οι ταβέρνες του χωριού φημίζονται για τα ψητά και τις σούβλες, κυρίως αρνί, και για το χαλαρό μεσημεριανό κάτω από τα πλατάνια. Δοκιμάστε τσίπουρο με μεζέ στην πλατεία. Στα μαγαζιά θα βρείτε σπιτικά γλυκά του κουταλιού, καρύδια και σύκα, ελαιόλαδο και άλλα ντόπια προϊόντα, οπότε είναι καλή στάση για νόστιμα σουβενίρ. Εκτός σεζόν μερικά μαγαζιά κλείνουν ή ανοίγουν μόνο τα Σαββατοκύριακα."
+            ],
+            [
+              "Γύρω από την Παναγία: σπήλαιο, παραλία, βουνό",
+              "Περίπου 15 λεπτά με τα πόδια από το κέντρο βρίσκεται η Δρακότρυπα, ένα φυσικό σπήλαιο που πήρε το όνομά του από σχηματισμούς που θύμιζαν στους ντόπιους δράκο. Δεν έχει φωτισμό ούτε υποδομές, οπότε φορέστε κατάλληλα παπούτσια, πάρτε φακό και ρωτήστε στο χωριό για το μονοπάτι πριν ξεκινήσετε. Η Χρυσή Αμμουδιά είναι λίγα χιλιόμετρα πιο κάτω, ενώ από την Παναγία ξεκινούν μονοπάτια προς την κορυφή του Υψαριού, το ψηλότερο σημείο του νησιού."
+            ]
+          ],
+          "tips": [
+            "Ελάτε αργά το απόγευμα: τα πέτρινα σοκάκια είναι πιο δροσερά και μπορείτε να μείνετε για φαγητό στην πλατεία.",
+            "Τον Δεκαπενταύγουστο οι δρόμοι γύρω από το χωριό κλείνουν και το πάρκινγκ μπορεί να είναι μακριά: πηγαίνετε νωρίς ή πάρτε ταξί.",
+            "Συνδυάστε την Παναγία με μπάνιο στη Χρυσή Αμμουδιά ή με μια βόλτα στη γειτονική Ποταμιά την ίδια μέρα."
+          ]
+        },
+        "ro": {
+          "title": "Panagia Thassos: ghid al satului, izvoare, biserică și sfaturi",
+          "description": "Panagia, Thassos: vechea capitală deasupra plajei Golden Beach. Acoperișuri de ardezie, apă de izvor, biserica, peștera Drakotrypa, mâncare, parcare și 15 august.",
+          "h1": "Panagia: satul de piatră cu izvoare deasupra plajei Golden Beach",
+          "intro": "Panagia se află pe versanții verzi ai muntelui Ipsario, la circa 300 de metri altitudine, la 8–10 km pe șosea la sud de Limenas și la câțiva kilometri deasupra plajei Golden Beach. Acoperișuri de ardezie gri, balcoane de lemn și ulițe înguste de piatră urcă dealul, iar apa rece a izvoarelor curge în rigole deschise pe lângă alei. Este unul dintre cele mai ușor de vizitat sate de munte de pe coastă și o pauză plăcută de la plajă într-o după-amiază caniculară.",
+          "sections": [
+            [
+              "Unde se află și cum ajungi",
+              "Din Limenas ia drumul de coastă spre sud, spre Golden Beach și Potamia, și urmează indicatoarele spre Panagia; drumul durează cam 15–20 de minute. Autobuzele locale dintre Limenas și coasta de est trec prin sat, dar verifică mai întâi orarul actual, pentru că frecvența se schimbă mult de la un sezon la altul. Ulițele din sat sunt înguste și abrupte, nu sunt făcute pentru mașini, așa că lasă mașina în parcările de la marginea satului și intră pe jos."
+            ],
+            [
+              "Un sat construit departe de mare",
+              "Timp de secole, locuitorii din Thassos s-au retras în munți ca să scape de atacurile piraților, iar Panagia a crescut pe coasta muntelui, ascunsă de mare. După Revoluția greacă din 1821 a fost pentru o vreme capitala insulei. Casele sunt din piatră, cu acoperișuri din ardezie gri locală, iar multe au balcoane închise din lemn care ies deasupra ulițelor. Plimbă-te încet și privește în sus: casele vechi sunt principala atracție."
+            ],
+            [
+              "Izvoarele, piața și biserica",
+              "În Panagia apa e peste tot. Coboară din izvoarele muntelui și străbate satul prin rigole de piatră și cișmele. Inima satului este piața, umbrită de un platan uriaș, cu cafenele și cișmele în jur. Mai sus se înalță marea Biserică a Adormirii Maicii Domnului, construită în anii 1830, parțial cu marmură luată din clădiri antice de pe insulă. Pe 15 august satul își ține marele hram, iar după slujbă se împarte un fel tradițional numit kourbani."
+            ],
+            [
+              "Mâncare și produse locale",
+              "Tavernele din sat sunt cunoscute pentru carnea la grătar și la rotisor, mai ales mielul, și pentru prânzurile lungi sub platani. Încearcă un tsipouro cu meze în piață. Magazinele vând dulcețuri de casă, nuci și smochine, ulei de măsline și alte produse locale, deci e un loc bun pentru suveniruri gustoase. În extrasezon, unele localuri se închid sau sunt deschise doar în weekend."
+            ],
+            [
+              "În jurul satului: peșteră, plajă și munte",
+              "La circa 15 minute de mers pe jos din centru se află Drakotrypa, Peștera Dragonului, numită așa după niște formațiuni de rocă în care localnicii vedeau un dragon. Este o peșteră naturală, neluminată și fără amenajări, așa că poartă încălțăminte potrivită, ia o lanternă și întreabă în sat despre potecă înainte să pornești. Golden Beach este la câțiva kilometri mai jos, iar din Panagia pornesc poteci spre vârful Ipsario, cel mai înalt punct al insulei."
+            ]
+          ],
+          "tips": [
+            "Vino spre seară: ulițele de piatră sunt mai răcoroase și poți rămâne la cină în piață.",
+            "Pe 15 august drumurile din jurul satului se închid și parcarea poate fi departe, așa că vino devreme sau ia un taxi.",
+            "Combină Panagia cu o baie la Golden Beach sau cu o vizită în satul vecin Potamia în aceeași zi."
+          ]
+        },
+        "bg": {
+          "title": "Панагия, Тасос: пътеводител за селото, извори, църква и съвети",
+          "description": "Панагия, Тасос: старата столица над Голдън Бийч. Покриви от каменни плочи, изворна вода, църквата, пещерата Дракотрипа, храна, паркинг и 15 август.",
+          "h1": "Панагия: каменното село с изворите над Голдън Бийч",
+          "intro": "Панагия е разположено по зелените склонове на планината Ипсарио, на около 300 метра надморска височина, на 8–10 км по пътя южно от Лименас и на няколко километра над Голдън Бийч. Сиви покриви от каменни плочи, дървени балкони и тесни каменни улички се изкачват по склона, а студената изворна вода тече в открити улеи покрай пътеките. Това е едно от най-лесно достъпните планински села от брега и приятна почивка от плажа в горещ следобед.",
+          "sections": [
+            [
+              "Къде се намира и как да стигнете",
+              "От Лименас поемете по крайбрежния път на юг към Голдън Бийч и Потамия и следвайте табелите за Панагия; пътят отнема около 15–20 минути. Местните автобуси между Лименас и източния бряг минават през селото, но първо проверете актуалното разписание, защото честотата силно зависи от сезона. Уличките в селото са тесни и стръмни и не са за коли, затова оставете колата на паркингите в края на селото и влезте пеша."
+            ],
+            [
+              "Село, построено далеч от морето",
+              "Векове наред жителите на Тасос са се изтегляли в планината, за да се спасят от пиратските набези, и Панагия е израснало на склона, скрито от морето. След Гръцката революция от 1821 г. известно време е било столица на острова. Къщите са каменни, с покриви от местни сиви плочи, а много от тях имат затворени дървени балкони, надвиснали над уличките. Разхождайте се бавно и гледайте нагоре: старите къщи са главната забележителност."
+            ],
+            [
+              "Изворите, площадът и църквата",
+              "В Панагия водата е навсякъде. Тя слиза от планинските извори и минава през селото по каменни улеи и чешми. Сърцето на селото е площадът под огромен чинар, с кафенета и чешми наоколо. Над него се издига голямата църква „Успение Богородично“, построена през 1830-те години, отчасти с мрамор от древни сгради на острова. На 15 август селото празнува големия си събор, а след службата се раздава традиционното ястие курбан."
+            ],
+            [
+              "Храна и местни продукти",
+              "Таверните в селото са известни с месото на скара и на шиш, най-вече агнешко, и с дългите обеди под чинарите. Опитайте ципуро с мезе на площада. В магазините ще намерите домашно сладко, орехи и смокини, зехтин и други местни продукти, така че е добро място за вкусни сувенири. Извън сезона някои заведения затварят или работят само през уикенда."
+            ],
+            [
+              "Около Панагия: пещера, плаж и планина",
+              "На около 15 минути пеша от центъра е Дракотрипа, „Драконовата дупка“, наречена така заради скални образувания, в които местните виждали дракон. Това е естествена пещера без осветление и без никакви удобства, затова носете подходящи обувки и фенерче и питайте в селото за пътеката, преди да тръгнете. Голдън Бийч е на няколко километра по-надолу, а от Панагия тръгват пътеки към върха Ипсарио, най-високата точка на острова."
+            ]
+          ],
+          "tips": [
+            "Елате късно следобед: каменните улички са по-хладни и можете да останете за вечеря на площада.",
+            "На 15 август пътищата около селото се затварят и паркингът може да е далеч, затова елате рано или вземете такси.",
+            "Комбинирайте Панагия с плуване на Голдън Бийч или с разходка до съседното село Потамия в същия ден."
+          ]
+        },
+        "de": {
+          "title": "Panagia Thassos: Dorf, Quellen, Kirche und Tipps",
+          "description": "Panagia auf Thassos: die alte Hauptstadt über dem Golden Beach. Schieferdächer, Quellwasser, die Kirche, die Drakotrypa-Höhle, Essen, Parken und der 15. August.",
+          "h1": "Panagia: das Steindorf der Quellen über dem Golden Beach",
+          "intro": "Panagia liegt an den grünen Hängen des Ypsario auf etwa 300 Metern Höhe, rund 8–10 Straßenkilometer südlich von Limenas und wenige Kilometer oberhalb des Golden Beach. Graue Schieferdächer, Holzbalkone und schmale Steingassen ziehen sich den Hang hinauf, und kaltes Quellwasser fließt in offenen Rinnen neben den Wegen. Es ist eines der am leichtesten erreichbaren Bergdörfer der Insel und eine schöne Abwechslung zum Strand an einem heißen Nachmittag.",
+          "sections": [
+            [
+              "Lage und Anfahrt",
+              "Fahren Sie von Limenas auf der Küstenstraße nach Süden Richtung Golden Beach und Potamia und folgen Sie den Schildern hinauf nach Panagia; die Fahrt dauert etwa 15–20 Minuten. Die Linienbusse zwischen Limenas und der Ostküste halten im Dorf, prüfen Sie aber vorher den aktuellen Fahrplan, denn die Häufigkeit ändert sich je nach Saison stark. Die Gassen im Dorf sind eng und steil und nicht für Autos gemacht. Parken Sie am Dorfrand und gehen Sie zu Fuß hinein."
+            ],
+            [
+              "Ein Dorf fern vom Meer",
+              "Jahrhundertelang zogen sich die Bewohner von Thassos vor Piratenüberfällen in die Berge zurück, und Panagia wuchs am Hang, vom Meer aus nicht zu sehen. Nach dem griechischen Unabhängigkeitskrieg von 1821 war es eine Zeit lang die Hauptstadt der Insel. Die Häuser sind aus Stein, mit Dächern aus grauem einheimischem Schiefer, und viele haben geschlossene Holzerker, die über die Gassen ragen. Gehen Sie langsam und schauen Sie nach oben: Die alten Häuser sind die eigentliche Sehenswürdigkeit."
+            ],
+            [
+              "Quellwasser, Platz und Kirche",
+              "In Panagia ist Wasser überall. Es kommt von den Quellen am Berg und fließt in Steinrinnen und Brunnen durch das Dorf. Herz des Ortes ist der Platz unter einer riesigen Platane, umgeben von Cafés und Brunnen. Darüber steht die große Kirche Mariä Entschlafung (Kimisis tis Theotokou), erbaut in den 1830er-Jahren, teils mit Marmor aus antiken Bauten der Insel. Am 15. August feiert das Dorf sein großes Kirchweihfest, und nach dem Gottesdienst wird das traditionelle Gericht Kourbani verteilt."
+            ],
+            [
+              "Essen und regionale Produkte",
+              "Die Tavernen des Dorfes sind für Gegrilltes und Spießbraten bekannt, vor allem Lamm, und für lange Mittagessen unter den Platanen. Probieren Sie Tsipouro mit Meze auf dem Platz. In den Läden gibt es hausgemachte Löffelsüßigkeiten, Walnüsse und Feigen, Olivenöl und andere Produkte der Insel, also gute essbare Mitbringsel. In der Nebensaison schließen manche Lokale oder öffnen nur am Wochenende."
+            ],
+            [
+              "Rund um Panagia: Höhle, Strand und Berg",
+              "Etwa 15 Gehminuten vom Zentrum liegt Drakotrypa, das „Drachenloch“, benannt nach Felsformationen, in denen die Einheimischen einen Drachen sahen. Die Naturhöhle ist unbeleuchtet und nicht erschlossen. Tragen Sie also festes Schuhwerk, nehmen Sie eine Taschenlampe mit und fragen Sie im Dorf nach dem Weg. Der Golden Beach liegt wenige Kilometer unterhalb, und von Panagia führen Wanderwege hinauf zum Gipfel des Ypsario, dem höchsten Punkt der Insel."
+            ]
+          ],
+          "tips": [
+            "Kommen Sie am späten Nachmittag: Die Steingassen sind dann kühler, und Sie können zum Abendessen auf dem Platz bleiben.",
+            "Am 15. August werden die Straßen rund um das Dorf gesperrt und Parkplätze liegen weit entfernt: Kommen Sie früh oder nehmen Sie ein Taxi.",
+            "Verbinden Sie Panagia am selben Tag mit einem Bad am Golden Beach oder einem Abstecher ins Nachbardorf Potamia."
+          ]
+        },
+        "tr": {
+          "title": "Panagia Taşoz: köy rehberi, kaynak suları, kilise ve ipuçları",
+          "description": "Taşoz'da Panagia: Golden Beach'in üstündeki eski başkent. Arduvaz çatılar, kaynak suları, kilise, Drakotrypa mağarası, yemek, otopark ve 15 Ağustos.",
+          "h1": "Panagia: Golden Beach'in üstündeki kaynak sularının taş köyü",
+          "intro": "Panagia, Ypsario Dağı'nın yeşil yamaçlarında, yaklaşık 300 metre yükseklikte, Limenas'ın 8–10 km kadar güneyinde ve Golden Beach'in birkaç kilometre yukarısında yer alır. Gri arduvaz çatılar, ahşap balkonlar ve dar taş sokaklar yamaca tırmanır; soğuk kaynak suyu da yolların kenarındaki açık arklarda akar. Sahilden en kolay gidilen dağ köylerinden biridir ve sıcak bir öğleden sonra denize güzel bir ara verdirir.",
+          "sections": [
+            [
+              "Nerede ve nasıl gidilir",
+              "Limenas'tan sahil yoluyla güneye, Golden Beach ve Potamia yönüne gidin ve Panagia tabelalarını izleyerek yukarı çıkın; yol yaklaşık 15–20 dakika sürer. Limenas ile doğu kıyısı arasındaki yerel otobüsler köyden geçer, ancak sefer sıklığı mevsime göre çok değiştiği için önce güncel tarifeye bakın. Köyün içindeki sokaklar dar ve dik, araba için uygun değil; arabayı köyün girişindeki otoparklara bırakıp yürüyerek girin."
+            ],
+            [
+              "Denizden uzakta kurulmuş bir köy",
+              "Taşoz halkı yüzyıllar boyunca korsan baskınlarından kaçmak için dağlara çekildi ve Panagia da denizden görünmeyen bu yamaçta büyüdü. 1821 Yunan Bağımsızlık Savaşı'ndan sonra bir süre adanın başkenti oldu. Evler taştan, çatıları yerel gri arduvaz plakalardan yapılmıştır; birçoğunun sokaklara taşan kapalı ahşap cumbaları vardır. Yavaş yürüyün ve başınızı kaldırın: Asıl görülecek şey eski evlerdir."
+            ],
+            [
+              "Kaynak suları, meydan ve kilise",
+              "Panagia'da su her yerdedir. Dağdaki kaynaklardan iner ve taş arklarla, çeşmelerle köyün içinden geçer. Köyün kalbi, dev bir çınarın gölgelediği, etrafı kahveler ve çeşmelerle çevrili meydandır. Daha yukarıda, 1830'larda kısmen adadaki antik yapılardan alınan mermerlerle inşa edilen büyük Meryem'in Uykusu Kilisesi (Kimisis tis Theotokou) yükselir. 15 Ağustos'ta köy büyük bayramını kutlar ve ayinden sonra kurbani denen geleneksel yemek dağıtılır."
+            ],
+            [
+              "Yemek ve yerel ürünler",
+              "Köyün tavernaları ızgara ve şişte pişmiş etleri, özellikle kuzusu ve çınarların altında uzun öğle yemekleriyle bilinir. Meydanda mezeyle bir tsipouro deneyin. Dükkânlarda ev yapımı reçeller, ceviz ve incir, zeytinyağı ve diğer yerel ürünler bulunur; lezzetli hediyelikler için iyi bir duraktır. Sezon dışında bazı yerler kapanır ya da yalnızca hafta sonları açılır."
+            ],
+            [
+              "Panagia'nın çevresi: mağara, plaj ve dağ",
+              "Merkezden yaklaşık 15 dakikalık yürüyüş mesafesinde, yerel halkın ejderhaya benzettiği kaya oluşumlarından adını alan Drakotrypa (Ejderha Mağarası) bulunur. Aydınlatması ve hiçbir düzenlemesi olmayan doğal bir mağaradır; uygun ayakkabı giyin, el feneri alın ve yola çıkmadan önce patikayı köyde sorun. Golden Beach birkaç kilometre aşağıdadır ve Panagia'dan adanın en yüksek noktası olan Ypsario zirvesine doğru patikalar çıkar."
+            ]
+          ],
+          "tips": [
+            "Öğleden sonra geç saatlerde gelin: Taş sokaklar daha serin olur ve akşam yemeği için meydanda kalabilirsiniz.",
+            "15 Ağustos'ta köyün çevresindeki yollar kapanır ve otopark uzakta kalabilir; erken gelin ya da taksiye binin.",
+            "Panagia'yı aynı gün Golden Beach'te bir yüzme ya da komşu köy Potamia'ya bir ziyaretle birleştirin."
+          ]
+        },
+        "sr": {
+          "title": "Panagija, Tasos: vodič kroz selo, izvori, crkva i saveti",
+          "description": "Panagija na Tasosu: stara prestonica iznad plaže Golden Beach. Krovovi od škriljca, izvorska voda, crkva, pećina Drakotripa, hrana, parking i 15. avgust.",
+          "h1": "Panagija: kameno selo izvora iznad plaže Golden Beach",
+          "intro": "Panagija se nalazi na zelenim padinama planine Ipsario, na oko 300 metara nadmorske visine, 8–10 km putem južno od Limenasa i nekoliko kilometara iznad plaže Golden Beach. Sivi krovovi od škriljca, drveni balkoni i uske kamene uličice penju se uz padinu, a hladna izvorska voda teče otvorenim kanalima pored staza. To je jedno od najlakše dostupnih planinskih sela sa obale i prijatan predah od plaže u vrelo popodne.",
+          "sections": [
+            [
+              "Gde se nalazi i kako stići",
+              "Iz Limenasa krenite priobalnim putem na jug, ka Golden Beachu i Potamiji, i pratite putokaze uzbrdo do Panagije; vožnja traje oko 15–20 minuta. Lokalni autobusi između Limenasa i istočne obale prolaze kroz selo, ali prvo proverite aktuelni red vožnje, jer se učestalost mnogo menja u zavisnosti od sezone. Uličice u selu su uske i strme i nisu za automobile, pa ostavite kola na parkinzima na ivici sela i uđite peške."
+            ],
+            [
+              "Selo podignuto daleko od mora",
+              "Vekovima su se stanovnici Tasosa povlačili u planine da bi se sklonili od gusarskih napada, i Panagija je izrasla na padini, skrivena od mora. Posle Grčke revolucije 1821. neko vreme je bila prestonica ostrva. Kuće su od kamena, sa krovovima od domaćeg sivog škriljca, a mnoge imaju zatvorene drvene doksate koji se nadvijaju nad uličicama. Šetajte polako i gledajte gore: stare kuće su glavna znamenitost."
+            ],
+            [
+              "Izvori, trg i crkva",
+              "U Panagiji je voda svuda. Spušta se sa planinskih izvora i teče kroz selo kamenim kanalima i česmama. Srce sela je trg u hladu ogromnog platana, okružen kafanama i česmama. Iznad njega se uzdiže velika crkva Uspenja Bogorodice (Kimisis tis Theotokou), podignuta tridesetih godina 19. veka, delom od mermera uzetog sa antičkih građevina na ostrvu. Petnaestog avgusta selo slavi veliki sabor, a posle službe deli se tradicionalno jelo kurbani."
+            ],
+            [
+              "Hrana i lokalni proizvodi",
+              "Taverne u selu poznate su po mesu sa roštilja i ražnja, pre svega jagnjetini, i po dugim ručkovima pod platanima. Probajte cipuro uz meze na trgu. U radnjama ćete naći domaće slatko, orahe i smokve, maslinovo ulje i druge lokalne proizvode, pa je ovo dobro mesto za ukusne suvenire. Van sezone neki lokali zatvaraju ili rade samo vikendom."
+            ],
+            [
+              "Oko Panagije: pećina, plaža i planina",
+              "Oko 15 minuta hoda od centra nalazi se Drakotripa, „Zmajeva rupa“, nazvana po stenama u kojima su meštani videli zmaja. To je prirodna pećina bez osvetljenja i bez ikakvog uređenja, zato obujte odgovarajuću obuću, ponesite baterijsku lampu i u selu se raspitajte za stazu pre polaska. Golden Beach je nekoliko kilometara niže, a iz Panagije polaze staze ka vrhu Ipsario, najvišoj tački ostrva."
+            ]
+          ],
+          "tips": [
+            "Dođite kasno popodne: kamene uličice su tada svežije, a možete ostati na večeri na trgu.",
+            "Petnaestog avgusta putevi oko sela se zatvaraju i parking može biti daleko, pa dođite rano ili uzmite taksi.",
+            "Spojite Panagiju istog dana sa kupanjem na Golden Beachu ili posetom susednom selu Potamiji."
           ]
         }
       }
